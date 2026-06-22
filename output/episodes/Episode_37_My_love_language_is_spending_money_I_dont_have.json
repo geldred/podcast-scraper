@@ -1,0 +1,194 @@
+{
+  "episode_title": "My love language is spending money I don't have",
+  "people": {
+    "names": [
+      "Jessica",
+      "Javier",
+      "Ramit Sethi"
+    ],
+    "context": "Unmarried couple together 7.5 years, planning to move to Colombia in 6 months. Jessica: $80K income, $15K savings, $175K invested, contract employee. Javier: $33K income, $0 savings, $21K total debt ($9K from recent trip). Javier is from Colombia, self-employed, previously filed bankruptcy 5 years ago."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Spending as love language/guilt compensation",
+      "description": "Uses lavish spending on family as primary way to express love and compensate for physical absence, particularly toward his disabled sister",
+      "evidence": "I owe her so much time that I try to buy things for her, and I see that it's a mistake... I'm acting like my sister's father, taking that responsibility that I don't have",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Credit card dissociation",
+      "description": "Mentally separates credit card spending from real money, treating credit limits as gifts or rewards rather than loans",
+      "evidence": "I think that's a mistake that I have in my head, which to me is the money that is like a gift, which is not a gift. It's a loan and they're going to charge me a lot of credit.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Present-moment spending without future consideration",
+      "description": "Seizes spending opportunities immediately without considering long-term financial consequences",
+      "evidence": "I live in the present, and I say, yeah, why not? Yes, I'm not going to say no.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Magical thinking in financial planning",
+      "description": "Creates unrealistic payoff plans based on theoretical income without accounting for taxes, existing expenses, or actual spending history",
+      "evidence": "I make about $4,000 a month, and in four months or in three months, I can make $12,000, and leave 3,000 for other expenses, and kind of pay that amount of money",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Financial avoidance through non-engagement",
+      "description": "Avoids learning about personal finance despite being given resources and attending financial independence events",
+      "evidence": "Because sometimes, I mean, I go to work and I don't have that much free time. It's an excuse. I could come home and sit down, but it's hard for me to try to read finance books.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Credit card approval as status/achievement",
+      "description": "Views credit card approvals and higher limits as personal achievements or rewards rather than increased risk",
+      "evidence": "When I got the first credit card, the silver one... it tricked me when I saw the blue card, because I was like, I'm being awarded for being so good",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias",
+      "manifestation": "Consistently prioritizes immediate gratification (buying gifts, taking trips) over future financial security",
+      "evidence": "I live in the present, and I say, yeah, why not? Yes, I'm not going to say no."
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Believes he can pay off $9K in 3-4 months despite never having saved money successfully before",
+      "evidence": "Don't worry about it. I have a plan. I'm going to get all of this paid off in the next 3 to 4 months."
+    },
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Treats credit card money as a separate category from real money, reducing psychological pain of spending",
+      "evidence": "The moment, I don't care about how am I going to pay it, so yeah, your question makes me think that I don't really see that as a money that I'm going to have to pay even though I know it."
+    },
+    {
+      "bias": "Planning fallacy",
+      "manifestation": "Creates financial plans based on best-case scenarios without accounting for taxes, interest, or historical spending patterns",
+      "evidence": "He is not taking into account that his $4,000 a month is pretax. He is self-employed, so he's not accounting for his 2021 taxes that he still owes, his 2022 taxes"
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Anchors on the $9K debt number without understanding how compound interest will increase it significantly",
+      "evidence": "My plan for the $9,000 is not $9,000, it's going to be a lot more money, so it's going to be probably like three times that time"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Guilt-driven spending spiral",
+      "description": "Deep guilt about being separated from his disabled sister drives excessive spending to compensate for absence",
+      "trigger": "Seeing family after extended time apart, especially his sister who cannot communicate verbally"
+    },
+    {
+      "dynamic": "Pride and shame around credit",
+      "description": "Feels pride when approved for credit cards after bankruptcy recovery, followed by shame when confronted with consequences",
+      "trigger": "Credit card approvals trigger pride; confrontation about debt triggers shame"
+    },
+    {
+      "dynamic": "Learned helplessness in financial matters",
+      "description": "Responds to financial pressure by offering to end the relationship rather than problem-solve",
+      "trigger": "When pressed to articulate concrete solutions beyond vague plans"
+    },
+    {
+      "dynamic": "Partner frustration and sadness",
+      "description": "Jessica experiences disappointment and sadness realizing 7.5 years of financial education efforts haven't transferred",
+      "trigger": "Discovering the depth of Javier's financial misconceptions during the session"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Spending $9,000 on credit cards during a single family trip when budget was $3-4K",
+      "root_cause": "Emotional spending triggered by family reunion combined with dissociation of credit from real money",
+      "evidence": "We were planning to meet about three or $4,000 on the credit card bonuses... His cards, I believe, between the two of them, are now at $9,000 from this trip"
+    },
+    {
+      "misstep": "Opening a travel rewards card while already in debt",
+      "root_cause": "Misunderstanding credit cards as rewards rather than financial tools; chasing points while carrying balances",
+      "evidence": "I just got an approval for the first time for a 5,000-dollar credit card with Miles. So, I told her, I said I want to gather some mileage"
+    },
+    {
+      "misstep": "Not knowing the interest rate on credit cards while carrying $10K+ balance",
+      "root_cause": "Active avoidance of financial details; treating interest as abstract rather than concrete cost",
+      "evidence": "What's the interest rate on your credit card? I'll have to check, I don't know."
+    },
+    {
+      "misstep": "Spending entire savings on gifts during COVID isolation trip",
+      "root_cause": "Fear of mortality and family separation triggered excessive spending as love expression",
+      "evidence": "I was inside, I go, when am I going to see my family again? This is the time I had some money saved and I spent them on gifts for my family."
+    },
+    {
+      "misstep": "Previous bankruptcy 5 years ago",
+      "root_cause": "Pattern of overspending without understanding credit consequences",
+      "evidence": "My credit was really bad, I applied for bankruptcy like five years ago"
+    }
+  ],
+  "money_scripts": [
+    "If I don't lavish my family with gifts and trips, it means I don't love them",
+    "Credit card limits are rewards for good behavior",
+    "Credit card spending isn't real money until later",
+    "Working harder will solve all financial problems",
+    "I can figure out the details later - why not enjoy now?",
+    "I owe my family for time missed, and money compensates for absence",
+    "Being the provider/caretaker is my responsibility even when it's not",
+    "Financial planning is too complicated for me to understand",
+    "If I can't solve this, the relationship should just end"
+  ],
+  "relationship_dynamics": [
+    "Significant income and financial literacy disparity ($80K vs $33K; extensive savings vs zero)",
+    "One partner (Jessica) has spent 7.5 years trying to educate the other with limited success",
+    "Jessica assumed Javier understood basic financial concepts he actually didn't grasp",
+    "Javier defers to 'I'll just end the relationship' rather than problem-solve when pressed",
+    "Jessica uses ultimatum (6-month deadline) as motivation tool but is actually flexible",
+    "Javier's family spending creates direct conflict with partner relationship priorities",
+    "Jessica attends financial events hoping Javier absorbs by osmosis rather than direct engagement"
+  ],
+  "breakthroughs_or_insights": [
+    "Javier realizes credit card spending compounds and his $9K debt will cost much more",
+    "Javier connects his overspending to guilt about being away from his disabled sister",
+    "Javier recognizes he's acting as his sister's father, taking responsibility that isn't his",
+    "Javier acknowledges his family doesn't need his financial support - they're financially fine",
+    "Jessica realizes Javier's understanding is far more limited than she assumed after 7.5 years",
+    "Javier recognizes the 'credit card as reward' trap he fell into after bankruptcy recovery",
+    "Both realize Jessica's 6-month deadline is about seeing effort and progress, not a hard cutoff"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User doesn't connect credit card spending to real money until bill arrives",
+      "product_implication": "Real-time spending alerts that show running total AND projected interest cost if not paid in full"
+    },
+    {
+      "signal": "User creates unrealistic payoff plans without considering taxes, existing expenses, or interest",
+      "product_implication": "Debt payoff calculator that auto-imports actual income/expenses and shows realistic timeline with interest projections"
+    },
+    {
+      "signal": "User doesn't know interest rates on existing credit cards",
+      "product_implication": "Dashboard prominently displaying interest rates, cost-of-carry, and 'true cost' of purchases if paid over time"
+    },
+    {
+      "signal": "Emotional spending triggers around family visits and guilt",
+      "product_implication": "Pre-trip budget setting tool with spending alerts during travel; pattern recognition for emotional spending triggers"
+    },
+    {
+      "signal": "Partner has visibility into spending but can't intervene effectively",
+      "product_implication": "Couples financial dashboard with shared goals, progress tracking, and gentle accountability nudges"
+    },
+    {
+      "signal": "User attracted to rewards cards while carrying balances",
+      "product_implication": "Card recommendation engine that blocks rewards card suggestions when user has existing debt; shows true cost vs reward value"
+    },
+    {
+      "signal": "Self-employed user doesn't set aside money for taxes",
+      "product_implication": "Automatic tax withholding calculation and savings bucket for self-employed users"
+    },
+    {
+      "signal": "User avoids financial education despite resources being available",
+      "product_implication": "Micro-learning moments embedded in transaction review; bite-sized education at point of financial decision"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_37_My_love_language_is_spending_money_I_dont_have.txt",
+    "input_tokens": 16753,
+    "output_tokens": 2914,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "episode_title": "Where Are They Now: Netflix Reunion with Donnell and Monique",
+  "people": {
+    "names": [
+      "Donnell",
+      "Monique",
+      "Ramit Sethi",
+      "Dilly (daughter, mentioned)"
+    ],
+    "context": "Married couple, follow-up episode approximately one year after Netflix show appearance. Originally had $200k+ in student loan debt, $20k credit card debt, and 20 bank accounts. Donnell now earns $200k+ from side hustle as a 'finder', Monique runs a craft/artisan business earning $3,500-$8,000/month. Have a daughter now in college."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through resistance and disengagement",
+      "description": "When confronted with uncomfortable financial truths, the couple's default response was to disengage, ignore, or fight back rather than address the issues",
+      "evidence": "I ignored everybody. I didn't like you. I didn't like production. I told them if I didn't have– no, I think I blocked production at one point.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Small item fixation as debt avoidance",
+      "description": "Spending emotional energy debating minor purchases ($17 microwave, designer bag) while ignoring $200,000 in student loan debt",
+      "evidence": "How are we still talking about this when we have $200,000 of debt? How can we be focused on this tiny thing when your rich life is so much bigger?",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Sunk cost attachment to inventory/possessions",
+      "description": "Holding onto items in storage that generated no income while paying ongoing storage fees, rationalizing with potential future value",
+      "evidence": "I was a reseller. I was trying to make a couple of dollars... You did the calculations on how much I was spending per year based off of what I was making, which was zero. I was just holding that stuff.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Account proliferation as avoidance mechanism",
+      "description": "Having 20 separate accounts, which creates complexity and makes it easier to lose track of spending and avoid consolidated financial picture",
+      "evidence": "How many accounts do you now have? Um, three... You went from 20 to three?",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Impulsive joint account spending without communication",
+      "description": "Using shared account without informing partner, then retroactively fixing the issue",
+      "evidence": "I will not have my debit card with me, and I'll have the joint account, and I'll spend something and forget to tell him that I spent it. And then he's like, oh, well the money was supposed to be in there.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Arrival fallacy",
+      "manifestation": "Donnell believes happiness and satisfaction will come when reaching a specific financial milestone rather than appreciating current progress",
+      "evidence": "When we hit our first million, then I'll be happy."
+    },
+    {
+      "bias": "Optimism bias / Believer mentality",
+      "manifestation": "Pattern of pursuing 'next big opportunity' schemes (reselling, finder business, ebook) rather than steady long-term wealth building",
+      "evidence": "Ramit's narration: 'Donnell is what I call a believer. That's a person who believes that success is just around the corner. They'll often talk about the next big deal or the lottery ticket that they bought.'"
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Strong resistance to combining accounts or changing established financial patterns despite clear inefficiency",
+      "evidence": "There was a moment, I think we're at that restaurant, and I had asked if you would consider combining accounts. And if I recall, you just point blank said no."
+    },
+    {
+      "bias": "Anchoring on purchase price",
+      "manifestation": "Fixating on the low purchase price of an item ($17 microwave) rather than the ongoing cost of storing it",
+      "evidence": "I purchased a microwave for $17. Um, brand new microwave. It's an expensive microwave, and I wasn't just going to give it up."
+    },
+    {
+      "bias": "Present bias with major decisions",
+      "manifestation": "Making $80,000 college payment decision without thorough analysis of alternatives",
+      "evidence": "Ramit's narration: 'Did they talk about the cost of college? Did they talk about their options, including scholarships, financial aid, work study, internships? This single decision is one of the biggest financial decisions they will ever make.'"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Anxiety-driven financial avoidance",
+      "description": "Monique's social and generalized anxiety manifested as complete withdrawal from financial conversations and blocking communication",
+      "trigger": "Being asked to share financial account information and confront spending patterns"
+    },
+    {
+      "dynamic": "Defensive anger when confronted with truth",
+      "description": "Couple nearly walked out of filming when uncomfortable truths were presented, converting discomfort into aggression",
+      "trigger": "Direct confrontation about financial habits at the restaurant"
+    },
+    {
+      "dynamic": "Imposter syndrome in new environments",
+      "description": "Monique felt she didn't belong at the maker space despite having legitimate artistic skills",
+      "trigger": "Being in a professional creative environment with other entrepreneurs"
+    },
+    {
+      "dynamic": "Relief and pride post-change",
+      "description": "Emotional weight lifted after paying off debt and consolidating accounts",
+      "trigger": "Achieving debt payoff milestones and being able to purchase without guilt"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Paying $200+ monthly for storage unit holding unsold resale inventory generating no income",
+      "root_cause": "Sunk cost fallacy combined with 'believer' mentality that the items would eventually sell",
+      "evidence": "You did the calculations on how much I was spending per year based off of what I was making, which was zero."
+    },
+    {
+      "misstep": "Committing to pay $80,000 for daughter's college without exploring alternatives",
+      "root_cause": "Following invisible cultural script that parents must pay for college, without analyzing options",
+      "evidence": "Ramit's narration: 'we spend more time looking for the newest restaurant or watching random TV shows than really dialing in on these six-figure life decisions.'"
+    },
+    {
+      "misstep": "Maintaining 20 separate bank accounts",
+      "root_cause": "Avoidance of consolidated financial picture and lack of financial organization system",
+      "evidence": "How many accounts do you now have? Um, three... You went from 20 to three?"
+    },
+    {
+      "misstep": "Aggressive debt payoff without emergency fund",
+      "root_cause": "Pendulum swing from avoidance to over-aggressive action without balanced planning",
+      "evidence": "We went right in, real heavy, to pay off some debt... we were just hurt because we put a lot of money into closing stuff down and getting out of debt where we didn't have anything to back us up."
+    }
+  ],
+  "money_scripts": [
+    "Making money has to be hard / requires visible struggle",
+    "I'll be happy when I reach [financial milestone]",
+    "Good parents pay for their children's college",
+    "My financial information is private, even from helpers",
+    "Renting is throwing money away (challenged and revised)",
+    "If I paid money for something, I need to keep it",
+    "Combining accounts means losing independence/control",
+    "I don't belong in successful/professional spaces"
+  ],
+  "relationship_dynamics": [
+    "Initial resistance to financial teamwork, now functioning as partners",
+    "One partner (Monique) historically controlled/guarded financial information",
+    "Shared avoidance pattern - both specialized in ignoring financial problems",
+    "Joint accountability now replacing individual defensiveness",
+    "Communication gaps around shared account spending still present but improving"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognizing that being confronted with truth, while painful, led to real change",
+    "Understanding that happiness doesn't come from reaching a number but from appreciating current progress",
+    "Monique realizing she belonged at the maker space and overcoming imposter syndrome",
+    "Shift from viewing Ramit as 'a figure/businessman' to someone who genuinely cared about their wellbeing",
+    "Learning to evaluate purchases through opportunity cost lens: '$220 sneakers or $220 making money for me'",
+    "Accepting that money management can be easier than believed through automation"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple had 20 accounts, couldn't track overall financial picture",
+      "product_implication": "Account consolidation dashboard that shows all accounts in one view with recommendations to simplify"
+    },
+    {
+      "signal": "Joint account spending without partner notification caused friction",
+      "product_implication": "Real-time joint account transaction alerts with optional partner notification for purchases over threshold"
+    },
+    {
+      "signal": "No visibility into true cost of storage unit relative to income generated",
+      "product_implication": "Recurring expense analyzer that flags subscriptions/memberships with ROI calculator for 'business' expenses"
+    },
+    {
+      "signal": "Made major financial decision ($80k college) without exploring alternatives",
+      "product_implication": "Major life decision planning tools with scenario comparison (e.g., college funding options calculator)"
+    },
+    {
+      "signal": "Aggressive debt payoff left them without emergency buffer",
+      "product_implication": "Debt payoff planner that automatically maintains minimum emergency fund threshold during aggressive paydown"
+    },
+    {
+      "signal": "Belief that happiness comes at specific net worth milestone",
+      "product_implication": "Progress celebration features that highlight milestones achieved (debt paid off, savings goals met) rather than just showing distance to end goal"
+    },
+    {
+      "signal": "Difficulty separating business and personal finances for Monique's craft business",
+      "product_implication": "Automatic business expense categorization and separation for side hustles/small businesses"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_109_Where_Are_They_Now_Netflix_Reunion_with_Donnell_and_Monique.txt",
+    "input_tokens": 10402,
+    "output_tokens": 2584,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

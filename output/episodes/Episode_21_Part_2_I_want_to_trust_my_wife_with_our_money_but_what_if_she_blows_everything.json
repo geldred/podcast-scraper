@@ -1,0 +1,179 @@
+{
+  "episode_title": "I want to trust my wife with our money but what if she blows everything (Part 2)",
+  "people": {
+    "names": [
+      "Charles",
+      "Michelle",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple of 21 years, considering divorce over money conflicts. Net worth over $10 million, income approximately $80,000/month ($175,000/month gross). Charles is a self-professed cheapskate with extreme frugality; Michelle has reached her limit with his controlling behavior around money."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Catastrophic financial projection",
+      "description": "Charles immediately projects small spending decisions into worst-case financial scenarios, jumping from a single purchase to bankruptcy",
+      "evidence": "First, it's a Peloton. Next, it's landscaping, then it's a 7 million-dollar house in South Lake Tahoe, and then bankruptcy.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Value-interrogation as spending prevention",
+      "description": "Charles questions the value or cost of purchases as a mechanism to prevent spending, using words like 'thoughtful' and 'planful' as gatekeeping tools",
+      "evidence": "Those words are unacceptable and they shut me down. And when I hear those, I'm like, I'm not giving you a list, because the minute I say, let's do this, that's not being thoughtful, that's not being planful.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial paralysis through analysis",
+      "description": "Despite having clear financial abundance, Charles becomes paralyzed when asked to set reasonable spending thresholds, spinning in fear-based calculations",
+      "evidence": "What that number means is there's going to be just a complete carte blanche to spend whatever you want, wherever you want, and it's going to make our expenses kind of go up, it's going to balloon.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Micro-monitoring of expenses",
+      "description": "Charles reviews and questions small charges on accounts, creating an atmosphere of surveillance around spending",
+      "evidence": "You're netting 80,000 a month and you're questioning my Audible 12-dollar subscription every day?",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Withdrawal from financial engagement",
+      "description": "Michelle has stopped making requests or sharing spending ideas because of anticipated negative responses",
+      "evidence": "The reason why I'm not giving a list is because it comes down to the words that he said before, convincing, being thoughtful, being planful... when I hear those, I'm like, I'm not giving you a list.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "All-or-nothing spending framework",
+      "description": "Charles views spending as binary - either complete restriction or complete loss of control, with no middle ground",
+      "evidence": "The solution has been nothing, because it's either one or all, or nothing.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Catastrophizing / Slippery slope fallacy",
+      "manifestation": "Charles believes that any loosening of spending restrictions will inevitably lead to financial ruin, despite having $11 million in assets",
+      "evidence": "I think it's the fear of doing that vacation like three or four times a year. That's the fear... They loosened the floodgates, and they bought like vacations, cars, homes, all kinds of stuff."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Charles anchors his spending expectations and 'internal compass' to a much lower income level, unable to recalibrate despite massive wealth",
+      "evidence": "When we fly, we fly as basic economy as we can... it's probably the quality if we made $100,000 a year. And there's nothing wrong with that. The problem is we make more."
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Charles uses a single house purchase decision as evidence that Michelle will make bad financial decisions, despite the house appreciating over $1 million",
+      "evidence": "Michelle dictated that process for the house we're in today. I thought it didn't meet my internal value compass... And every single month, we're paying for that decision that Michelle made."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "The fear of potential loss completely overwhelms the certain gain of relationship happiness and quality of life improvements",
+      "evidence": "The worst that could happen is I could be a complete A-hole on the vacation and ruin it for Michelle... I feel like a pretentious prick in first class."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite 21 years of evidence that his approach is damaging his marriage, Charles struggles to change established money patterns",
+      "evidence": "I do believe that he wants to change, I do believe that he realizes the damage that has been done, I'm not optimistic that he can actually do it. I haven't seen change in this area of money my entire-"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame-based identity protection",
+      "description": "Charles experiences shame and discomfort when spending money visibly, feeling like he's betraying his identity as a frugal person",
+      "trigger": "Visible displays of wealth like flying first class"
+    },
+    {
+      "dynamic": "Cautious hope / protective pessimism",
+      "description": "Michelle has learned to protect herself from disappointment by not believing Charles's promises to change",
+      "trigger": "Any promise from Charles about changing his money behavior"
+    },
+    {
+      "dynamic": "Disbelief and emotional guardedness",
+      "description": "Michelle reacts with skepticism and guardedness even when Charles makes positive commitments, unable to accept them at face value",
+      "trigger": "Charles making commitments about spending without cost restrictions"
+    },
+    {
+      "dynamic": "Shame and embarrassment about home condition",
+      "description": "Michelle feels her unkempt yard reflects poorly on her identity, causing ongoing emotional distress",
+      "trigger": "Seeing neighbors improve their homes while hers remains neglected"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Extreme lifestyle deflation relative to income",
+      "root_cause": "Fear-based money identity that equates frugality with virtue and spending with moral failure",
+      "evidence": "We have a 10 million-dollar net worth, a 2.5 million-dollar income, and we still share a Netflix password."
+    },
+    {
+      "misstep": "Arguing over $200 difference on a necessary purchase",
+      "root_cause": "Internal value compass miscalibrated to income level from decades ago",
+      "evidence": "I bought my daughter a mattress for $500, and he said he found it on Amazon for 300. And we argued about that for a week."
+    },
+    {
+      "misstep": "No clarity on household spending authority",
+      "root_cause": "Lack of explicit financial rules and boundaries for decision-making",
+      "evidence": "If I just moved $20,000... There would be ramifications if I just decided to take money out of the joint account. I would have to hear the words."
+    }
+  ],
+  "money_scripts": [
+    "If I let go even a little, I'll lose everything",
+    "Spending money on comfort makes me a pretentious person",
+    "My value comes from being frugal and analytical",
+    "I'm not the kind of guy who spends money on luxury",
+    "Other people's financial failures could easily happen to me despite my wealth",
+    "Money spent on experiences is money wasted",
+    "Every purchase must pass a value/necessity test",
+    "There is virtue in living smaller than you have to"
+  ],
+  "relationship_dynamics": [
+    "One partner (Charles) holds complete financial control through gatekeeping behavior",
+    "Michelle has learned helplessness around financial decisions, withdrawing from engagement",
+    "21 years of 'scar tissue' has created deep distrust of promises to change",
+    "Michelle considers divorce as the only escape from financial control",
+    "Charles frames Michelle's reasonable requests as evidence of potential recklessness",
+    "Power imbalance where Michelle must 'ask permission' for any spending",
+    "Michelle's competence and analytical abilities are dismissed through Charles's questioning"
+  ],
+  "breakthroughs_or_insights": [
+    "Charles recognizes his 'internal compass' is miscalibrated and affecting everything from lunch to vacations",
+    "Charles acknowledges he can rewrite his identity story ('I'm married now, and if it makes my wife happy, I'm willing to do it')",
+    "Agreement on a $3,000 worry-free number as a starting point with 6-month review",
+    "Charles practices a conversation about landscaping without mentioning cost",
+    "Recognition that the mattress argument cost far more in relationship damage than any price difference",
+    "Charles identifies his actual rich life desires (fantasy baseball camp, sports memorabilia)",
+    "Michelle's reframe: 'Before we ever got near bankruptcy... we'll stop far in advance'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No agreed-upon 'worry-free' spending threshold between partners",
+      "product_implication": "Feature to set and manage household spending thresholds with automatic categorization of purchases above/below the limit"
+    },
+    {
+      "signal": "One partner unaware of household income despite joint tax filing",
+      "product_implication": "Shared financial dashboard that provides transparent visibility into household income, with customizable access levels"
+    },
+    {
+      "signal": "Micro-monitoring of small purchases creates relationship friction",
+      "product_implication": "Smart notification settings that suppress alerts below user-defined thresholds, with option for periodic summaries instead"
+    },
+    {
+      "signal": "No clear rules for spending authority (who decides what)",
+      "product_implication": "Spending category ownership feature - assign decision-making authority by category (travel, home, subscriptions) with different approval workflows"
+    },
+    {
+      "signal": "Fear of 'lifestyle creep' despite massive wealth buffer",
+      "product_implication": "Wealth runway calculator showing 'days/months of current lifestyle' earned by interest alone, contextualizing purchases against passive income"
+    },
+    {
+      "signal": "Desire for 6-month review cycles on financial agreements",
+      "product_implication": "Built-in review reminders for household financial rules with tracking of whether limits were exceeded and by how much"
+    },
+    {
+      "signal": "Need to see spending patterns over time to evaluate catastrophic fears",
+      "product_implication": "Trend analysis showing actual vs. feared spending patterns, with projection tools to reality-test 'what if' scenarios"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_21_Part_2_I_want_to_trust_my_wife_with_our_money_but_what_if_she_blows_everything.txt",
+    "input_tokens": 15002,
+    "output_tokens": 2695,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "episode_title": "We make 6 figures. Why am I hiding fast food purchases?",
+  "people": {
+    "names": [
+      "Grace",
+      "James",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple from Ireland, ages 38 and 37, with two children (toddler and 6-month-old infant). James underwent cancer treatment for over a year, Grace is on maternity leave. Combined household income approximately €108,000+. Strong financial foundation with €219,000 net worth and 13 months emergency savings, but experiencing stress around money during health crisis."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Stress-induced 'secret' spending",
+      "description": "Grace makes impulsive purchases late at night while feeding the baby, hiding small food and online shopping purchases from James",
+      "evidence": "\"I'll often get absolutely ravenous when I'm out doing jobs... I will drive into a drive through and buy a huge meal and eat it all on the way home. But I, I dunno, I think I get a bit of a weird thrill out of hiding little small things from it.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Control-seeking through meticulous tracking",
+      "description": "Grace creates extensive spreadsheets and processes (canning tomatoes, tracking every expense) as a way to feel control during uncertain times, but tracking doesn't change actual behavior",
+      "evidence": "\"I think it's the same thing that I was doing with the tomatoes. You know, it's the control. If I can just get it down on paper, then I can make sense of it. But actually I, I know what's wrong.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial delegation during crisis",
+      "description": "James completely withdrew from financial management during illness, leaving Grace to handle all money decisions alone",
+      "evidence": "\"Mentally I could just couldn't take it And Grace kind of took it, took it all, and she still does now.\"",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Dreaming big but defaulting to nothing",
+      "description": "James researches expensive vacation options, but when Grace presents practical options to save for them, he rejects spending and they end up not going at all",
+      "evidence": "\"So you look up the expensive holiday and I'll come back with the actual price... Well obviously we're just going to Wexford for the weekend... Oh, we don't go. We don't, we don't go.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Pressure transfer during stress",
+      "description": "Grace repeatedly pressured James to continue working during cancer treatment due to financial anxiety, despite his need for rest",
+      "evidence": "\"I would like hold onto it, hold onto it, and then like it would burst outta me again a week later being like, are you sure you can't go back to work right now? And, and, and work for another week?\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Overspending on children as emotional compensation",
+      "description": "James cannot say no to buying toys for his children, directly linked to childhood deprivation experiences",
+      "evidence": "\"Can you say no to your kids? No. Okay, great. You both admit it.\" and \"I remember, uh, Thunderbirds, there was a big toy island that every kid had to have and I couldn't have it.\"",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Catastrophizing / Worst-case thinking",
+      "manifestation": "Despite having 13 months of emergency savings and strong income, James believes they would be on the streets if he stopped working for 3 months",
+      "evidence": "\"In my head, if I took three months off, we wouldn't be able to pay the mortgage and we would be at money and we'd be... the streets. And obviously that has not come true.\""
+    },
+    {
+      "bias": "Self-serving attribution error (inverted)",
+      "manifestation": "Grace blames herself entirely for James having to work during cancer, viewing it as her failure rather than a team decision made under impossible circumstances",
+      "evidence": "\"I felt like the worst wife in the world. Like I wasn't supporting him through his treatment.\""
+    },
+    {
+      "bias": "Present bias with guilt overlay",
+      "manifestation": "Grace saves aggressively (49% savings rate) but then impulsively spends on small items late at night, creating a cycle of saving-then-splurging-then-guilt",
+      "evidence": "\"This morning I spent 200 euro on Temu... It's two o'clock in the morning, I'm feeding the child... and I buy skincare things for 60 euros, which doesn't even work.\""
+    },
+    {
+      "bias": "Hedonic adaptation resistance",
+      "manifestation": "James fears that if he ever allows himself to enjoy spending money, he'll become addicted and lose all control",
+      "evidence": "\"My biggest worry is I think if I liked money, I'd spend it all. Like, I think if I got, I think I have quite, I'd have quite a bad habit if I was to kind of really unleash myself.\""
+    },
+    {
+      "bias": "Anchoring to childhood scarcity",
+      "manifestation": "James's financial decisions remain anchored to his childhood experience of not having enough, even though his current income exceeds what his parents made combined",
+      "evidence": "\"When I got my first proper job, I was making more money than my mom and dad combined.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Guilt spiral around partner's illness",
+      "description": "Grace experiences persistent guilt about pressuring James to work during cancer treatment, which manifests as stress eating and secret spending",
+      "trigger": "Any reminder of the financial pressure she placed on James during his illness, or current financial decisions"
+    },
+    {
+      "dynamic": "Identity threat from role loss",
+      "description": "James tied his identity to being the provider who would eventually out-earn Grace; illness disrupted this plan and created feelings of selfishness and inadequacy",
+      "trigger": "Discussions about income, career trajectory, or inability to contribute financially"
+    },
+    {
+      "dynamic": "Control anxiety manifesting as hypervigilance",
+      "description": "Grace responds to uncertainty by creating elaborate systems (canning food, detailed budgets) that consume enormous time but provide emotional comfort through feeling of control",
+      "trigger": "Any situation where the future feels uncertain - health scares, income changes, major life transitions"
+    },
+    {
+      "dynamic": "Relief masking as normalcy",
+      "description": "Both partners minimize the trauma they've experienced ('you just have to do it, there's no other option') rather than processing the emotional weight of cancer, pregnancy, and financial stress",
+      "trigger": "When others acknowledge what they've been through or ask how they're coping"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Budgeted €100/month for kids but spent €1,133 in one month",
+      "root_cause": "Inability to say no to children combined with James's childhood deprivation creating compensatory overspending; budget exists for tracking not behavior change",
+      "evidence": "\"The kids one. The budget was a hundred and I actually spent, we actually spent 1,133.\""
+    },
+    {
+      "misstep": "Extreme savings rate (49%) leaving negative guilt-free spending budget",
+      "root_cause": "Fear-based saving without a clear vision, creating a budget that's impossible to follow and guarantees 'failure'",
+      "evidence": "\"49% on savings and negative 14% on guilt-free spending. Obviously that doesn't work.\""
+    },
+    {
+      "misstep": "Extensive time spent on elaborate food preservation during crisis",
+      "root_cause": "Misplaced control-seeking behavior that added stress to an already overwhelmed household rather than reducing it",
+      "evidence": "\"That was so stressful for me because I would, you know, I'd come back from treatment... and I would have to take full responsibility, parenting and work and everything, because Grace was in this manic mode of we have to have, you know, 17,000 tins of tomato.\""
+    }
+  ],
+  "money_scripts": [
+    "Money must be hidden or downplayed - 'don't tell anyone we've got automatic gates because they'll think we're rich and we're not'",
+    "You should never complain about money if you have enough - 'mustn't grumble'",
+    "Debt is fundamentally dangerous and should be avoided at all costs",
+    "Physical gifts are how you show love",
+    "Men should be the primary earner/provider",
+    "If I allow myself to enjoy spending, I'll lose all control",
+    "Planning obsessively is the same as being financially responsible",
+    "Having money is something to feel guilty about"
+  ],
+  "relationship_dynamics": [
+    "One partner (Grace) carries full financial management burden while other (James) disconnects during crisis",
+    "Secret spending on small items (fast food, Temu) creates hidden financial life",
+    "Mutual protection through minimization - both downplay what they've been through to spare the other worry",
+    "Misaligned spending philosophies - one dreams big then retreats, other tracks obsessively but overspends impulsively",
+    "Strong teamwork foundation that held through crisis but created unhealthy patterns that persist after crisis passes"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognition that elaborate tracking is a control mechanism, not a solution: 'I think it's the same thing that I was doing with the tomatoes... the control'",
+    "James realizing his fear of being 'on the streets' was completely disconnected from their actual €219K net worth",
+    "Grace connecting her 2AM spending to lack of self-care and using purchases as proxy for taking care of herself",
+    "Understanding that they can plan for 'big things' like vacations rather than just dreaming and then not going",
+    "James's gas station moment: 'Freedom... I just pulled in 'cause I needed it. I didn't go down to the cheapest one'",
+    "Shift from 'survival mode' thinking to 'thriving' - moving from fear-based to vision-based financial planning",
+    "Grace removing cards from phone case as immediate friction-adding intervention"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User tracks expenses obsessively but doesn't change behavior - tracking as emotional coping not financial tool",
+      "product_implication": "Separate 'tracking for awareness' from 'tracking for behavior change' - provide interventions/nudges when spending deviates from budget rather than just reports"
+    },
+    {
+      "signal": "Late-night impulsive purchases driven by stress and physical needs (hunger while breastfeeding)",
+      "product_implication": "Time-based spending alerts or cooling-off periods for purchases made between certain hours; context-aware notifications"
+    },
+    {
+      "signal": "Budget categories that are chronically exceeded (kids: budgeted €100, spent €1,133) indicate misaligned expectations",
+      "product_implication": "Suggest budget adjustments when categories are consistently over/under; 'Your Kids spending has averaged €850/month for 3 months - would you like to update your budget?'"
+    },
+    {
+      "signal": "One partner disconnected from financial picture during crisis, unaware of actual household income",
+      "product_implication": "Simple 'financial health snapshot' view designed for the less-engaged partner; monthly auto-generated summary emails with key metrics"
+    },
+    {
+      "signal": "Users with high savings but negative guilt-free spending - mathematically impossible budgets",
+      "product_implication": "Budget validation that flags when allocations don't add up or when categories are unrealistically low based on historical spending"
+    },
+    {
+      "signal": "Need to build higher emergency fund due to health risk but unsure what number is appropriate",
+      "product_implication": "Customizable emergency fund calculator that accounts for risk factors (health conditions, job stability, dependents) rather than generic '3-6 months' advice"
+    },
+    {
+      "signal": "Cards stored in phone case enabling frictionless impulse purchases",
+      "product_implication": "Optional 'friction mode' that requires extra confirmation steps or waiting periods for discretionary purchases"
+    },
+    {
+      "signal": "Couple wants regular money meetings but needs structure",
+      "product_implication": "Guided weekly/monthly money meeting agenda with pre-populated talking points based on recent activity and upcoming bills"
+    }
+  ],
+  "_meta": {
+    "filename": "245_We_make_6_figures_Why_am_I_hiding_fast_food_purchases.txt",
+    "input_tokens": 37407,
+    "output_tokens": 3127,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

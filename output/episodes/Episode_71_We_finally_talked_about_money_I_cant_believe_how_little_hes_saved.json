@@ -1,0 +1,201 @@
+{
+  "episode_title": "We finally talked about money. I can't believe how little he's saved.",
+  "people": {
+    "names": [
+      "Emily",
+      "Alex",
+      "Ramit Sethi"
+    ],
+    "context": "Dating couple in their mid-30s (Emily 35, Alex 40), together for two years, living separately, not yet engaged. Combined income ~$290K. Emily earns $160K, Alex earns ~$130K plus growing consulting side business. Emily has $239K net worth, Alex has ~$90K in assets. Emily previously divorced from wealthy, emotionally abusive husband."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Hypervigilant financial monitoring of partner",
+      "description": "Emily closely watches and mentally catalogs Alex's spending decisions, even when attempting not to",
+      "evidence": "\"I had to mentally discipline myself not to watch what he spent and watch how he spent money on our trip. I just had to put it out of my mind and enjoy our time together and not worry about what he spent, because after he told me he was a spender, of course, I'm watching how he's spending money.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Proactive financial self-education",
+      "description": "Alex independently sought out financial education when recognizing a knowledge gap",
+      "evidence": "\"I actually saw I Will Teach You to Be Rich podcast when I was helping Emily pack one day. And I quickly went on an app and I purchased the book... Because I knew I needed to up my game.\"",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Defensive reframing when confronted",
+      "description": "Emily's initial response to partner concerns is explanation and justification rather than acknowledgment",
+      "evidence": "\"The first one was sort of defensive and an explanation about why I come at things the way I do. And the second one was agree to move forward more positively.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Shame-driven silence in financial discussions",
+      "description": "Alex internalizes feelings of inadequacy during money conversations, becoming quiet rather than defensive",
+      "evidence": "\"I could tell that she was disappointed in what I brought to the table... I felt shameful for not being in a place that one, a guy my age could and should be into that she didn't feel safe.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Compulsive account checking with dread",
+      "description": "Emily regularly checks financial accounts despite it causing negative emotions",
+      "evidence": "\"I don't check them every day, but I check them every week... Just dread... Because it just feels like it's not enough. Or I could be doing better.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Guilt-free spending avoidance",
+      "description": "Emily restricts personal spending well below what her budget allows, funneling excess to savings",
+      "evidence": "\"I would say I try to keep it under $500... Because I want to save more.\"",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring to past trauma",
+      "manifestation": "Emily evaluates Alex's financial behaviors through the lens of her abusive ex-husband's wealth and control",
+      "evidence": "\"I think because who I was married to before had it all figured out... the irony of that is, sure, he had it figured out supposedly. He came from generational wealth.\""
+    },
+    {
+      "bias": "Loss aversion / Phantom loss effect",
+      "manifestation": "Emily feels behind financially despite strong numbers because she mentally counts money lost in divorce as current deficit",
+      "evidence": "\"But you have to understand, coming out of losing so much, I think of how much I could have had, right?\""
+    },
+    {
+      "bias": "Fundamental attribution error",
+      "manifestation": "Emily attributes Alex's past saving behavior to character (\"he's a spender\") rather than circumstance (living abroad, different career)",
+      "evidence": "\"He was a spender for 17 years. He didn't save for 17 years. I don't think that's just going to drastically go away overnight.\""
+    },
+    {
+      "bias": "Present bias / Overweighting recent evidence",
+      "manifestation": "Emily focuses on small recent spending decisions (cabana) while discounting significant positive changes Alex has made",
+      "evidence": "\"There was one. We were on the beach and we were going to rent these cabanas... he paid for them and he came back and he said, 'Those were so expensive.'\""
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Emily actively looks for evidence that confirms her fears about Alex's spending habits",
+      "evidence": "\"And it was just kind of a realization of this nagging thought that I had had in the back of my head. It was a confirmation of that.\""
+    },
+    {
+      "bias": "Arbitrary benchmarking",
+      "manifestation": "Emily judges her own financial progress against generic online retirement calculators rather than personal circumstances",
+      "evidence": "\"I look at the retirement trajectories... By my age, I should have at least double my income saved.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around financial inadequacy",
+      "description": "Alex experiences shame and emotional withdrawal when financial discussions highlight his lower savings",
+      "trigger": "Emily expressing disappointment about his financial position or implying he should have known better"
+    },
+    {
+      "dynamic": "Fear-based financial hypercontrol",
+      "description": "Emily maintains tight control over spending and feels anxiety about any unplanned expenses",
+      "trigger": "Unexpected costs, partner spending decisions she wasn't consulted on, or any financial ambiguity"
+    },
+    {
+      "dynamic": "Resentment accumulation through financial surveillance",
+      "description": "Emily's continuous monitoring of Alex's spending creates growing resentment over minor issues",
+      "trigger": "Any spending decision by Alex that differs from how she would handle it"
+    },
+    {
+      "dynamic": "Emotional transference from past trauma",
+      "description": "Emily projects fears and expectations from abusive marriage onto current relationship",
+      "trigger": "Any situation that echoes dynamics from previous marriage (financial disclosure, discussing money)"
+    },
+    {
+      "dynamic": "Financial dread despite security",
+      "description": "Emily experiences persistent anxiety and negative emotions about money despite strong financial position",
+      "trigger": "Checking account balances, thinking about future, comparing to benchmarks"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Alex maintained 17 years without intentional saving or retirement contributions",
+      "root_cause": "Lack of financial education combined with lifestyle abroad that normalized living paycheck-to-paycheck",
+      "evidence": "\"He was a spender for 17 years. He didn't save for 17 years.\""
+    },
+    {
+      "misstep": "Alex keeps too much in checking ($18K) relative to savings ($25K) - improper account allocation",
+      "root_cause": "Lack of systematic money management framework",
+      "evidence": "\"Your ratios are a little off.\""
+    },
+    {
+      "misstep": "Emily spent six figures on divorce legal fees",
+      "root_cause": "Lack of financial independence and control during marriage made extraction expensive",
+      "evidence": "\"I ended up spending almost– well, all of my savings on legal fees to get out of that marriage... Over six figures.\""
+    },
+    {
+      "misstep": "Emily severely under-spends on guilt-free spending ($500 vs $2000 budget)",
+      "root_cause": "Trauma-driven scarcity mindset preventing enjoyment of money",
+      "evidence": "\"I would say I try to keep it under $500... Because I want to save more.\""
+    }
+  ],
+  "money_scripts": [
+    "At my age, I should have it all figured out financially",
+    "I will never rely on someone else for money again",
+    "If I don't control the money, I'll end up hurt",
+    "Saving more is always better than spending",
+    "A real partner should match my financial position",
+    "Men should be able to provide equal or greater income",
+    "Not having a specific savings bucket for an expense means you're financially irresponsible",
+    "Past spending behavior predicts future behavior permanently",
+    "I don't deserve to spend money on myself until I'm 'caught up'",
+    "Checking accounts is scary because I might find out I'm failing"
+  ],
+  "relationship_dynamics": [
+    "One partner (Emily) holds financial knowledge and control, creating unequal power dynamic",
+    "Destructive recurring money conversations that go in circles without resolution",
+    "Partner avoidance of money topics through 'truces' rather than productive engagement",
+    "Emily projects expectations from previous marriage onto Alex",
+    "Alex in shame-based appeasement mode, constantly trying to 'prove' financial worthiness",
+    "Emily monitors but doesn't fully share her financial framework, expecting Alex to just 'know'",
+    "Financial trust deficit despite no actual financial betrayal occurring"
+  ],
+  "breakthroughs_or_insights": [
+    "Emily recognizing she may be 'creating a problem where one doesn't really exist'",
+    "Emily connecting her self-critical money talk to her ex-husband's verbal abuse: \"how sad that you have someone talking negatively to you about money and then you talk to yourself that way\"",
+    "Emily realizing she's been unable to 'dream about money' for a long time",
+    "Emily articulating a vision for how she wants to feel about money: 'light' instead of 'heavy'",
+    "Both partners recognizing their money conversations have been 'destructive' rather than 'productive'",
+    "Emily acknowledging the double standard: criticizing Alex for 17 years of habits while having her own entrenched patterns",
+    "Alex recognizing Emily doesn't trust him with money and naming it directly",
+    "Emily expressing genuine pride in Alex's side business progress"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couples need structured framework for initial financial disclosure conversations",
+      "product_implication": "Guided 'financial reveal' feature with prompts, context-setting, and suggested talking points to prevent emotional reactions"
+    },
+    {
+      "signal": "Users check accounts compulsively despite it causing anxiety",
+      "product_implication": "Account check-in feature with positive framing - show progress metrics, celebrate wins before showing balances"
+    },
+    {
+      "signal": "Guilt-free spending budgets go unused due to psychological barriers",
+      "product_implication": "'Fun money' account with spend encouragement, expiring balance notifications, or automatic allocation to experiences"
+    },
+    {
+      "signal": "Partners have different mental models for what 'saving for something' means",
+      "product_implication": "Visual savings goals with multiple contribution methods shown as equally valid (lump sum, paycheck allocation, bonus deposits)"
+    },
+    {
+      "signal": "Users compare themselves to arbitrary online benchmarks causing unnecessary anxiety",
+      "product_implication": "Personalized progress tracking against user's own starting point and circumstances, not generic age-based benchmarks"
+    },
+    {
+      "signal": "Couples need transition from individual to joint financial visibility without full account merger",
+      "product_implication": "Shared dashboard for dating/engaged couples showing combined net worth and goals without requiring account combination"
+    },
+    {
+      "signal": "Past trauma creates negative emotional associations with money management",
+      "product_implication": "Optional 'money mindset' check-ins with reframing prompts, or integration with therapy/coaching resources"
+    },
+    {
+      "signal": "Account allocation ratios (checking vs savings vs investments) often suboptimal",
+      "product_implication": "Automated sweep recommendations: 'You have $18K in checking - move $10K to high-yield savings?'"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_71_We_finally_talked_about_money_I_cant_believe_how_little_hes_saved.txt",
+    "input_tokens": 19132,
+    "output_tokens": 2974,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

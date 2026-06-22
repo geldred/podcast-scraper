@@ -1,0 +1,212 @@
+{
+  "episode_title": "She's chasing FIRE, I want to enjoy life now",
+  "people": {
+    "names": [
+      "Laura",
+      "Cameron",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple (together 13 years, married 9), ages 34 and 38, one 4-year-old daughter, household income $228,000/year, net worth ~$438,000. Laura is a first-generation Mexican American software developer; Cameron works at a small organic gardening company. They live in Chicago's affluent North Shore. Laura pursues Coast FIRE aggressively while Cameron wants to enjoy life now."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial hypervigilance and over-monitoring",
+      "description": "Constant tracking of every purchase, receiving phone notifications for all transactions, scrutinizing partner's spending in real-time",
+      "evidence": "I don't want to feel like I'm looking through all of the bank charges, and I get the dings on my phone, like Amazon purchase, Amazon. I'm like, 'What is this game he ordered?' More games? It's always games.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Analysis paralysis masquerading as prudence",
+      "description": "Excessive research and information gathering to delay financial decisions, framing avoidance as education",
+      "evidence": "I have a lot of analysis paralysis. I prefer to research a lot and gather information and put off a decision. It feels good to me, like I'm educating myself on it.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Food hoarding as survival behavior",
+      "description": "Compulsive over-purchasing of groceries despite financial security, driven by childhood scarcity",
+      "evidence": "I have a food hoarding mindset. I grew up poor... I'll go and I'll find everything that's on special, and I'll stock it in our cabinets. And sometimes it goes bad before we can even use it.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Late-night financial rumination",
+      "description": "Compulsive engagement with spreadsheets and financial planning at inappropriate times, disrupting sleep and relationship",
+      "evidence": "I'll be falling asleep and then she'll be like, 'This is what I think we should do with this emergency.' And I'm like, 'I can't talk about this right now.'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Complete financial delegation and avoidance",
+      "description": "One partner entirely disengages from household finances, doesn't know basic income figures, lets partner handle everything",
+      "evidence": "I don't even look at my paychecks. When I come in, I show up, I do my job, but I do not look at these numbers... I don't know the basics of what we do as a family.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Spreadsheet addiction as control mechanism",
+      "description": "Creating excessive tracking systems that provide sense of control but disconnect from actual life experience",
+      "evidence": "I've had one since 2012. I just keep adding new tabs... probably 30.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Reference group bias / Social comparison",
+      "manifestation": "Comparing household income to perceived wealthy neighbors rather than actual median income, leading to feeling poor despite earning nearly double the local median",
+      "evidence": "I think it's average to low for the area and the age group... Everyone on our block owns a million-dollar-plus home. We live in a condo, and we own the garden unit."
+    },
+    {
+      "bias": "Goal gradient effect / Sunk cost fallacy",
+      "manifestation": "Refusing to adjust a 15-year-old financial plan despite major life changes (marriage, child) because of emotional investment in the original goal",
+      "evidence": "I set this goal before we were married, before we had a kid, and that goal is not realistic for the life that we've created."
+    },
+    {
+      "bias": "Present bias (inverted)",
+      "manifestation": "Extreme over-weighting of future security at the expense of present wellbeing; unable to enjoy current resources",
+      "evidence": "That's not what it's for. It's for the future. I really don't even feel like the money I have can be spent."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Anchored to childhood poverty experience, unable to recalibrate self-perception despite dramatic improvement in financial circumstances",
+      "evidence": "These numbers, which are quite substantial, almost half a million dollars, they don't feel real to me."
+    },
+    {
+      "bias": "Hyperbolic discounting (reversed)",
+      "manifestation": "Treating one year of temporary financial tightness as catastrophic in a 40+ year timeline",
+      "evidence": "One year in the course of a four-year plan to finally achieve something we've been working towards is a lot. That's derailing the plan."
+    },
+    {
+      "bias": "Fundamental attribution error",
+      "manifestation": "Judging partner's small frequent purchases as frivolous while rationalizing own larger spending as valuable investments",
+      "evidence": "His money is being spent on his enjoyment and my money is spent on improving our lives."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Fear-based financial control",
+      "description": "Childhood financial trauma manifests as need to control all financial decisions, creating parent-child dynamic in marriage",
+      "trigger": "Any spending that wasn't pre-planned or that feels 'frivolous'"
+    },
+    {
+      "dynamic": "Disconnection between achievement and satisfaction",
+      "description": "Reaching financial milestones produces no emotional relief or celebration; immediately moves to next worry",
+      "trigger": "Achieving savings goals or hitting net worth milestones"
+    },
+    {
+      "dynamic": "Shame spiral around childhood poverty",
+      "description": "Difficulty telling childhood story without becoming emotional; views past as things 'done to her' rather than overcome",
+      "trigger": "Discussing parents' financial choices and identity theft"
+    },
+    {
+      "dynamic": "Loneliness masked as self-sufficiency",
+      "description": "Deep feeling of having to handle everything alone, expressed through taking on all financial burden",
+      "trigger": "Partner's disengagement from finances confirms belief that she must do everything herself"
+    },
+    {
+      "dynamic": "Overwhelm leading to shutdown",
+      "description": "Cameron's response to financial complexity is complete avoidance rather than engagement",
+      "trigger": "Exposure to spreadsheets, detailed financial discussions, or being asked to participate in planning"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Over-contributing to retirement while under-living present life",
+      "root_cause": "Inability to feel safe regardless of savings amount; treating saving as moral imperative rather than tool",
+      "evidence": "We save a lot of money, but we don't get to enjoy it... It wouldn't matter how much our money grew. We are not allowed to spend anymore than we're spending now."
+    },
+    {
+      "misstep": "Food waste from hoarding behavior",
+      "root_cause": "Childhood scarcity trauma driving compulsive stockpiling despite current abundance",
+      "evidence": "I'll stock it in our cabinets. And sometimes it goes bad before we can even use it."
+    },
+    {
+      "misstep": "Not knowing own income within $9,000",
+      "root_cause": "Complete disengagement from finances creating vulnerability and imbalanced partnership",
+      "evidence": "If I had to guess, I probably would've said 75... your income is actually $84,000 a year."
+    },
+    {
+      "misstep": "Planning retirement lifestyle on less income than current spending",
+      "root_cause": "Setting Coast FI target too low based on pre-marriage, pre-child circumstances",
+      "evidence": "I've set our financial plan to Coast FI on a very small budget, which means we would have to be living on less than we're living now in order to achieve that."
+    }
+  ],
+  "money_scripts": [
+    "Money is for the future, not for now",
+    "Fun is a future thing you can do if everything else gets taken care of",
+    "I have to do everything alone",
+    "No matter how much I save, it will never be enough",
+    "Spending on enjoyment is frivolous; spending on improvement is acceptable",
+    "Survival is always uncertain, even with substantial savings",
+    "If I don't control everything, disaster will follow",
+    "Small purchases are wasteful but large purchases can be justified",
+    "Working with your body is real work; desk jobs aren't legitimate",
+    "We are poor relative to the people around us (regardless of actual income)",
+    "Wealth is something other people have, not us"
+  ],
+  "relationship_dynamics": [
+    "Authoritarian-passenger dynamic: one partner controls all finances while other completely disengages",
+    "Adult giving spouse an allowance, creating parent-child financial relationship",
+    "Information asymmetry: one partner knows everything, other knows almost nothing about household finances",
+    "Judgment cycle: monitoring partner's spending, criticizing purchases, creating shame",
+    "Communication limited to logistics rather than vision or dreams",
+    "One partner carries entire mental load of financial planning and worry",
+    "Historical pattern of financial discussions ending in fights",
+    "Different spending styles (frequent small vs. infrequent large) creating friction"
+  ],
+  "breakthroughs_or_insights": [
+    "Laura realizes she spends more on guilt-free spending than Cameron despite criticizing his purchases",
+    "Recognition that Coast FI goal was already achieved but never celebrated",
+    "Cameron connecting his avoidance to leaving Laura to handle everything alone",
+    "Laura recognizing she's keeping her family 'living small' just like her parents did",
+    "Discovering their household income is nearly double the local median, not 'below average'",
+    "Realizing that numbers on spreadsheets will never feel real without actually spending/experiencing",
+    "First shared Rich Life visioning exercise creates excitement and tears",
+    "Understanding that FIRE community may be reinforcing unhealthy patterns rather than helping",
+    "Cameron acknowledging he needs to become a true financial partner, not just a passenger"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User feels disconnected from account balances despite tracking them obsessively",
+      "product_implication": "Progress celebration features that mark milestones; visualization of 'what this money could buy' to make abstract numbers concrete"
+    },
+    {
+      "signal": "One partner completely disengaged from household finances, doesn't know basic income",
+      "product_implication": "Simplified financial dashboard for 'passenger' partner with just key numbers; gentle onboarding that doesn't overwhelm; income verification that surfaces accurate take-home vs gross"
+    },
+    {
+      "signal": "Couple has different spending patterns (frequent small vs infrequent large) causing conflict",
+      "product_implication": "Spending pattern comparison view showing both partners' actual averages; reframe from 'number of transactions' to 'total amount' to reduce judgment"
+    },
+    {
+      "signal": "Late-night financial anxiety and spreadsheet sessions damaging relationship",
+      "product_implication": "App usage time boundaries or 'money curfew' feature; morning-only notifications for non-urgent financial updates"
+    },
+    {
+      "signal": "User has 30+ spreadsheet tabs but no shared vision with partner",
+      "product_implication": "Goal-setting wizard focused on experiences and dreams rather than just numbers; couples visioning exercises built into app"
+    },
+    {
+      "signal": "FIRE tracking creates obsessive behavior without satisfaction",
+      "product_implication": "Coast FI calculator with clear 'you've made it' messaging; automatic detection when goals are met to prompt celebration rather than moving goalposts"
+    },
+    {
+      "signal": "Food hoarding behavior with groceries going bad",
+      "product_implication": "Grocery spending insights with waste indicators; pattern detection for over-purchasing in specific categories"
+    },
+    {
+      "signal": "Comparing self to imagined wealthy neighbors rather than actual local median",
+      "product_implication": "Income percentile context showing where user actually stands relative to local and national averages"
+    },
+    {
+      "signal": "Allowance system between spouses creates resentment",
+      "product_implication": "Equal individual spending allocation feature with no tracking/judgment from partner; separate 'no questions asked' budgets"
+    },
+    {
+      "signal": "Can't articulate shared financial goals as a couple",
+      "product_implication": "Guided couples goal-setting exercise: 'What would make the next 10 years magical?'; sync feature to compare and combine partner visions"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_226_Shes_chasing_FIRE_I_want_to_enjoy_life_now.txt",
+    "input_tokens": 29125,
+    "output_tokens": 3184,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

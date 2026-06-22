@@ -1,0 +1,186 @@
+{
+  "episode_title": "I've saved $0 for my upcoming unpaid maternity leave",
+  "people": {
+    "names": [
+      "Hannia",
+      "Alex",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Hannia earns $90-100K/year as business owner, Alex earns ~$25K/year (recently started own business, previously $70K). Combined $125K income, $350K in investments, $13K credit card debt, $15K joint savings. Hannia is pregnant with maternity leave in 6 months, already have one child. Hannia grew up poor in Costa Rica."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Immediate spending upon receiving income",
+      "description": "Money is spent as soon as it arrives rather than being allocated to savings or future needs. Checking account balance equals spendable money.",
+      "evidence": "if it was in my wallet, it needed to be spent, because I wasn't used to having it",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "One partner handles all savings and financial planning while the other handles day-to-day spending without tracking",
+      "evidence": "when his money comes in, he pays the rent, and one utility, and then everything else pretty much goes to savings. And I buy everything, I buy whatever we need.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Innocent doe technique - feigned helplessness",
+      "description": "Using 'I don't know' responses to deflect from uncomfortable financial questions and avoid accountability",
+      "evidence": "I really don't know. This is why- [when asked about spending]",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Exception framing for large expenses",
+      "description": "Mentally separating irregular expenses as 'one-offs' to maintain belief that regular spending is under control",
+      "evidence": "But Portugal doesn't happen all the time, and Portugal was awful, and we spent a lot of money at a pharmacy and a bunch of things, and that's not the usual spending.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Small purchase accumulation",
+      "description": "Justifying spending through small increments while avoiding large single purchases",
+      "evidence": "I don't have anything big. I'm not buying myself big bags or expensive shoes. I don't shop like that, but I do buy like, oh, it's only $80, or maybe I go to Target and I spend two, $300 at Target.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Credit card cycling without payoff",
+      "description": "Making payments while continuing to charge, maintaining perpetual debt",
+      "evidence": "I don't know, because I pay it, and I use it, and I pay it, and I use it.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing immediate gratification over future needs like maternity leave savings",
+      "evidence": "when I really want something that I think is going to bring me happiness, it's easy for me to justify it"
+    },
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Treating vacation spending as separate from regular spending, allowing it to be excluded from self-assessment",
+      "evidence": "But Portugal doesn't happen all the time... that's not the usual spending"
+    },
+    {
+      "bias": "Anchoring to checking account balance",
+      "manifestation": "Only considering money 'real' if it's visible in checking account, ignoring debt and future obligations",
+      "evidence": "If there's no money in my account, I don't have money... In my checking."
+    },
+    {
+      "bias": "Optimism bias about future earning",
+      "manifestation": "Believing she can always earn more money to compensate for lack of savings",
+      "evidence": "It taught me that you can go and make more"
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Continuing credit card spending despite debt because it's the established pattern",
+      "evidence": "No. I'm being completely honest with you [when asked if she considered not using credit card]"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Scarcity-driven spending compulsion",
+      "description": "Childhood poverty created urgency to spend money while available, fearing it won't be there tomorrow",
+      "trigger": "Having money in checking account triggers need to spend it immediately"
+    },
+    {
+      "dynamic": "Retail therapy as status achievement",
+      "description": "Shopping provides emotional validation of having 'made it' after childhood deprivation",
+      "trigger": "Walking out of stores with purchases: 'I was like, I made it. I mean, I have arrived.'"
+    },
+    {
+      "dynamic": "Price-checking trauma avoidance",
+      "description": "Physical anxiety response to monitoring prices, linked to childhood shame of putting items back",
+      "trigger": "The thought of comparing prices: 'that's really making my hands clamp, at the thought of being at the store and like adding the numbers'"
+    },
+    {
+      "dynamic": "Identity conflict around financial competence",
+      "description": "Internal tension between wanting to be good with money and resisting constraints that feel like deprivation",
+      "trigger": "Budget discussions: 'don't deprive yourself if you want something, if you want the burger, go get the burger, because you don't know if you're going to be able to get it tomorrow'"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "$7,000 vacation charge without savings plan",
+      "root_cause": "No habit of saving for large expenses; assumption that income will cover costs eventually",
+      "evidence": "Portugal. When we went on our vacation, I put a lot of stuff in there and I just haven't paid off... $7,000"
+    },
+    {
+      "misstep": "Zero savings for upcoming 4-month maternity leave despite 6 months notice",
+      "root_cause": "Systemic inability to save for future needs; money spent as earned",
+      "evidence": "I don't have that money saved up... I would love to not work for four months."
+    },
+    {
+      "misstep": "Opening store credit cards for small discounts",
+      "root_cause": "Short-term optimization (10% off) without considering long-term debt implications",
+      "evidence": "I had a lot of department store cards, but I'm getting rid of those... Old Navy, Ulta"
+    },
+    {
+      "misstep": "Chasing credit card points while carrying $13K debt",
+      "root_cause": "Focusing on optimization tactics inappropriate for current financial situation",
+      "evidence": "I use my credit card for everything, because I was obsessed with getting points"
+    }
+  ],
+  "money_scripts": [
+    "Money is temporary - spend it before it disappears",
+    "If money is in my checking account, it's meant to be spent",
+    "I can always earn more money if I need to",
+    "Checking prices means you're poor",
+    "Only very wealthy people invest",
+    "Taking a nice vacation means we're doing well financially",
+    "Small purchases don't really count",
+    "If I want it, I deserve it because I was deprived as a child",
+    "I'm not good with money (identity script)",
+    "My partner is the responsible one with money"
+  ],
+  "relationship_dynamics": [
+    "Financial role division: Alex saves, Hannia spends - creates imbalance and dependency",
+    "Partner enables avoidance by handling all savings/planning",
+    "Hannia defers to Alex's financial competence rather than developing her own",
+    "Risk of financial helplessness if partner is unavailable",
+    "Credit for financial stability attributed to partner: 'we're doing good because of my husband'"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognition that 'poor person thinking' (checking account = total money) doesn't match current income reality",
+    "Acknowledgment that she's never saved for anything over 12 months",
+    "Connection between childhood scarcity and current compulsive spending",
+    "Willingness to use uncomfortable tactics (envelope system, price checking) to achieve maternity leave goal",
+    "Reframing future identity: 'I am great at saving. I have a very healthy relationship with money and I'm free from my childhood financial demons.'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User only tracks money via checking account balance, ignoring debt and savings",
+      "product_implication": "Net worth dashboard showing true financial picture (assets minus liabilities) as primary view, not just checking balance"
+    },
+    {
+      "signal": "Credit card spending cycles without progress toward payoff",
+      "product_implication": "Debt payoff tracker showing projected payoff date that updates with new charges; alerts when new spending extends payoff timeline"
+    },
+    {
+      "signal": "Cannot identify where money goes despite checking account daily",
+      "product_implication": "Automatic spending categorization with 'surprise' spending highlights - purchases user might not consciously remember"
+    },
+    {
+      "signal": "Needs to save for specific goal (maternity leave) with deadline",
+      "product_implication": "Goal-based savings with countdown, required monthly contribution calculator, and progress tracking"
+    },
+    {
+      "signal": "Envelope/cash system needed for spending control",
+      "product_implication": "Virtual envelope feature that allocates funds to categories and blocks spending when category is depleted"
+    },
+    {
+      "signal": "One-off expenses mentally separated from regular spending patterns",
+      "product_implication": "Annual spending view that includes 'irregular' expenses normalized to monthly amounts to show true cost of lifestyle"
+    },
+    {
+      "signal": "Store credit cards opened impulsively for discounts",
+      "product_implication": "New account alerts with context: 'Opening this card saved you $15 but your average store card leads to $X in interest'"
+    },
+    {
+      "signal": "Partner manages finances, creating dependency and knowledge gap",
+      "product_implication": "Shared financial dashboard with individual learning modules; 'financial readiness score' for each partner"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_24_Ive_saved_0_for_my_upcoming_unpaid_maternity_leave.txt",
+    "input_tokens": 13777,
+    "output_tokens": 2570,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

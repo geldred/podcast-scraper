@@ -1,0 +1,195 @@
+{
+  "episode_title": "We make $145k per year but have $828k in debt and feel totally paralyzed",
+  "people": {
+    "names": [
+      "Sarah",
+      "Nat",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, both physical therapists who met in PT school, mid-30s, combined income ~$145k, two children (one is 6 months old), total debt $828k including $533k in student loans, living in a state of financial paralysis for 10 years"
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Worry without planning",
+      "description": "Spending years being anxious about debt without creating concrete action plans or running actual scenarios",
+      "evidence": "\"You've worried about it, but you haven't thought about it. That's a key difference... when I ask you some real simple questions, how much would it be? You're like, 'Ah, I don't know, plus or minus'. I go, 'Okay. Well, what if it was 200 grand? What would you do?' And you're both basically silent.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Sarah hands off money management to Nat to avoid her controlling tendencies, but this creates anxiety rather than relief",
+      "evidence": "\"What's been healthiest so far is that I let him kind of check on the checking account, so that I don't look at it that often... But since we've had a second kid, I'm now feeling like we're barely making those numbers work anymore and it's harder for me to trust Nat with those numbers when I see our checking kind of dwindling down.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Talking in circles to avoid decisions",
+      "description": "Sarah repeatedly spins through scenarios and concerns without reaching conclusions, effectively paralyzing action",
+      "evidence": "\"I'm a professional at talking in circles and webs. Absolutely. That's just even how I communicate. It's not a strength.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Risk-averse reasoning to justify inaction",
+      "description": "Building confident cases for action, then immediately adding reasons why it can't work",
+      "evidence": "\"Everything you just said sounded super confident... And then, you go, 'So, therefore, I can't do it, because I get fired, so I'm stuck'. What if you just didn't say that last part?\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Precision fixation on small numbers while ignoring big picture",
+      "description": "Obsessing over exact checking account balances while not addressing $800k debt strategically",
+      "evidence": "\"Nobody cares if it's 95 or 9,800, it doesn't matter. Okay. We're talking about $800,000 of debt. Trust me, 300 bucks does not matter in what's in your checking account.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Decade-long stasis despite stated dissatisfaction",
+      "description": "Ten years of unchanged behavior despite clear unhappiness with financial situation",
+      "evidence": "\"As it stands today, you've been at this job for 10 years. That indicates to me that you have not wanted to change in 10 years.\"",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Catastrophizing",
+      "manifestation": "Viewing the worst-case scenario (tax bill on loan forgiveness) as an insurmountable disaster without calculating actual impact",
+      "evidence": "\"We basically addressed the biggest elephant in the room, and nobody took a second to go, oh, my God, pat on the back, high five, like we can do this.\""
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Staying in current jobs and financial patterns for 10 years despite clear dissatisfaction, because changing feels too risky",
+      "evidence": "\"I can't have both at the same time... I would probably get fired even if I tried-\""
+    },
+    {
+      "bias": "Authority trust bias",
+      "manifestation": "Assuming that institutions (schools, lenders) wouldn't offer programs that were harmful to students",
+      "evidence": "\"Well, kind of like the housing bubble, well, they wouldn't approve me for this mortgage if I couldn't afford to pay it. I think that was the version of that I was in.\""
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Being emotionally anchored to the moment of receiving the debt envelope, letting that moment color all financial decisions for 10 years",
+      "evidence": "\"That literally changed Sarah. I think that she's felt like she's been under the weight of that ever since.\""
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Unwilling to risk current stable situation (even if unsatisfying) for potentially better outcomes",
+      "evidence": "\"I don't know how to resolve my anxiety about taking on that kind of risk. Financially, you don't just start that from the ground up and not take on a lot of risk. And we have two kids.\""
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Difficulty projecting future income growth; hesitancy to envision earning more in 15 years",
+      "evidence": "\"I find that people are really hesitant to project how much they will earn later and they're especially hesitant to say a number that's bigger than what they're earning now.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Debt-induced identity crisis",
+      "description": "Sarah's entire sense of self and career satisfaction has been corrupted by the debt, preventing her from enjoying her work",
+      "trigger": "The envelope ceremony at graduation where she learned her debt amount"
+    },
+    {
+      "dynamic": "Guilt and shame spiral about career choice",
+      "description": "Both feel regret about their PT education choice, but Sarah carries it as a persistent weight affecting daily life",
+      "trigger": "Any financial stress or tight budget moments"
+    },
+    {
+      "dynamic": "Protector role burden",
+      "description": "Nat feels responsible for 'making Sarah happy' and removing her financial stress, leading to considering jobs he hates",
+      "trigger": "Seeing Sarah's anxiety and unhappiness"
+    },
+    {
+      "dynamic": "Feeling duped and isolated",
+      "description": "Sarah felt betrayed when she learned most classmates had wealthy parents paying for their education",
+      "trigger": "The show of hands at the class meeting about who took out loans"
+    },
+    {
+      "dynamic": "Survival mode parenting guilt",
+      "description": "Questioning whether they should have had a second child due to finances, then feeling guilty about that thought",
+      "trigger": "Tight monthly budgets and childcare costs"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Student loan debt ballooned from $175k to $298k and $235k respectively over 10 years",
+      "root_cause": "Income-based repayment plans that don't cover interest, combined with lack of aggressive payoff strategy",
+      "evidence": "\"Since then, has that number gone up or down?\" \"Up.\""
+    },
+    {
+      "misstep": "No concrete plan for the tax bomb at end of loan forgiveness program",
+      "root_cause": "Avoidance behavior - worrying without planning, not running actual scenarios",
+      "evidence": "\"$200,000 that you would have to pay that year, and have you talked to people who have had to pay something like this before?\" \"The program's new.\""
+    },
+    {
+      "misstep": "Sarah stayed in a job paying $43k when she could potentially earn $70k+ working full time",
+      "root_cause": "Prioritizing job satisfaction and flexibility over financial recovery, without creating a bridge plan",
+      "evidence": "\"I have a job that I absolutely love and it pays terribly.\""
+    },
+    {
+      "misstep": "Having to borrow from parents regularly despite having income",
+      "root_cause": "Inadequate emergency fund ($9,500) relative to expenses and income volatility",
+      "evidence": "\"I'm not comfortable having two kids and having, what, $10,000 total of all of our checking, like our just liquid right now\""
+    }
+  ],
+  "money_scripts": [
+    "Institutions wouldn't offer harmful financial products",
+    "Hard work and education should guarantee financial security",
+    "The debt is so big that nothing I do matters",
+    "Taking financial risks with a family is irresponsible",
+    "I don't deserve to earn money doing work I enjoy",
+    "If I can't see the complete path to success, I shouldn't start",
+    "My parents are my emergency fund",
+    "Being precise about small amounts means I'm being responsible"
+  ],
+  "relationship_dynamics": [
+    "One partner (Sarah) experiences debt as crushing emotional weight; other partner (Nat) compartmentalizes it",
+    "Nat takes jobs he hates to try to 'save' Sarah from financial stress",
+    "Sarah delegates money management to avoid her controlling tendencies, creating trust issues",
+    "Both enable each other's avoidance by not forcing concrete planning conversations",
+    "Nat wants to push Sarah toward starting a business but holds back, creating unspoken tension",
+    "Career choices made by one partner affect both, but they chose same career before marriage"
+  ],
+  "breakthroughs_or_insights": [
+    "Realizing they've worried about the debt for 10 years without ever calculating what the worst case would actually look like",
+    "Discovery that with projected income and investments, a $200k tax bill in 15 years is manageable",
+    "Sarah acknowledging she 'lights up' when talking about starting her own practice",
+    "Nat recognizing 'I didn't know the impact it was going to have on my marriage'",
+    "Understanding that delegation without engagement isn't healthy money management"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Users worry about large debts without modeling actual scenarios and outcomes",
+      "product_implication": "Debt payoff scenario calculator showing multiple paths including loan forgiveness tax implications over 15-25 year horizons"
+    },
+    {
+      "signal": "Emergency fund goals feel impossible when monthly surplus is small",
+      "product_implication": "Emergency fund builder with realistic timeline projections and milestone celebrations for partial progress"
+    },
+    {
+      "signal": "Couples have different emotional relationships with money causing conflict",
+      "product_implication": "Money personality assessments for couples with communication guides and shared visibility tools"
+    },
+    {
+      "signal": "Users don't project future income, staying anchored to current earnings",
+      "product_implication": "Income projection tool using career data and inflation to help users envision future financial capacity"
+    },
+    {
+      "signal": "Variable income (commission-based) creates anxiety about budgeting",
+      "product_implication": "Income smoothing features that show rolling averages and help budget based on minimum expected income"
+    },
+    {
+      "signal": "Users delegate finances to partner to avoid anxiety but then lose trust",
+      "product_implication": "Shared finance dashboards with customizable visibility levels - summary view vs. detailed view options"
+    },
+    {
+      "signal": "Childcare costs dominate budget but aren't clearly visible",
+      "product_implication": "Life stage expense tracking with childcare cost projections and 'what if' scenarios for when kids age out of daycare"
+    },
+    {
+      "signal": "Users spin in circles discussing problems without reaching decisions",
+      "product_implication": "Decision trees and commitment devices that guide users to concrete next steps with deadlines"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_36_We_make_145k_per_year_but_have_828k_in_debt_and_feel_totally_paralyzed.txt",
+    "input_tokens": 16497,
+    "output_tokens": 2944,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

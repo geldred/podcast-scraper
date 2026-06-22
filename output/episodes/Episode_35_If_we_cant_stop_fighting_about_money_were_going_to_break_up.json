@@ -1,0 +1,191 @@
+{
+  "episode_title": "If we can't stop fighting about money, we're going to break up",
+  "people": {
+    "names": [
+      "Ashley",
+      "Josh",
+      "Ramit Sethi"
+    ],
+    "context": "Dating couple (~1 year), both in their 30s, combined income ~$300K ($160K Josh, $140K Ashley). Discussing future (moving in, marriage, children) but stuck on financial disagreements about date nights and debt. Ashley has $18K debt, Josh has $70K debt ($30K credit card, $40K truck loan)."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Analysis paralysis leading to financial stagnation",
+      "description": "Josh has researched multiple debt repayment options for years but never acted, allowing debt to persist while only making minimum payments",
+      "evidence": "There's a lot of options out there for this. There's making larger monthly payments. There is getting a debt consolidation loan... So, you've been thinking about this for how many years? Four years.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Emotional avoidance through compartmentalization",
+      "description": "Josh mentally 'puts away' debt on the back burner, maintaining calm externally while avoiding confrontation with financial reality",
+      "evidence": "It's just been put away kind of on the back burner... That's the problem. And B, what I need to really do to change my current habits towards it.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Lifestyle inflation masking financial distress",
+      "description": "Both maintain 'slightly above average lifestyle on the surface' with boats, trucks, Mercedes, vacations while drowning in debt",
+      "evidence": "We have a slightly above average lifestyle on the surface.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Verbal indirection to avoid vulnerability",
+      "description": "Ashley uses multiple layers of hypothetical framing when asking direct questions about money, unable to articulate what she truly wants",
+      "evidence": "Josh, what kind of response can I receive from you if—... Ashley, how many layers of this question are there going to be?",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Blame displacement for overspending",
+      "description": "Josh blames relationship expenses for inability to pay debt, despite having the debt for years before meeting Ashley",
+      "evidence": "Well, when you meet a nice girl that requires a little bit extra, sometimes, the money that you are putting towards that debt stops getting put towards that debt.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Self-congratulatory lateral moves",
+      "description": "Ashley was about to 'downgrade' from Mercedes to Jeep but would pay the same monthly payment, believing she made a smart financial choice",
+      "evidence": "Unfortunately, it's close to the same payments I'm paying now, because I got a good deal on my car.",
+      "frequency_cue": "situational"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Josh has maintained minimum payments on credit card debt for 4 years despite knowing multiple solutions and having income to pay it off",
+      "evidence": "It kind of just sits there. I make the minimum 490-dollar a month payment and it goes down by 50 bucks, because I don't know what to do with it."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Ashley anchored on the same monthly payment amount when 'downgrading' cars, negating any actual financial improvement",
+      "evidence": "I was going to look at like a Jeep... Unfortunately, it's close to the same payments I'm paying now."
+    },
+    {
+      "bias": "Social proof / False consensus effect",
+      "manifestation": "Ashley assumes all couples operate with men paying for everything because 'nobody talks about it' and she only sees the external presentation",
+      "evidence": "I always am under the assumption that, well, everyone's husband, boyfriend, whatever, is paying for their girlfriend, wife, because nobody talks about it."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Josh's attachment to truck, boat, and RV despite them being financially destructive, because they represent emotional and status value",
+      "evidence": "They represent a few things, value, status, makes me feel good in the moment and forget about the debts sitting on that stuff."
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Josh resents the credit card debt because it represents a failed business, making it emotionally harder to address actively",
+      "evidence": "I kind of resent it, because it represents something that failed, and as far as the business goes-wise."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Both prioritize current lifestyle and immediate gratification (boats, trucks, nice dinners) over future financial security",
+      "evidence": "When you're doing those things, you don't feel it. It's out of sight, out of mind."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Resentment masquerading as calm acceptance",
+      "description": "Josh appears calm discussing $70K debt but harbors deep resentment, particularly about debt representing business failure",
+      "trigger": "Being forced to confront debt numbers and their implications directly"
+    },
+    {
+      "dynamic": "Fear of vulnerability in financial requests",
+      "description": "Ashley cannot directly ask Josh for proportional contribution without multiple layers of hypothetical framing",
+      "trigger": "Needing to ask partner for financial accommodation or support"
+    },
+    {
+      "dynamic": "Escapism through consumption",
+      "description": "Josh uses boat and outdoor activities to escape debt anxiety - when on the water, he doesn't think about debt",
+      "trigger": "Financial stress or confrontation with debt reality"
+    },
+    {
+      "dynamic": "Identity threat from financial discussions",
+      "description": "Ashley's beliefs about gender roles and money feel threatening to discuss because they're tied to her sense of romance and relationship expectations",
+      "trigger": "Suggestions that she should pay equally or contribute to vacations"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Minimum payments on $30K credit card debt for 4 years",
+      "root_cause": "Analysis paralysis combined with emotional avoidance - debt represents failed business, so confronting it means confronting failure",
+      "evidence": "I make the minimum 490-dollar a month payment and it goes down by 50 bucks."
+    },
+    {
+      "misstep": "Purchasing $53K truck while carrying significant debt",
+      "root_cause": "Status seeking and lifestyle inflation - truck serves as visible success marker among peer group",
+      "evidence": "It's the black GMC pickup truck... They just have a truck because all their friends have a truck, and it's a total status play."
+    },
+    {
+      "misstep": "Leasing Mercedes with $18K debt",
+      "root_cause": "No consequences framework from childhood - parents never enforced financial accountability",
+      "evidence": "I had a credit card at a very young age... Took the credit card away... They gave it back to me."
+    },
+    {
+      "misstep": "Owning boat and RV while in debt",
+      "root_cause": "Using possessions for emotional regulation and status, prioritizing feeling 'successful' over being financially secure",
+      "evidence": "It feels scary, but I know it would feel great after it's all done."
+    }
+  ],
+  "money_scripts": [
+    "Money is for feeling good in the moment - debt can be ignored if lifestyle is maintained",
+    "The man should pay for date nights and vacations",
+    "Having nice things (trucks, boats, Mercedes) means you've 'made it'",
+    "Debt that represents failure should be avoided/hidden rather than confronted",
+    "If I don't look at it, it's not really a problem",
+    "Downgrading brands (Mercedes to Jeep) equals financial responsibility regardless of actual numbers",
+    "What I see other couples doing publicly is what's normal",
+    "Shopping is an identity trait that can't be changed ('I've always had a problem')"
+  ],
+  "relationship_dynamics": [
+    "Unspoken resentment about financial imbalance despite similar incomes",
+    "Talking 'at' each other rather than 'to' each other about money",
+    "Assumptions about partner's expectations without direct communication",
+    "One partner (Josh) feeling financially used while the other (Ashley) feels entitled based on gender norms",
+    "Both avoiding real consequences discussion - relationship stakes stated but not truly internalized",
+    "Power struggle over whose lifestyle standard sets the baseline for joint expenses"
+  ],
+  "breakthroughs_or_insights": [
+    "Ashley realized her assumptions about how other couples handle money were based on facades, not reality",
+    "Josh acknowledged his truck, boat, and RV are status plays, not logical necessities",
+    "Ashley reframed 'I've always had a shopping problem' to 'This has been a problem but I can change it'",
+    "Both recognized they haven't faced real consequences for financial decisions",
+    "Ashley understood that financial partnership doesn't diminish romance - it enables it",
+    "Josh committed to selling RV and potentially boat to eliminate debt"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Four years of analysis paralysis on debt repayment options",
+      "product_implication": "Debt payoff recommendation engine that auto-calculates best strategy and shows exact timeline, removing decision fatigue"
+    },
+    {
+      "signal": "No visibility into how minimum payments extend debt timeline",
+      "product_implication": "Visual debt payoff calculator showing time/interest saved with additional payment amounts, integrated into payment flow"
+    },
+    {
+      "signal": "Car purchase decisions made on monthly payment rather than total cost",
+      "product_implication": "Car affordability calculator that shows true cost (total payments + opportunity cost) before major purchases"
+    },
+    {
+      "signal": "Couple needs proportional expense splitting but doesn't know how to operationalize it",
+      "product_implication": "Joint expense splitting feature that auto-calculates proportional contributions based on income ratios"
+    },
+    {
+      "signal": "No framework for planning discretionary spending (dining out, vacations) together",
+      "product_implication": "Shared spending categories with budgets and countdown tracking for couples"
+    },
+    {
+      "signal": "Lifestyle purchases (boat, truck) masking underlying financial stress",
+      "product_implication": "Net worth dashboard that shows true financial picture vs. lifestyle appearance"
+    },
+    {
+      "signal": "Need for monthly money conversations but no structure",
+      "product_implication": "Guided monthly money meeting feature with agenda prompts and shared dashboard review"
+    },
+    {
+      "signal": "Inability to articulate specific financial asks to partner",
+      "product_implication": "Request templates for common couple financial asks (proportional splitting, expense sharing, etc.)"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_35_If_we_cant_stop_fighting_about_money_were_going_to_break_up.txt",
+    "input_tokens": 15908,
+    "output_tokens": 2737,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

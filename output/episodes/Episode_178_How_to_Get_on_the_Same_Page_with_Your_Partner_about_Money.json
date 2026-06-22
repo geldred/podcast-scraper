@@ -1,0 +1,209 @@
+{
+  "episode_title": "How to Get on the Same Page with Your Partner about Money",
+  "people": {
+    "names": [
+      "Sofia",
+      "Charley",
+      "Megan",
+      "Ryan",
+      "Ramit Sethi"
+    ],
+    "context": "Two couples at a live event in Seattle. Couple 1: Sofia (41, ultrasound tech) and Charley (40, filmmaker), married 8 years, keep finances completely separate due to trust issues around his spending. Couple 2: Megan (37, dentist) and Ryan (36, software engineer), married 5 years, net worth $4.2M, high dual income but still haggle over small purchases and struggle to 'turn the page' on their frugal mindset."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Sofia handles all financial decisions and fixes Charley's money problems rather than having joint conversations about money",
+      "evidence": "We means who. 'Means I saw it in the mail and I said, we are doing this.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Emotional spending as void-filling",
+      "description": "Making large purchases during emotionally difficult periods without partner consultation",
+      "evidence": "This was somewhat of a low time maybe in my life, and I purchased it emotionally... this might fill a void.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Parallel financial lives in marriage",
+      "description": "Maintaining completely separate finances with no joint accounts despite long-term marriage",
+      "evidence": "We keep our money completely separate, and we don't have any joint accounts. She wants me to be good at money because she's good at her money, and so we don't have any bridge financially.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Deal-seeking as identity",
+      "description": "Extensive time and energy spent finding deals on purchases regardless of actual financial need",
+      "evidence": "I was spiraling between a 250-dollar bike versus a 500-dollar bike... I message some people on OfferUp and Facebook marketplace... for about two weeks.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Manual financial control as security mechanism",
+      "description": "Refusing to automate finances despite high income due to need for control and fraud prevention",
+      "evidence": "I don't automate mine... I don't trust the robots... I like to see the bill to catch any fraudulent charges before paying it.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial silence to avoid conflict",
+      "description": "Not discussing money to prevent arguments or hurt feelings, leading to unspoken expectations",
+      "evidence": "I end up getting nervous to hurt his feelings or to say something that I'll regret. And then I don't say anything at all.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Passive-aggressive trip planning",
+      "description": "Booking travel independently and leaving partner to figure out their own arrangements",
+      "evidence": "I end up booking my trip and then I'm like, okay, well, if you decide you have money to come and you want to come, then you book your trip.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Identity-based spending behavior",
+      "manifestation": "Megan's frugal identity formed during debt payoff persists despite $4.2M net worth, making it psychologically difficult to spend freely",
+      "evidence": "I have a little bit of a pride issue knowing that I am bringing in lesser income. And so I want to know that all my income, I earned it."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Both high-net-worth individuals remain anchored to past financial constraints despite dramatically changed circumstances",
+      "evidence": "She was actually living in the basement room with a friend of hers who had a family... paying $600 a month just so she could save more money."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Charley spends money as it arrives without consideration for future needs or retirement",
+      "evidence": "When I see it arrive, I use it... saving was never something that I had learned about."
+    },
+    {
+      "bias": "Availability heuristic",
+      "manifestation": "Megan's focus on rare fraud events drives manual bill-paying behavior despite enormous time cost relative to income",
+      "evidence": "I've seen a couple on my garbage utility bill. They'll charge me for extra garbage. I'll call and complain, and they'll take it off."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Sofia's refusal to combine finances stems from fear of losing money she worked hard to save",
+      "evidence": "She said flat out that she doesn't trust me with her money."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Megan and Ryan acknowledge they've 'won the game' but struggle to change behaviors that got them there",
+      "evidence": "You've been grinding so hard that it's actually become part of the identity... It's really hard because you've been grinding so hard."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Vulnerability and shame around financial competence",
+      "description": "Charley feels consistently inadequate about money compared to his partner",
+      "trigger": "Any conversation about finances surfaces feelings of coming up short"
+    },
+    {
+      "dynamic": "Accusatory guilt when asking about money",
+      "description": "Sofia feels like she's attacking Charley just by asking financial questions",
+      "trigger": "Initiating any money conversation"
+    },
+    {
+      "dynamic": "Pride-based financial separation",
+      "description": "Megan maintains separate finances partly due to income insecurity despite household wealth",
+      "trigger": "Comparing her income to Ryan's higher tech salary"
+    },
+    {
+      "dynamic": "Exhaustion as primary money emotion",
+      "description": "Megan's first word association with money is 'exhausted' despite being wealthy",
+      "trigger": "Thinking about money management and decisions"
+    },
+    {
+      "dynamic": "Contentment blocking growth",
+      "description": "Ryan feels satisfied with current life and struggles to envision spending more",
+      "trigger": "Being asked what to do with money beyond current lifestyle"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Secret large purchase (ATV) using credit card while spouse was away",
+      "root_cause": "Using spending to fill emotional void during difficult time, combined with lack of shared financial communication",
+      "evidence": "I had some room on a credit card and a wild idea that a four-wheeler would benefit our family."
+    },
+    {
+      "misstep": "Not knowing combined household net worth until recently",
+      "root_cause": "Keeping finances completely separate without regular visibility or communication",
+      "evidence": "I didn't know it was that number until about three months ago. We keep everything separate."
+    },
+    {
+      "misstep": "Spending weeks researching a $250 bike when earning hundreds of thousands",
+      "root_cause": "Frugal identity and deal-seeking behavior disconnected from actual financial reality",
+      "evidence": "I did everything for about two weeks. And then once I actually found it, I got it in 12 hours."
+    }
+  ],
+  "money_scripts": [
+    "Money I earn separately is truly mine; combined money dilutes my contribution",
+    "I need to prove I can handle money before we can combine finances",
+    "Money is for using when it arrives, not for saving",
+    "My partner's relationship with money reflects on me",
+    "Being frugal is part of who I am, regardless of how much I have",
+    "If I don't manually verify every transaction, something bad will happen",
+    "Having money doesn't mean I can spend freely",
+    "Money conversations are inherently accusatory",
+    "Self-employed artists can't be trusted with money",
+    "The grind that got me here must continue indefinitely"
+  ],
+  "relationship_dynamics": [
+    "One partner (Sofia) controls finances while other (Charley) avoids; creates parent-child dynamic",
+    "Financial separation used as protection against partner's perceived incompetence",
+    "Unspoken expectations communicated through passive statements ('I spent $300 on groceries')",
+    "Travel used as proxy for financial discussions - separate booking as relationship barometer",
+    "Income disparity creates pride and identity issues even in wealthy couples",
+    "Different financial backgrounds (tech windfall vs. professional grind) create friction in shared decisions"
+  ],
+  "breakthroughs_or_insights": [
+    "Sofia and Charley acknowledged they've never had a positive money conversation in 10 years",
+    "Both couples recognized their current behaviors served past contexts but now hold them back",
+    "Megan realized buying Birkenstocks without waiting for a sale felt 'lighter'",
+    "Ryan acknowledged his 'lower paying job' still pays $300K - reframing perspective",
+    "Megan's creation of a monthly net worth spreadsheet finally made their wealth feel real",
+    "Recognition that they're 'playing small' with $4.2M net worth opened possibility for change"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No visibility into combined household net worth despite years of marriage",
+      "product_implication": "Net worth dashboard that aggregates all accounts with easy partner sharing/viewing permissions"
+    },
+    {
+      "signal": "Partner distrust prevents account combination",
+      "product_implication": "View-only access tier for partner accounts - can see but not transact, building trust incrementally"
+    },
+    {
+      "signal": "Fear of fraud drives manual bill review",
+      "product_implication": "Automated fraud detection with clear alerts and one-tap dispute initiation before auto-pay triggers"
+    },
+    {
+      "signal": "Spending time vs. income mismatch (weeks on $250 bike with high income)",
+      "product_implication": "Decision fatigue calculator showing time spent researching vs. hourly earning rate"
+    },
+    {
+      "signal": "Couples don't know how to have first positive money conversation",
+      "product_implication": "Guided money conversation templates with feeling-based prompts, not just numbers"
+    },
+    {
+      "signal": "People don't internalize their wealth trajectory",
+      "product_implication": "Future wealth projector showing 10, 20, 30-year compound growth scenarios with minimal new contributions"
+    },
+    {
+      "signal": "Difficulty transitioning from accumulation to spending mindset",
+      "product_implication": "Rich Life spending suggestions based on net worth percentile - 'Households like yours typically spend X on travel'"
+    },
+    {
+      "signal": "Separate trip planning creates relationship tension",
+      "product_implication": "Shared travel planning and budgeting space within the app with contribution visibility"
+    },
+    {
+      "signal": "Credit card debt from emotional spending hidden from partner",
+      "product_implication": "Optional debt transparency feature with partner notification when balances exceed threshold"
+    },
+    {
+      "signal": "Retirement account disparity causes concern but no action",
+      "product_implication": "Household retirement gap analyzer with automated catch-up contribution suggestions for lower-balance partner"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_178_How_to_Get_on_the_Same_Page_with_Your_Partner_about_Money.txt",
+    "input_tokens": 20557,
+    "output_tokens": 2829,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

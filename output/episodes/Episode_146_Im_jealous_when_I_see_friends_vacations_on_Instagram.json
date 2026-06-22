@@ -1,0 +1,223 @@
+{
+  "episode_title": "I'm jealous when I see friends' vacations on Instagram",
+  "people": {
+    "names": [
+      "Erik",
+      "Andrea",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Erik (44) and Andrea (43), married almost 16 years with three children (8th grade son, 6th grade daughter, 3rd grade son). Combined income $147,000. Net worth $132,000. Andrea is director of communications for an Anglican diocese; Erik does spiritual coaching. They've struggled with debt throughout their marriage and have conflicting approaches to money."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Chronic worrying as substitute for planning",
+      "description": "Spending decades feeling anxious about money without actually running numbers or creating actionable plans",
+      "evidence": "I feel like it's never going to be enough, which is what tells me that the problem is me. I have the scarcity mindset of, I'm always going to need more. I don't know that there will be a time when I say, oh, I feel secure.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Sporadic engagement with finances",
+      "description": "Cycles of attempting to budget followed by abandonment, creating no lasting financial progress",
+      "evidence": "We have spurts that trying to get on the same page, get on a budget, and have a conscious spending plan, but then we get tired, or busy, or just forget about it. Then a month later, we're back to the usual.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Aggressive conversation openers around money",
+      "description": "Starting money discussions with demands rather than collaborative framing, creating defensiveness",
+      "evidence": "I was already mad because we had already talked about this... I didn't feel bad about it because I already was feeling so angry. I just felt like I needed to just say, hey, throw down a gauntlet. This is what we're going to do.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "One partner stepping back from money management to reduce anxiety, creating imbalance",
+      "evidence": "And so when we got married, I was already meticulously tracking the money I had. It rolled over into me tracking the money we had. And then often when it wasn't much, Andrea would just get anxious about it, so she would step back.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Optimism without action",
+      "description": "Using faith and past survival as justification for not planning, dismissing partner's concerns",
+      "evidence": "It just always has been. I've always gotten through those times, and I'm a person of faith, so I have a trust, hopefully not a trust I want to take advantage of, but I have a trust that I think God's going to provide for us.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-deprivation as control mechanism",
+      "description": "Using restriction of spending as a way to feel powerful and safe when money feels uncertain",
+      "evidence": "Self-deprivation became the way I kept myself safe. So if I didn't spend the money, I somehow felt powerful and in control. If I spent the money, it was like I was suddenly vulnerable.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Talking about plans without implementation",
+      "description": "Discussing financial strategies like debt snowball but never actually executing them",
+      "evidence": "That's not reflected in this document, but that is what we have talked about... Talking about versus done. That's what we're going to do.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite knowing automation would help, continuing manual sporadic contributions because 'things have been tight' for 84 months",
+      "evidence": "I think the reason I haven't done that is things have been tight enough, especially for the last seven years or so. Every month I feel like I'm like, all right, we have money to put into our investment account. Do we have money?"
+    },
+    {
+      "bias": "Anchoring to parental behavior",
+      "manifestation": "Making major financial decisions based on what parents did rather than mathematical analysis",
+      "evidence": "I think it's based on that's what my parents did for me. I didn't have to worry about where's the money going to come from. They just paid for it because they had saved over the years."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Erik's tendency to enjoy money when available rather than save for future needs",
+      "evidence": "If you have it, then you spend it. And when you don't have it, you clamp down... When I had good months, I lived well."
+    },
+    {
+      "bias": "Availability heuristic",
+      "manifestation": "Andrea's scarcity mindset driven by vivid memories of father's job loss and financial trauma",
+      "evidence": "My dad lost his job when I was in high school... the people that he worked for, somehow they ended up scamming him... That was the narrative of scary, bad things or will happen to you with money."
+    },
+    {
+      "bias": "Social comparison bias",
+      "manifestation": "Evaluating financial adequacy based on friends' visible consumption rather than actual financial health",
+      "evidence": "I feel jealous of the fact that you get to go on these trips... my friend just got a brand new Toyota Sienna... we have these dumpy cars."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Prioritizing debt elimination over wealth building despite low interest rates, driven by fear of loss",
+      "evidence": "I just don't want to have debt. I don't want to have debt... Because I have a lot of shame around having debt. That I'm a bad person if I have debt."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around debt",
+      "description": "Debt triggers moral judgment of self-worth, creating paralysis rather than action",
+      "trigger": "Awareness of existing debt or discussions about debt"
+    },
+    {
+      "dynamic": "Anxiety-driven hypervigilance",
+      "description": "Constant monitoring and worry about money without productive outcomes, feels like necessary protection",
+      "trigger": "Any financial decision or awareness of spending"
+    },
+    {
+      "dynamic": "Resignation and emotional withdrawal",
+      "description": "Erik shuts down emotionally when money conversations become heated",
+      "trigger": "Andrea's aggressive opening of money conversations"
+    },
+    {
+      "dynamic": "Envy and inadequacy from social comparison",
+      "description": "Seeing friends' consumption creates feelings of failure and being 'behind'",
+      "trigger": "Instagram posts of vacations, friends' new purchases"
+    },
+    {
+      "dynamic": "Fear of children's future judgment",
+      "description": "Anxiety about being seen as failures by children if not providing financially",
+      "trigger": "Discussions about children's college or future needs"
+    },
+    {
+      "dynamic": "Fun deprivation in relationship",
+      "description": "Money anxiety crowds out positive experiences, even date nights become heavy discussions",
+      "trigger": "Any time together that could include spending or planning"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Zero investment contributions despite $1,350/month available",
+      "root_cause": "Emotional fixation on debt payoff over wealth building, shame-driven decision making",
+      "evidence": "Your belief about debt would've just cost you $786,000."
+    },
+    {
+      "misstep": "No automated savings or investments",
+      "root_cause": "Fear of not having enough 'in case' combined with chronic feeling that it's never the right time",
+      "evidence": "I would sporadically, occasionally put a hundred bucks in our investment account... Would it be more accurate to say this is zero? Not zero. I think it's close to zero."
+    },
+    {
+      "misstep": "Paying off low-interest debt (2.4%) rapidly instead of investing",
+      "root_cause": "Moral framing of debt as 'bad' regardless of interest rate mathematics",
+      "evidence": "We talked about the debt snowball. We're just going to roll it onto the next debt... So you're about to put 1,300 bucks a month for years towards low interest debt."
+    },
+    {
+      "misstep": "Making college savings decisions without running basic calculations",
+      "root_cause": "Emotional decision-making ('that's what my parents did') without numerical analysis",
+      "evidence": "I don't really have any logical answer for that... Well, we need to have it. We can't make multi-thousand-dollar decisions based on just a feeling."
+    }
+  ],
+  "money_scripts": [
+    "If you have debt, you're a bad person",
+    "If you stop being hypervigilant, everything will fall apart",
+    "We can't afford it (default response)",
+    "You need to make more money (directed at partner)",
+    "If you have money, spend it; when you don't, just get by",
+    "It's selfish to put yourself first financially",
+    "Good parents pay for their children's college",
+    "The past predicts the future - we've never had enough, so we never will",
+    "Money is how you show love (substitute for emotional availability)",
+    "God will provide, so detailed planning isn't necessary",
+    "We'll figure it out somehow",
+    "Saving is responsible; spending is irresponsible"
+  ],
+  "relationship_dynamics": [
+    "Worrier-dismisser dynamic: Andrea catastrophizes while Erik waves away concerns",
+    "Financial gatekeeper vs. avoider: Erik tracks meticulously, Andrea steps back to reduce anxiety then criticizes",
+    "Competing childhood scripts: Andrea's parents saved; Erik's didn't - neither approach examined",
+    "Income weaponization: Andrea suggests Erik should get a second job, implying he's not contributing enough",
+    "Conflict avoidance through resignation: Erik gives in to avoid arguments rather than reaching true agreement",
+    "Lost connection to dreaming together: money conversations have become so heavy they've stopped envisioning positive futures",
+    "Generational script transmission: daughter already says 'we can't afford it'"
+  ],
+  "breakthroughs_or_insights": [
+    "Andrea realizes worrying and planning are not the same thing - worrying is incomplete without action",
+    "Running numbers on college savings ($350/month x 48 months = $16,800) showed Andrea her goal was already achievable",
+    "Andrea realizes self-deprivation isn't keeping her safe - it's squeezing enjoyment from life without building security",
+    "Compound interest calculation ($1,300/month = $786,542) made the cost of debt-focused thinking visceral",
+    "Erik recognizes that saying 'we'll figure it out' dismisses Andrea's real concerns",
+    "Andrea gives herself permission to put herself first financially for possibly the first time",
+    "Both realize their children have time but they don't - shifting priority toward their own retirement",
+    "Recognition that money conversations can include dreaming and hope, not just 'heavy stuff'",
+    "Andrea realizes her daughter has absorbed 'we can't afford it' - generational transmission is happening now"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Users make major financial decisions without running basic calculations",
+      "product_implication": "Built-in calculators for common decisions (college savings, debt payoff vs investing) with simple inputs"
+    },
+    {
+      "signal": "Automation intentions never become automated because it 'never feels like the right time'",
+      "product_implication": "Guided automation setup with small starting amounts and gradual increase suggestions; 'just start' nudges"
+    },
+    {
+      "signal": "Social comparison to friends' visible consumption creates inadequacy",
+      "product_implication": "Progress tracking focused on personal goals rather than benchmarks; celebration of individual milestones"
+    },
+    {
+      "signal": "Couples have different money scripts creating conflict",
+      "product_implication": "Money personality assessment for couples; shared goal-setting tools; 'your money story' reflection prompts"
+    },
+    {
+      "signal": "Debt payoff prioritized over low-interest debt without understanding opportunity cost",
+      "product_implication": "Interest rate comparison tool showing cost of accelerated payoff vs. investing differential"
+    },
+    {
+      "signal": "No visibility into what 'enough' actually looks like numerically",
+      "product_implication": "Future projection tools showing retirement trajectory, goal timelines with current behavior"
+    },
+    {
+      "signal": "Sporadic saving behavior despite good intentions",
+      "product_implication": "Consistency tracking and streaks; gentle notifications when patterns break; one-tap resume automation"
+    },
+    {
+      "signal": "Money conversations default to 'heavy stuff' rather than dreaming",
+      "product_implication": "Rich life visioning prompts; bucket list savings goals with visual progress; couple's vision board feature"
+    },
+    {
+      "signal": "Users feel shame about financial position, creating avoidance",
+      "product_implication": "Judgment-free framing; 'starting fresh' narratives; progress from any starting point; private by default"
+    },
+    {
+      "signal": "Knowledge without implementation - 'I know I should automate but haven't'",
+      "product_implication": "Implementation nudges not just education; one-click setup flows; guided first-time automation"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_146_Im_jealous_when_I_see_friends_vacations_on_Instagram.txt",
+    "input_tokens": 21379,
+    "output_tokens": 3354,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

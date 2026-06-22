@@ -1,0 +1,226 @@
+{
+  "episode_title": "I carry the baby, the bills, and the stress",
+  "people": {
+    "names": [
+      "Monica",
+      "Michael",
+      "Ramit"
+    ],
+    "context": "Married couple (2 years together, 1 year married) with a one-year-old daughter. Monica is 36, Michael is 33. Combined income ~$233K. Monica earns ~$138K (operations director + private practice), Michael earns ~$95K across three jobs. Monica has been paying all household expenses while Michael pays down credit card debt from past overspending that led to an eviction."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through information withholding",
+      "description": "Michael consistently fails to share significant financial information with Monica, both positive (50% salary increase) and negative (eviction), leaving her to discover things accidentally or much later.",
+      "evidence": "\"This 95k number is fresh to me. I am hearing it for the first time live. That 95k is your new annual salary. I thought it was more around 65 to 75.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Emotional shutdown during money conversations",
+      "description": "Both partners shut down during financial discussions - Michael becomes defensive, Monica walks on eggshells, and conversations end without resolution.",
+      "evidence": "\"You'll probably see Michael shut down at some point, isolated guilt, shame. Defensive is not a feeling, but it's in there... It feels like I'm walking on eggshells, and then I eventually shut down. So we both end up in silence.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Grinding as problem-solving default",
+      "description": "Michael's automatic response to any financial challenge is to work more hours rather than optimize spending or communicate with his partner.",
+      "evidence": "\"So what about if I worked a couple extra shifts to make up that difference?\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Transaction-level tracking without big-picture awareness",
+      "description": "Both partners track individual transactions meticulously but have never combined finances or discussed assets, net worth, or household income as a unit.",
+      "evidence": "\"We definitely haven't had a collective side by side asset-debt conversation... Our monthly conversations are more budget focused and a spending accountability tool.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Convenience spending spiral",
+      "description": "Michael spent up to $50-60/day on airport food while working 90-110 hour weeks, consuming most of his earnings and contributing to eviction.",
+      "evidence": "\"Let's say 60... So you came home with 20 bucks, basically?\" \"Pretty much, yes, if that.\" \"Did you ever realize that before just now?\" \"When it led to me being evicted, yes.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Debt compartmentalization",
+      "description": "Monica completely ignores her $130K student loan debt because payments are deferred, treating it as if it doesn't exist while hyper-focusing on Michael's smaller credit card debt.",
+      "evidence": "\"Because I have deferred payments for-- again, truly, it's out of sight out of mind, which is a problem. I wasn't even thinking about my student loans. It's not even there.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Protective financial secrecy",
+      "description": "Monica hides their financial struggles from friends and family to protect Michael's image, preventing them from accessing support systems.",
+      "evidence": "\"Super protective of him. Very few people know our financial dynamic. I was so scared to tell anyone at all about the eviction.\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Monica anchored to an outdated mental model of their income (~$175K) and couldn't process that they actually make $233K, even after seeing the numbers.",
+      "evidence": "\"There is no way.\" and \"In my mind, it's way less than that.\""
+    },
+    {
+      "bias": "Present bias / Temporal discounting",
+      "manifestation": "Michael prioritizes immediate convenience (expensive airport food) over long-term financial stability, even when working specifically to earn money.",
+      "evidence": "\"To have the knowledge is amazing, but to be able to use it in practical time wasn't possible. Meaning working all those hours, there was no way I would come home and feel like cooking.\""
+    },
+    {
+      "bias": "Knowing-doing gap",
+      "manifestation": "Michael has strong financial knowledge (listens to Bloomberg, knows investment strategies, tracks Monica's 403b percentage) but fails to apply it to his own behavior.",
+      "evidence": "\"So he is very financially astute, which is ironic and also enraging.\""
+    },
+    {
+      "bias": "Mental accounting / Compartmentalization",
+      "manifestation": "Monica treats her $130K student loans as separate from their financial picture because payments are deferred, while obsessing over Michael's $12K credit card debt.",
+      "evidence": "\"What's so interesting is Michael's debt is very top of mind for me... I wasn't even thinking about my student loans.\""
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite dramatic income increases, neither partner adjusted their financial allocations, savings rates, or spending behavior to match their new reality.",
+      "evidence": "\"Your income has gone up dramatically, but you haven't changed your allocations, nor have you actually changed your feelings about money.\""
+    },
+    {
+      "bias": "Optimism bias (Dreamer personality)",
+      "manifestation": "Michael consistently believed the next shift, deal, or opportunity would solve financial problems rather than addressing systemic issues.",
+      "evidence": "\"It was probably more like the next five shifts to change a lot of things, or the next month or so would be a little bit better.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral preventing celebration",
+      "description": "Michael's deep shame about past financial failures prevents him from celebrating wins or sharing good news, perpetuating disconnection.",
+      "trigger": "Any financial achievement that doesn't meet his internal bar of 'enough' (which keeps moving)"
+    },
+    {
+      "dynamic": "Resentment building through unequal burden",
+      "description": "Monica carries all household expenses plus the mental load of financial planning, creating growing resentment she tries to suppress.",
+      "trigger": "Discovering Michael has surplus money he didn't disclose while she 'feels the pinch'"
+    },
+    {
+      "dynamic": "Trust erosion from past betrayal",
+      "description": "The eviction discovery early in their relationship created a foundational trust wound that colors all financial interactions.",
+      "trigger": "Any surprise financial information or perceived withholding"
+    },
+    {
+      "dynamic": "Protective minimizing",
+      "description": "Monica shrinks herself and softens her voice to avoid making Michael feel worse about the income gap, preventing authentic communication.",
+      "trigger": "Any conversation where her higher income might be highlighted"
+    },
+    {
+      "dynamic": "Feeling like an outsider at the table",
+      "description": "Michael experiences persistent feelings of inferiority and not belonging, describing himself as a 'leach' despite working 3 jobs.",
+      "trigger": "Financial discussions, income comparisons, any reminder of past failures"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Spending 40-60% of shift earnings on convenience food while working to earn money",
+      "root_cause": "Exhaustion-driven decision making combined with no meal planning; work-to-spend-to-work cycle",
+      "evidence": "\"So you came home with 20 bucks, basically?\" \"Pretty much, yes, if that.\""
+    },
+    {
+      "misstep": "Not adjusting investment/savings rates after major income increases",
+      "root_cause": "Identity lag - still feeling/acting poor despite earning significantly more",
+      "evidence": "\"The raise of another 20k was still shocking, but we never adjusted.\""
+    },
+    {
+      "misstep": "Maintaining separate finances with no visibility into combined household picture",
+      "root_cause": "Avoidance of vulnerability; protecting individual autonomy over building partnership",
+      "evidence": "\"It was the first time we had done something financially together, like seeing our finances together for the first time.\""
+    },
+    {
+      "misstep": "Eating out 4+ times per week at Chick-fil-A while carrying $12K credit card debt",
+      "root_cause": "Convenience prioritization; underestimating cumulative small expenses",
+      "evidence": "\"Currently, probably four times a week.\" \"Four times a week? That's crazy.\""
+    },
+    {
+      "misstep": "Completely ignoring $130K student loan debt while it accrues",
+      "root_cause": "Psychological overwhelm leading to denial; treating deferred debt as non-existent",
+      "evidence": "\"I wasn't even thinking about my student loans. It's not even there.\""
+    },
+    {
+      "misstep": "$204/month on subscriptions while carrying credit card debt",
+      "root_cause": "Subscription creep; not reviewing recurring expenses against current priorities",
+      "evidence": "\"Spending 204 bucks when you have credit card debt of thousands of dollars, over $10,000. It just doesn't make sense to me.\""
+    }
+  ],
+  "money_scripts": [
+    "I'm only valuable if I'm useful/working (Swiss Army knife mentality)",
+    "Asking for help is burdening others",
+    "I don't deserve to celebrate until everything is perfect",
+    "Men should be providers - earning less makes me a failure/leach",
+    "I'm not expecting to be a millionaire (limiting belief about wealth potential)",
+    "Debt over a certain amount is just something you live with forever",
+    "Tracking transactions = being good with money",
+    "The next opportunity will fix everything",
+    "Talking about money problems makes them worse",
+    "If I share bad news, I'll be abandoned"
+  ],
+  "relationship_dynamics": [
+    "Pursuer-withdrawer pattern: Monica seeks financial information, Michael shuts down",
+    "Protector-protected inversion: Monica protects Michael's image externally while carrying financial burden",
+    "One partner holds all household expenses while the other focuses on individual debt",
+    "Information asymmetry: Michael knows Monica's retirement details but she doesn't know his income",
+    "Walking on eggshells: Both avoid full honesty to prevent conflict",
+    "Parent-child dynamic: Monica checks Michael's spending like monitoring a teenager",
+    "Income disparity creating power imbalance feelings despite neither wanting that dynamic",
+    "Trust deficit from early relationship betrayal (eviction secret) affecting all money conversations"
+  ],
+  "breakthroughs_or_insights": [
+    "Realizing they make $233K/year combined - completely reframing their financial identity",
+    "Michael recognizing his Swiss Army knife metaphor means he sees himself as a tool, not a partner",
+    "Monica discovering she has $130K in debt she'd mentally ignored",
+    "Understanding that tracking every transaction while ignoring net worth is 'one-dimensional'",
+    "Seeing that $100/month extra toward student loans shaves 7 years off payoff timeline",
+    "Michael practicing sharing good news with emotion and what it means to him",
+    "Recognizing they can be 'debt free by 45' with aggressive payoff - a concrete, achievable vision",
+    "Understanding that income increases require active reallocation decisions, not passive continuation"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple doesn't know their combined household income despite both tracking expenses individually",
+      "product_implication": "Household income dashboard that aggregates all income sources and shows combined earning power prominently"
+    },
+    {
+      "signal": "One partner discovers major financial information (salary, debt payoff timeline) during conversation rather than proactively",
+      "product_implication": "Partner notification system for significant financial events (income changes, debt milestones, account changes)"
+    },
+    {
+      "signal": "Deferred student loans treated as non-existent until forced to confront them",
+      "product_implication": "Debt visibility feature that shows deferred debts growing over time with projected payoff scenarios"
+    },
+    {
+      "signal": "High convenience spending (fast food 4x/week) not connected to debt payoff goals",
+      "product_implication": "Goal trade-off calculator showing 'X meals out = Y months longer on debt payoff'"
+    },
+    {
+      "signal": "Extra $100/month toward debt shaves 7 years - this math was revelatory",
+      "product_implication": "Interactive debt payoff slider showing time saved with incremental payment increases"
+    },
+    {
+      "signal": "Income increased 50% but no behavioral changes followed",
+      "product_implication": "Income change detection with prompted reallocation wizard ('Your income increased - where should the extra go?')"
+    },
+    {
+      "signal": "Subscriptions and small recurring expenses add up without review",
+      "product_implication": "Subscription audit tool that surfaces recurring charges and shows cumulative annual cost"
+    },
+    {
+      "signal": "Both partners track individually but have no shared financial view",
+      "product_implication": "Joint account view with individual spending allowances clearly delineated - 'yours, mine, ours' visualization"
+    },
+    {
+      "signal": "Celebration of wins doesn't happen - salary increase, debt payoff progress go unacknowledged",
+      "product_implication": "Milestone celebration prompts with shareable achievements for partners"
+    },
+    {
+      "signal": "Net worth calculation was 'tragic' revelation despite regular transaction tracking",
+      "product_implication": "Net worth dashboard as primary view, not transaction-level detail, with trend over time"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_220_I_carry_the_baby_the_bills_and_the_stress.txt",
+    "input_tokens": 30358,
+    "output_tokens": 3476,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

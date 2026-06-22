@@ -1,0 +1,193 @@
+{
+  "episode_title": "We make $245K. Why do I have to ask my wife for dinner money?",
+  "people": {
+    "names": [
+      "Brad",
+      "Angie",
+      "Ramit Sethi"
+    ],
+    "context": "Brad (55) and Angie (56), married 10 years, second marriage for both. Six adult children between them, now empty nesters. Combined income $245,000 in Wisconsin. Angie is a cancer survivor. Planning to sell house and travel in RV within 2-5 years, but have only $3,000 in savings and $433,000 in debt."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial delegation as avoidance",
+      "description": "Brad completely outsourced all financial management to Angie for 10 years, taking no ownership of household finances despite being capable.",
+      "evidence": "I'm not saying it's right that I took the easy route and let her handle everything. But that's definitely what I did.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Perpetual catch-up mentality",
+      "description": "Despite high income, the couple operates in constant reactive mode, never building a buffer or getting ahead of expenses.",
+      "evidence": "I've been using YNAB for a year and a half and trying to get a month ahead in there, but I just can't seem to do it, and it doesn't make any sense to me.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Phantom spending attribution",
+      "description": "Angie attributes overspending to mysterious external forces rather than her own choices, avoiding accountability.",
+      "evidence": "I go through these things where I think somebody is just siphoning money off my account. It's just happening. Somebody else.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Guilt-driven concealment of purchases",
+      "description": "Angie hides purchases from Brad not out of fear of his reaction, but from internalized shame about spending.",
+      "evidence": "I just bought one of the little Roomba vacuum... and I felt totally guilty about it. I didn't even tell him I did it, not because I'm afraid he is going to be upset about the money at all, but because it feels like a shameful purchase.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Self-deprivation on small items while overspending on large ones",
+      "description": "Brad refuses to buy new clothes (going to Goodwill) while the couple spends $40K+ on home renovations.",
+      "evidence": "She's like, you don't need to do that, honey. We have money. You can go buy new clothes. It just seems extravagant when I can buy a really nice shirt that is $5 versus a $40 shirt.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Magical thinking about future finances",
+      "description": "Angie approaches major financial decisions with a 'we'll figure it out' mentality rather than concrete planning.",
+      "evidence": "I'm the kind of person, for good or bad, probably bad, that says experiences matter and I tend to think, we'll figure it out when you get there. And that's not good.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Brad justifies expensive home renovations because he does the labor himself, mentally separating 'materials' from 'extravagance' while the total cost remains high.",
+      "evidence": "I feel like that's the compromise that I make in my head. Like, yeah, we took out this loan, but I'm going to do all the work myself, so it's not as bad."
+    },
+    {
+      "bias": "Anchoring to childhood reference points",
+      "manifestation": "Angie still defines 'wealthy' by an 8th-grade classmate's possessions (30 pairs of shoes, circle driveway), unable to update her wealth identity despite earning top 5% income.",
+      "evidence": "I still judge somebody who's wealthy by an eighth grade experience of me sitting in a social studies class and this girl that was in my school that we all knew was the rich one."
+    },
+    {
+      "bias": "Social comparison bias (downward)",
+      "manifestation": "Brad compares himself to people with more toys (boats, hunting land, vacation homes) to justify that they're not overspending, rather than comparing to financial benchmarks.",
+      "evidence": "I know people that have a second vacation home, and they have hunting land that they go to, and they have a boat and a Harley... I don't feel like we have all these toys that guys have my age."
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "The couple plans to buy an RV and travel in 2 years despite having only $3,000 in savings and $433,000 in debt.",
+      "evidence": "We were talking like two... I'm hoping around 80 or 90,000 because we get a used one."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Angie prioritizes immediate gratification (home renovations, purchases) over long-term goals (RV travel, retirement savings).",
+      "evidence": "I figure I make a good living and I deserve it... I want my children to have things."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around spending",
+      "description": "Angie feels shame about purchases even when they're affordable, hiding them and feeling guilty rather than enjoying them.",
+      "trigger": "Any discretionary purchase, even functional items like a robotic vacuum"
+    },
+    {
+      "dynamic": "Emasculation through financial dependence",
+      "description": "Brad feels reduced to a child when he has to ask Angie for money, losing the independence that was core to his identity since childhood.",
+      "trigger": "Having to call Angie to request money transfers, especially in front of friends"
+    },
+    {
+      "dynamic": "Conflict avoidance through topic shutdown",
+      "description": "Brad would 'blow up' and get louder when Angie raised money concerns, causing her to gloss over problems rather than address them.",
+      "trigger": "Angie bringing up debt consolidation or financial concerns"
+    },
+    {
+      "dynamic": "Compensatory spending from childhood deprivation",
+      "description": "Angie spends to give herself and her children what she couldn't have growing up, driven by unresolved feelings of scarcity.",
+      "trigger": "Making 'a good living' activates desire to have what was previously unattainable"
+    },
+    {
+      "dynamic": "Emotional minimization as coping",
+      "description": "Brad deflects emotional questions with rationalizations, minimizing disappointment to avoid vulnerability.",
+      "trigger": "Being asked how he feels about not being able to achieve the RV dream"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Taking a HELOC to fund home renovations while having minimal savings",
+      "root_cause": "Culturally acceptable 'investment' framing of home improvements masks discretionary spending; inability to distinguish wants from needs",
+      "evidence": "We took out a HELOC not too long ago to do some projects around the house. We went through that pretty quickly on some of these projects."
+    },
+    {
+      "misstep": "Spending $40,000+ on home renovations (pond, tree removal, bathroom) while planning to sell the house in 2 years",
+      "root_cause": "Disconnection between stated goals (RV life) and actual spending behavior; inability to delay gratification",
+      "evidence": "We built a pond in our backyard, so that was about 15, $20,000 probably... tree removal... about at least, I think 10,000."
+    },
+    {
+      "misstep": "Only contributing 8% to Angie's 401k out of fear",
+      "root_cause": "Scarcity mindset and fear of not having cash access, despite high income and being in mid-50s with inadequate retirement savings",
+      "evidence": "And mine's only at 8% because I was too scared to do too much."
+    },
+    {
+      "misstep": "Sending Brad on vacation without adequate funds, requiring multiple emergency transfers",
+      "root_cause": "Magical thinking about money ('we'll figure it out') combined with lack of buffer savings",
+      "evidence": "He had to reach out to me three times because I just didn't have any cash."
+    }
+  ],
+  "money_scripts": [
+    "I deserve nice things because I worked hard and didn't have them growing up",
+    "Wealthy people are 'other' - not people like us",
+    "Doing manual labor yourself makes expensive purchases acceptable",
+    "Money talk is uncomfortable and should be avoided",
+    "It will all work out somehow",
+    "Men should be financially independent and not have to ask for money",
+    "Spending on home improvements is an investment, not extravagance",
+    "Simple people don't need fancy things (while actually spending significantly)",
+    "Experiences justify spending we can't afford",
+    "Talking about feelings around money is weakness"
+  ],
+  "relationship_dynamics": [
+    "One partner (Angie) controls all finances while the other (Brad) completely abdicates responsibility",
+    "Financial controller feels burdened but also derives identity/control from the role",
+    "Non-managing partner experiences loss of autonomy and regression to childhood dynamics",
+    "Money conversations trigger defensiveness, leading to avoidance",
+    "One partner hides purchases from the other due to shame (not fear of judgment)",
+    "Misaligned on timeline and feasibility of major goals (RV retirement)",
+    "Provider role expectations create pressure to minimize problems ('it's going to be okay')"
+  ],
+  "breakthroughs_or_insights": [
+    "Angie realized she doesn't know how to ask for help from Brad and has been keeping financial stress inside",
+    "Recognition that they're getting 'the worst of both worlds' - playing small mentally while actually overspending",
+    "Brad connected his childhood paper route independence to his current frustration at having to ask for dinner money",
+    "Acknowledgment that their 'simple people' narrative is incongruent with their actual spending ($40K renovations, HELOC)",
+    "Understanding that high income doesn't automatically translate to feeling wealthy - it requires intentional management"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "One partner has no visibility into household finances despite wanting to be involved",
+      "product_implication": "Dual-user dashboard with graduated onboarding - start non-managing partner with read-only access to simple summaries, progress to ownership of specific categories"
+    },
+    {
+      "signal": "Inability to maintain a buffer despite using budgeting software (YNAB) for 18 months",
+      "product_implication": "Automated buffer enforcement - prevent spending from dipping below a user-defined minimum, with graduated warnings as buffer depletes"
+    },
+    {
+      "signal": "Card declines at unexpected moments due to lack of real-time balance awareness",
+      "product_implication": "Proactive low-balance alerts pushed to both partners when spending account drops below threshold, not just at point of decline"
+    },
+    {
+      "signal": "No connection between stated long-term goals (RV in 2 years) and current spending behavior",
+      "product_implication": "Goal-linked spending feedback - show impact of current purchases on timeline to major goals ('This purchase delays your RV goal by 2 weeks')"
+    },
+    {
+      "signal": "Shame around discretionary purchases leads to hiding behavior",
+      "product_implication": "Guilt-free spending categories with pre-approved amounts - normalize discretionary spending within budget as 'already decided'"
+    },
+    {
+      "signal": "One partner doesn't know household income or basic financial position",
+      "product_implication": "Monthly financial snapshot for couples - automated simple summary sent to both partners showing income, spending vs. budget, progress toward goals"
+    },
+    {
+      "signal": "Difficulty tracking true cost of major initiatives (Mexico trip, home renovations)",
+      "product_implication": "Project-based spending tracker - aggregate all spending tagged to a specific goal/project and show running total vs. original estimate"
+    },
+    {
+      "signal": "Fear of investing 'too much' despite being behind on retirement",
+      "product_implication": "Retirement readiness calculator integrated with contribution controls - show projected outcomes of different contribution levels to reduce fear"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_144_We_make_245K_Why_do_I_have_to_ask_my_wife_for_dinner_money.txt",
+    "input_tokens": 20058,
+    "output_tokens": 3104,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

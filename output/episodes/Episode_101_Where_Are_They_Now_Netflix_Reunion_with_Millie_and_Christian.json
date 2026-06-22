@@ -1,0 +1,164 @@
+{
+  "episode_title": "Where Are They Now: Netflix Reunion with Millie and Christian",
+  "people": {
+    "names": [
+      "Millie",
+      "Christian",
+      "Ramit Sethi"
+    ],
+    "context": "Newly married couple, children of immigrants. Christian works for the federal government earning ~$147k with availability pay; Millie recently started a job at $35/hour (~$70k) after being primarily focused on real estate and MLM. They own rental property generating positive cash flow. This is a follow-up episode approximately one year after filming the Netflix show."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial compartmentalization in relationships",
+      "description": "Each partner managed separate financial domains without transparency - Christian handled stocks, Millie handled MLM income - with neither knowing the details of the other's activities",
+      "evidence": "You asked me, 'Hey, do you know how much she makes?' I had no answer for you. It's something we just didn't discuss. I handled the stocks, she handled her MLM.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Loss aversion preventing rational decision-making",
+      "description": "Holding onto a losing stock investment and creating arbitrary future price targets rather than accepting the loss and reallocating capital",
+      "evidence": "So we bought in at $65 a share. So once it goes back up to $40 a share– I'll sell. Yes... Um, it's at 18.35.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Ego-driven financial splitting",
+      "description": "Insistence on 50/50 expense splitting regardless of income disparity, driven by desire to maintain independence rather than optimize for household financial health",
+      "evidence": "She was always a person right down the middle. Everything had to be 50/50. She was always that kind of person... she was always stead set in her way of, no, 50/50. I want to put up my share.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Sunk cost justification for MLM continuation",
+      "description": "Maintaining MLM membership specifically because it covers the car payment that the MLM required, creating circular financial logic",
+      "evidence": "So I still haven't terminated my account, and I still don't plan on it because the money that it does make me pays for the car.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Automation as emotional relief mechanism",
+      "description": "Setting up automated savings removed ongoing decision stress and enabled guilt-free spending on pre-planned expenses",
+      "evidence": "So I feel peace, literally. I don't have to stress about that. I already have saved for it. My sister had her bachelorette two, three weeks ago. I already had the money saved for it.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Christian refuses to sell DraftKings stock despite massive losses, setting arbitrary future price targets to justify holding",
+      "evidence": "I guess part of me does not want to let go yet with I guess the hopes. But I've spoke– Millie and I have discussed this, and I think we've set a target loss of price."
+    },
+    {
+      "bias": "Confirmation bias / Survivorship reasoning",
+      "manifestation": "When the stock price increases slightly, Christian interprets this as validation of his strategy to hold rather than recognizing the overall poor decision",
+      "evidence": "We haven't sold DraftKings. Remember DraftKings, the one that we lost 80 or 90,000 on?... It's going up actually."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Millie refuses to terminate MLM account despite questionable returns because the current state feels safer than making a change",
+      "evidence": "I don't feel like I should terminate because then that's now one more huge bill that I'm going to have."
+    },
+    {
+      "bias": "Overconfidence bias",
+      "manifestation": "Couple assumed they would be 'golden children' with perfect finances, blind to their own problematic patterns",
+      "evidence": "Ramit, we thought we were going to be the golden children of this show. We thought you were going to come in here and be like, you know what, I'm just going to leave because you guys are perfect."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Guilt around spending despite having money",
+      "description": "Even after calculating they have more spending money than expected, both partners feel uncomfortable actually spending it",
+      "trigger": "Having guilt-free spending money identified in their budget"
+    },
+    {
+      "dynamic": "Pride and identity protection around financial independence",
+      "description": "Millie's resistance to getting a traditional job was tied to ego and identity as an entrepreneur after a bad boss experience",
+      "trigger": "The suggestion of working for someone else"
+    },
+    {
+      "dynamic": "Intergenerational pride and obligation",
+      "description": "Christian experiences intense emotion around fulfilling his immigrant parents' sacrifices through financial success",
+      "trigger": "Telling his mother about plans to retire her; her expressing pride in him"
+    },
+    {
+      "dynamic": "Relief through financial structure",
+      "description": "Implementing automated systems created emotional peace and reduced relationship stress",
+      "trigger": "Having pre-allocated money for predictable expenses"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Invested approximately $100k in DraftKings stock without spousal communication, losing $80-90k",
+      "root_cause": "Financial compartmentalization in relationship; treating 'my money' as separate from household money; gambling mentality with investments",
+      "evidence": "Hey, do you want me to buy a $100,000 of DraftKings, or do I have to do it without telling you?"
+    },
+    {
+      "misstep": "Acquired expensive Cadillac ($669/month) mandated by MLM",
+      "root_cause": "MLM structure requiring visible 'success' markers; sunk cost mentality keeping her in the MLM to justify the car",
+      "evidence": "The money that it does make me pays for the car... I don't feel like I should terminate because then that's now one more huge bill."
+    },
+    {
+      "misstep": "Not tracking MLM income accurately",
+      "root_cause": "Avoidance of confronting potentially uncomfortable financial reality; lack of business accounting discipline",
+      "evidence": "I honestly haven't even calculated. I didn't prepare well for that question."
+    }
+  ],
+  "money_scripts": [
+    "Relationships should be 50/50 financially regardless of income differences",
+    "Working for someone else means losing freedom and control",
+    "If I hold onto a losing investment long enough, it will recover",
+    "Children of immigrants must achieve financial success to honor parents' sacrifices",
+    "Having money saved means you shouldn't spend it (spending guilt)",
+    "Financial success means building an 'empire' and generational wealth",
+    "Separate money means separate domains of control in a relationship"
+  ],
+  "relationship_dynamics": [
+    "Historical pattern of financial siloing - each partner managing separate domains without transparency",
+    "Shift from competitive (50/50) to collaborative (proportional) financial arrangement after intervention",
+    "One partner (Christian) willing to contribute more but respecting other's autonomy needs",
+    "External intervention (Ramit/show) served as catalyst for difficult conversations",
+    "Marriage milestone prompted shift from 'boyfriend/girlfriend' mindset to 'forever' partnership mentality"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognizing that proportional contribution isn't about keeping score but about being 'one team working towards one goal'",
+    "Understanding that ego was preventing optimal financial partnership: 'a relationship shouldn't have egos'",
+    "Millie accepting that getting a stable job doesn't diminish her entrepreneurial identity",
+    "Discovering automation removes emotional burden of repeated financial decisions",
+    "Realizing they have permission to spend on their 'rich life' today, not just save for the future",
+    "Acknowledging they weren't as financially optimized as they believed: 'you just kept calling us out on all our bullshit'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple had no visibility into each other's investment and side-income activities",
+      "product_implication": "Joint dashboard showing all household income sources and investment positions with optional notifications for large transactions"
+    },
+    {
+      "signal": "Needed external help to calculate proportional contribution percentages",
+      "product_implication": "Automatic proportional bill-splitting calculator based on income ratios with suggested contribution amounts"
+    },
+    {
+      "signal": "Manual calculation required to know if side business (MLM) was actually profitable",
+      "product_implication": "Side hustle/gig income tracker with automatic expense categorization and true profit calculation"
+    },
+    {
+      "signal": "Setting up automated savings across multiple accounts was transformational but required reading a book to implement",
+      "product_implication": "Guided automation setup wizard that walks users through creating sub-accounts for specific goals with automatic transfers"
+    },
+    {
+      "signal": "Guilt about spending even when budget allows it",
+      "product_implication": "Guilt-free spending notifications: 'You've saved for this! Your bachelorette fund has $X ready to use'"
+    },
+    {
+      "signal": "Stock loss tracking and arbitrary 'sell' targets set without structure",
+      "product_implication": "Investment position tracker with pre-set stop-loss alerts and prompts to reconsider holding positions below original targets"
+    },
+    {
+      "signal": "Difficulty having proactive money conversations without external prompting",
+      "product_implication": "Scheduled 'money date' reminders with suggested conversation topics based on recent financial activity"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_101_Where_Are_They_Now_Netflix_Reunion_with_Millie_and_Christian.txt",
+    "input_tokens": 9742,
+    "output_tokens": 2459,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

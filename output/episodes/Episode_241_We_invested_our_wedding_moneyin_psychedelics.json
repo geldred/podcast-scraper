@@ -1,0 +1,218 @@
+{
+  "episode_title": "Episode 241: We invested our wedding money in psychedelics",
+  "people": {
+    "names": [
+      "Finn",
+      "Luna",
+      "Monica",
+      "Antonio",
+      "Ramit Sethi",
+      "Cassandra"
+    ],
+    "context": "Two couples featured in a live episode. Finn and Luna are married, run a pet-sitting business, have ~$320k net worth but no financial system in place. Monica and Antonio are married with an 18-month-old, combined income ~$235k, live with Monica's parents, both from immigrant families with histories of financial loss. Cassandra is Ramit's wife who briefly discusses their relationship with money."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Lifestyle inflation without income adjustment",
+      "description": "Continuing previous spending levels after reducing work hours or changing income",
+      "evidence": "\"I never made that adjustment... I recently scaled back hours at work. Have you changed your spending to reflect the hours that you've cut? Honestly, no.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Spending to the balance",
+      "description": "Spending whatever is available in checking account until replenished, regardless of income level",
+      "evidence": "\"If I have the money, for example, in my checking account, then it will get spent until it gets replenished.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "One partner gives in and stops engaging with financial decisions to avoid conflict",
+      "evidence": "\"I just gave in and stopped fighting about it.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Frugality on small items while making large speculative bets",
+      "description": "Fighting over $7 cherry juice while holding $160k in Bitcoin and $2k in psychedelic stocks",
+      "evidence": "\"Cherry juice... It could be 7, $8 a bottle\" combined with \"160,000 of 240 is Bitcoin\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Investment paralysis leading to cash hoarding",
+      "description": "Cashing out investments due to fear of market volatility, keeping money in low-return accounts",
+      "evidence": "\"I actually just am not really sure that stocks are super stable, and so I thought two in the hand is worth one in the bush, so I took it out just in case.\"",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Zero monthly investment contribution despite having investments",
+      "description": "Having accumulated investment assets but contributing nothing monthly, breaking the habit of regular investing",
+      "evidence": "\"Investments at 0%. Now that is quite interesting because you see 0% invested, but yet you have 240,000 invested.\"",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing immediate purchases (van, car, organic food) over long-term investment contributions",
+      "evidence": "\"We took a couple thousand dollars from our wedding gifts and we bought mushroom stocks.\""
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Monica anchors to needing double their income ($40k/month) to feel financially secure, an arbitrary number",
+      "evidence": "\"What's the number? I don't know. 40k a month. Where'd that come from? Just twice as much as what we have.\""
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Pulling money out of investments due to fear of market crash, despite missing out on gains",
+      "evidence": "\"I actually just am not really sure that stocks are super stable, and so I thought two in the hand is worth one in the bush.\""
+    },
+    {
+      "bias": "Survivorship bias",
+      "manifestation": "Finn's confidence in crypto after gains, without understanding the risk that led to those gains",
+      "evidence": "\"Half of that is-- 160,000... And hey, that's why I want to talk to you, man.\""
+    },
+    {
+      "bias": "Availability heuristic",
+      "manifestation": "Both families' real estate losses in 2008 making them overly fearful of homeownership",
+      "evidence": "\"We have histories of being burned in real estate. Her parents have that history... My parents. I even went through it in 2008.\""
+    },
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Treating wedding gift money as 'play money' for speculative investments while being frugal elsewhere",
+      "evidence": "\"We took a couple thousand dollars from our wedding gifts and we bought mushroom stocks.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Inherited financial anxiety",
+      "description": "Carrying parents' financial stress into adulthood despite earning significantly more",
+      "trigger": "Any financial decision or discussion about money triggers childhood feelings of scarcity"
+    },
+    {
+      "dynamic": "Obligation-driven guilt",
+      "description": "Feeling that enjoying money or prioritizing self is a betrayal of parents' sacrifice",
+      "trigger": "Contemplating spending on themselves or their own future rather than supporting parents"
+    },
+    {
+      "dynamic": "Dreamer-realist tension",
+      "description": "One partner's optimistic financial fantasies creating anxiety in the more practical partner",
+      "trigger": "Discussions about major purchases, location changes, or business ventures"
+    },
+    {
+      "dynamic": "Success without permission",
+      "description": "High earners feeling they cannot acknowledge their success because it contradicts their origin story",
+      "trigger": "Being asked directly if they have a high income or are doing well financially"
+    },
+    {
+      "dynamic": "Financial stress as familiar comfort",
+      "description": "Unconsciously recreating feelings of financial inadequacy because it's familiar",
+      "trigger": "Setting unrealistic financial goals that ensure perpetual feelings of falling short"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Concentrated investment in highly speculative assets (66% of investments in Bitcoin)",
+      "root_cause": "Lack of investment education combined with early crypto success creating false confidence",
+      "evidence": "\"160,000 of 240 is Bitcoin?\""
+    },
+    {
+      "misstep": "Cashing out $100k from stock investments to hold in cash",
+      "root_cause": "Fear of market volatility and lack of understanding of long-term investing principles",
+      "evidence": "\"I took it out just in case, like if it were to crash or something. Then at least I would have half of it.\""
+    },
+    {
+      "misstep": "Zero percent monthly investment contributions despite high income",
+      "root_cause": "No automated system in place, treating investing as optional rather than mandatory",
+      "evidence": "\"Investments at zero. That's interesting. Savings at 1%. Guilt-free spending at 31%.\""
+    },
+    {
+      "misstep": "Spending 31% on guilt-free spending with 0% going to investments",
+      "root_cause": "Lifestyle creep and lack of conscious spending plan alignment with long-term goals",
+      "evidence": "\"Guilt-free spending at 31%. What? What are y'all spending on?\""
+    },
+    {
+      "misstep": "Buying physical gold as an investment",
+      "root_cause": "Following alternative investment advice without understanding opportunity cost",
+      "evidence": "\"Oh yeah, I got some gold... It's about 16, 2,000, something like that.\""
+    }
+  ],
+  "money_scripts": [
+    "We can't afford it (scarcity mindset from childhood)",
+    "People with money attained it in a negative way",
+    "Rich people stepped on others to get where they are",
+    "Money is stressful and causes conflict",
+    "I need to take care of everyone else before myself",
+    "My parents sacrificed everything so I must repay them",
+    "No amount will ever be enough",
+    "Stocks aren't stable - cash is safer",
+    "Success is one deal away (dreamer mentality)",
+    "Having a plan means stressing about money",
+    "We're unsophisticated with money",
+    "Twice as much income would solve my problems"
+  ],
+  "relationship_dynamics": [
+    "Dreamer vs. realist dynamic creating recurring conflict about major financial decisions",
+    "One partner giving up on financial discussions to avoid conflict",
+    "Frugality disagreements masking deeper values misalignment",
+    "One partner holding 'veto power' over the other's financial dreams (van, MLM)",
+    "Shared immigrant family background creating unspoken expectations about supporting parents",
+    "Different risk tolerances (one cashes out investments, other buys crypto)",
+    "One partner more self-aware about finances than the other"
+  ],
+  "breakthroughs_or_insights": [
+    "Luna acknowledging she is a dreamer and needs to become more of a planner",
+    "Monica realizing she unconsciously set impossible standards to recreate familiar feelings of inadequacy",
+    "Recognition that high income doesn't equal feeling financially secure - mindset work needed",
+    "Understanding that building wealth shouldn't require wild speculation",
+    "Finn realizing he was 'out of touch with our real numbers'",
+    "Monica reframing savings as 'freedom' rather than just preparation for obligations",
+    "Both couples recognizing the need to learn the 'language of money' together"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Users with no automated investment contributions despite having investment accounts",
+      "product_implication": "Automatic investment prompt when detecting stagnant investment accounts with regular income deposits"
+    },
+    {
+      "signal": "Users cashing out investments during non-emergency periods due to fear",
+      "product_implication": "Educational intervention showing historical market recovery data when withdrawal is initiated"
+    },
+    {
+      "signal": "Spending categories dramatically out of balance (31% guilt-free, 0% investments)",
+      "product_implication": "Visual spending balance dashboard with suggested reallocations based on goals"
+    },
+    {
+      "signal": "Users don't adjust spending after income changes",
+      "product_implication": "Income change detection with automatic budget rebalancing suggestions"
+    },
+    {
+      "signal": "Users feel they don't have enough despite objectively strong financial position",
+      "product_implication": "Comparative benchmarking feature showing how user compares to peers, with celebratory milestones"
+    },
+    {
+      "signal": "Couples with misaligned money dials and no shared financial language",
+      "product_implication": "Couples onboarding flow that surfaces individual money values before merging accounts/views"
+    },
+    {
+      "signal": "High concentration in speculative assets without understanding risk",
+      "product_implication": "Portfolio diversification score with risk alerts for concentration in single assets"
+    },
+    {
+      "signal": "Users who never had basic financial accounts (IRAs, credit cards) need guided setup",
+      "product_implication": "Financial foundations checklist with one-click account opening integrations"
+    },
+    {
+      "signal": "Users supporting aging parents need visibility into multi-generational financial planning",
+      "product_implication": "Family financial planning module with shared visibility options for extended family support"
+    },
+    {
+      "signal": "Emergency fund provided freedom during layoff - users need to see this value proactively",
+      "product_implication": "Emergency fund runway calculator showing 'months of freedom' metric prominently"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_241_We_invested_our_wedding_moneyin_psychedelics.txt",
+    "input_tokens": 19672,
+    "output_tokens": 2894,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

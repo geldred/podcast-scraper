@@ -1,0 +1,188 @@
+{
+  "episode_title": "I thought he was the problem but it's me",
+  "people": {
+    "names": [
+      "Evelyn",
+      "Mike",
+      "Ramit Sethi",
+      "Drew",
+      "Mikey"
+    ],
+    "context": "Evelyn and Mike are both 41, married with three daughters (ages 8, 7, and 4), from Minneapolis. Combined gross income of $317,904 with $1.5M net worth. Evelyn recently started working in private sector, historically out-earned Mike. Drew and Mikey are returning guests from Netflix's How to Get Rich, providing follow-up on their financial journey."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Evelyn deliberately avoids learning about household finances while simultaneously criticizing spending decisions, creating a pattern where she maintains ignorance to justify continued anxiety",
+      "evidence": "Because it's easier than actually knowing my finances to just round down to whatever's cheapest.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Micro-policing small purchases",
+      "description": "Constant scrutiny of insignificant purchases despite substantial wealth, using small expenses as proxy battles for deeper anxieties",
+      "evidence": "Even today we were discussing the L train ticket and how it's $5 for a single day pass and she's like, well, we got to use as the L more to maximize that $5.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Deflection through humor when emotionally vulnerable",
+      "description": "Using jokes, sarcasm, and storytelling to avoid engaging with uncomfortable emotional truths about money",
+      "evidence": "I noticed that when things get honest, you go back into storytelling. And your stories are sometimes jokes. They're sometimes jabs.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Running from financial totals",
+      "description": "Physical and emotional avoidance of knowing costs, rooted in childhood behavior",
+      "evidence": "I would always run away at the end when my mom was totaling the– you know the cash register gives you a receipt and totals the bill. And I just remember viscerally always wanting to run away.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-imposed suffering as virtue",
+      "description": "Treating financial restriction and worry as morally correct behavior, equating spending less with being a better person",
+      "evidence": "I'm just going to say, we're sitting in a car frequently on a long car trip, and I'm telling him about my hopes and dreams... all of a sudden he goes– and I'm like, 'Oh, is there a nude lady outside?' And no, it's a lake.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Catastrophizing partner's potential spending",
+      "description": "Immediately assuming worst-case scenarios about partner's spending intentions when given any flexibility",
+      "evidence": "So if you want to buy a 30,000-dollar fishing boat tomorrow, you're like, 'Go do it.'",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Scarcity mindset despite abundance",
+      "manifestation": "Despite having $1.5M net worth and $317K income, Evelyn operates as if resources are severely limited, choosing cheaper chicken to save 3 cents",
+      "evidence": "When I go to Trader Joe's and I see the chicken breast, I will always pick the 5.02-dollar one over the 5.05 to save 3 cents."
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Filtering all financial information through a lens of 'not enough' regardless of actual data presented",
+      "evidence": "You know what's funny? Because the back of my head, it's like, we need to check those numbers again... Did Mike report correctly?"
+    },
+    {
+      "bias": "Fundamental attribution error",
+      "manifestation": "Attributing partner's spending to character flaws (lack of restraint) rather than situational factors or reasonable enjoyment",
+      "evidence": "Have you no restraint?"
+    },
+    {
+      "bias": "Social comparison bias",
+      "manifestation": "Constantly comparing financial position to peers, feeling perpetually behind despite strong financial standing",
+      "evidence": "I feel a little resentment now because I feel like we're behind. I didn't start working in the private sector till almost three years ago."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "The potential pain of any spending outweighs the pleasure of purchases or experiences, even at trivial amounts",
+      "evidence": "Right before the show, I was like, 'Hey, I'll buy you dinner.'... And your first response was, 'Well, it's expensive.'"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Resentment rehearsal loop",
+      "description": "Mentally replaying financial grievances repeatedly, strengthening negative emotional patterns",
+      "trigger": "Any spending decision by partner, even small ones like state fair food"
+    },
+    {
+      "dynamic": "Moral superiority through restriction",
+      "description": "Feeling 'better' than partner by earning more and spending less, using financial restraint as measure of worth",
+      "trigger": "Comparing her earning/spending patterns to his"
+    },
+    {
+      "dynamic": "Fear masquerading as control",
+      "description": "Deep anxiety about financial security expressed as need for limitations and constant monitoring of partner",
+      "trigger": "Lack of clear boundaries or budgets, uncertainty about financial future"
+    },
+    {
+      "dynamic": "Emotional shutdown around feelings",
+      "description": "Mike struggles to access and articulate emotions, defaulting to logical/practical responses",
+      "trigger": "Direct questions about feelings, especially around money conflicts"
+    },
+    {
+      "dynamic": "Frustration from repeated unresolved conflicts",
+      "description": "Mike experiences mounting frustration from cyclical arguments that never reach resolution",
+      "trigger": "Same conversation patterns recurring without progress"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Spending significant emotional energy on trivial financial decisions",
+      "root_cause": "Using small purchases as proxy for deeper anxieties about security and control that remain unaddressed",
+      "evidence": "It's not about the basement. It's not about $10 here and there. It's about the messages that we receive generation after generation."
+    },
+    {
+      "misstep": "Critiquing spending without understanding the full financial picture",
+      "root_cause": "Deliberately avoiding financial literacy while maintaining authority to criticize, creating unfair power dynamic",
+      "evidence": "In the financial literacy scorecard, you're a D, but in critiquing spending, what are you? I'm an A."
+    },
+    {
+      "misstep": "Overworking to earn more due to perceived scarcity",
+      "root_cause": "Not knowing actual financial situation leads to assumption that more earning is always necessary",
+      "evidence": "The reason why we make so much money is also because I look for jobs that make a lot of money because I don't actually know how much our financial situation is."
+    }
+  ],
+  "money_scripts": [
+    "I don't know how much we have, so I should always spend less",
+    "Suffering and restriction around money is virtuous",
+    "If I let go of control, everything will fall apart",
+    "Spending less makes me a better person than my partner",
+    "We are behind and need to catch up",
+    "Men should negotiate harder for salary",
+    "Enjoying money freely is irresponsible",
+    "Not knowing the numbers protects me from bad feelings",
+    "If something isn't limited, it will spiral out of control",
+    "My parents should have made me suffer more with money"
+  ],
+  "relationship_dynamics": [
+    "One partner controls/criticizes finances while deliberately staying uninformed about actual numbers",
+    "Pursuer-distancer pattern: she critiques, he withdraws emotionally",
+    "Competitive dynamic around earning (she out-earns him, feels superior)",
+    "Gendered pressure: she pushes him to negotiate salary more aggressively",
+    "Corner-fighting: both defend positions rather than seeking understanding",
+    "Eye-rolling and dismissiveness as habitual responses to partner",
+    "Humor used as deflection when vulnerability required"
+  ],
+  "breakthroughs_or_insights": [
+    "Evelyn realizes her financial anxiety has nothing to do with actual numbers and everything to do with feelings",
+    "Recognition that critiquing behavior is being modeled for three daughters",
+    "Acknowledgment that she doesn't actually feel the relief/joy she should at hearing they'll have $7M",
+    "Understanding that she needs 'skin in the game' by learning the finances rather than just criticizing",
+    "Mike accessing that he feels frustrated and unhappy about the constant financial conflicts",
+    "Evelyn's post-show realization: 'expectations are resentments in training'",
+    "Recognition that teamwork means approaching finances together, not as adversaries"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Partner who manages money can't effectively communicate financial health to anxious partner",
+      "product_implication": "Visual wealth projection tool showing long-term trajectory with clear, anxiety-reducing presentation"
+    },
+    {
+      "signal": "Need for hobby/category spending limits to reduce conflict without tracking every purchase",
+      "product_implication": "Category-based spending envelopes with automatic tracking and alerts when approaching limits"
+    },
+    {
+      "signal": "One partner avoids financial information entirely while other manages everything",
+      "product_implication": "Simplified financial health dashboard for non-managing partner with key metrics only (net worth trend, savings rate, projected retirement)"
+    },
+    {
+      "signal": "Small purchase decisions create disproportionate relationship friction",
+      "product_implication": "Pre-approved guilt-free spending zones where purchases below threshold don't require discussion or notification"
+    },
+    {
+      "signal": "Couples need structure for money conversations that don't devolve into arguments",
+      "product_implication": "Guided money meeting templates with prompts for appreciation and shared goal-setting, not just expense review"
+    },
+    {
+      "signal": "Difficulty answering 'do we have enough?' despite strong financial position",
+      "product_implication": "Personalized 'enough number' calculator that shows specific scenarios: job loss runway, retirement readiness, lifestyle sustainability"
+    },
+    {
+      "signal": "Anxiety about partner's hypothetical future spending (boat, etc.)",
+      "product_implication": "Large purchase planning tool where partners can propose, discuss, and agree on major expenses before they happen"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_197_I_thought_he_was_the_problem_but_its_me.txt",
+    "input_tokens": 26183,
+    "output_tokens": 2661,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

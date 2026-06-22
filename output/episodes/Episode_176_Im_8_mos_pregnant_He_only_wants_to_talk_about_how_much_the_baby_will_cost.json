@@ -1,0 +1,216 @@
+{
+  "episode_title": "I'm 8 months pregnant. He only wants to talk about how much the baby will cost",
+  "people": {
+    "names": [
+      "Jason",
+      "Megan",
+      "Ramit Sethi"
+    ],
+    "context": "Unmarried couple together 8 years, not legally married, expecting first child in 7 weeks. Jason is 40, COO making ~$185k (down from $350-450k). Megan is 34, flight attendant making ~$48k at full capacity. Combined gross ~$256k/year. Over $3M in assets but $40k in credit card debt. Finances kept separate, house in Jason's name only."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Trickle truth avoidance",
+      "description": "Revealing information incrementally to avoid committing to a definitive answer, allowing for maximum flexibility while frustrating the partner seeking certainty",
+      "evidence": "I learned about her plan through overhearing her explain her plan to her friends. So originally it was, I will take the first three months off... Then the next one, it was a year, and then the last was 15 months.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Credit card as emotional buffer",
+      "description": "Using credit cards to avoid uncomfortable conversations about money needs with partner, deferring financial conflict to future self",
+      "evidence": "When I express frustration or costs of things that I would like to do, like I would like to have a doula at our birth, there's questions of like, well, where is that money coming from? And so then I think, well, I want it, so I'm just going to put out my credit card.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Windfall reset syndrome",
+      "description": "Repeatedly paying off debt with windfalls rather than changing underlying spending behavior, leading to debt accumulation cycles",
+      "evidence": "I've had enough windfalls where I can wipe out all my credit card debt and it's fine, and then they just fill back up.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Income elasticity delusion",
+      "description": "Believing that variable income potential solves spending problems without addressing root behavioral issues",
+      "evidence": "One thing that Megan has available to her is a fully scalable income mechanism... if you want to change your income and buy a car in the next three months, you can just out and get overtime.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Lifestyle matching through debt",
+      "description": "Accumulating debt to participate in partner's higher-cost lifestyle rather than having conversations about affordability",
+      "evidence": "I'm trying to keep up with him and with the lifestyle, but I also know that I can't actually afford that. It's this sloppy slippery slope of can I actually afford this? No. But I still going to do it? Yes.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Discussion without decision",
+      "description": "Having repeated conversations about financial topics without reaching actionable conclusions",
+      "evidence": "Do you guys find that you talk about certain things and spin a lot, but don't make decisions? Yes.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Delayed lifestyle adjustment",
+      "description": "Maintaining spending patterns despite significant income reduction, hoping to make up the difference later",
+      "evidence": "We have not done an excellent job of executing the postpay cut plans... she is working less than you were, but not changing expense habits.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Megan consistently assumes financial situations will work out without concrete planning",
+      "evidence": "In my mind, I just think it's always going to work out. I don't feel like I'm ever going to be homeless, carless, or any dire strait situation."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing immediate experiences over future financial stability, rationalizing discretionary spending",
+      "evidence": "If we are choosing to go to Ireland for the weekend... Should I have said yes to put it on my credit card? No. Could I have really afforded that? No. But is there a rationalization..."
+    },
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Treating different money sources as separate pools, refusing to use savings/investments to pay off high-interest debt",
+      "evidence": "That's a great question because maybe Bitcoin's going to come up for me and maybe I'm going to be a whale."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Maintaining separate finances despite evidence it's not working, because that's how it's always been",
+      "evidence": "No, haven't had a need or reason to [combine finances]."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Jason anchored to previous high income lifestyle expectations despite 60%+ pay cut",
+      "evidence": "The longer there's a lack or low income is a larger problem that I'll need to solve or a bigger dollar amount I need to cover."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Guilt-laden spending",
+      "description": "Every purchase triggers guilt rather than enjoyment, regardless of whether it's affordable",
+      "trigger": "Any spending decision, amplified when needing to use Jason's money or credit"
+    },
+    {
+      "dynamic": "Shame avoidance through secrecy",
+      "description": "Using credit cards secretly to avoid the shame of asking for money or being questioned about purchases",
+      "trigger": "Anticipation of being asked 'where is that money coming from?' or 'how much does it cost?'"
+    },
+    {
+      "dynamic": "Hypervigilant self-protection",
+      "description": "Deep-seated need to protect future self financially, rooted in trauma, yet paradoxically undermined by current behavior",
+      "trigger": "Any discussion of combining finances or long-term commitment"
+    },
+    {
+      "dynamic": "Chaser-avoider escalation",
+      "description": "Jason pursues financial clarity which causes Megan to retreat further, creating escalating frustration on both sides",
+      "trigger": "Jason asking direct financial questions like 'how much will it cost?'"
+    },
+    {
+      "dynamic": "Infantilization resentment",
+      "description": "Feeling diminished when having to ask partner for money, triggering avoidance of the entire conversation",
+      "trigger": "Needing to request funds for personal expenses like doula, ski lessons"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Maintaining 8 cars despite $300k income reduction",
+      "root_cause": "Emotional attachment to previous lifestyle/business identity combined with avoidance of difficult sell decisions",
+      "evidence": "When you said we haven't really cut our spending commensurate with our income going down by $300,000, you were referring to the eight cars."
+    },
+    {
+      "misstep": "Keeping $40k in credit card debt while having $3M+ in assets",
+      "root_cause": "Mental accounting treating different money pools as untouchable, plus cyclical windfall thinking",
+      "evidence": "Why do you have credit card debt and you have 3 million bucks? It makes no sense."
+    },
+    {
+      "misstep": "Low emergency fund ($27k) relative to asset base and upcoming life changes",
+      "root_cause": "Cash flow absorbed by lifestyle spending rather than building liquid reserves",
+      "evidence": "You basically have three months of emergency fund. That seems a little low... We've had to tap the savings for the stuff that's been happening."
+    },
+    {
+      "misstep": "Not combining finances or establishing clear rules despite 8-year relationship and pregnancy",
+      "root_cause": "Megan's trauma-driven self-protection combined with Jason's transactional approach",
+      "evidence": "This is the first time he ever let me know how much money he makes... There was never a, do you want to be on the house?"
+    },
+    {
+      "misstep": "Underestimating guilt-free spending by potentially $2k+/month",
+      "root_cause": "Avoidance of tracking true spending to maintain illusion of affordability",
+      "evidence": "I'm guessing you're underestimating your guilt-free spending by at least $2,000 a month."
+    }
+  ],
+  "money_scripts": [
+    "Money is scarce and must be protected at all costs",
+    "I don't deserve to spend on myself",
+    "It will always work out somehow",
+    "I can always work more to fix financial problems",
+    "Asking for money makes me vulnerable/diminished",
+    "Debt is acceptable as long as you can eventually pay it off",
+    "Men handle the big financial decisions",
+    "If I share my financial information, it can be used against me",
+    "Buy low, sell high - everything is about finding value deals",
+    "I need to prepare for the relationship ending",
+    "Credit cards are a bridge to figure things out later"
+  ],
+  "relationship_dynamics": [
+    "Chaser (Jason) and avoider (Megan) dynamic around financial information",
+    "Unequal power dynamic - Jason controls finances, Megan receives 'allowance'",
+    "Financial opacity as self-protection strategy",
+    "One partner (Jason) carries all financial responsibility and stress",
+    "Transactional rather than collaborative approach to money",
+    "Megan spending on credit to maintain lifestyle parity without asking",
+    "Strategic information withholding about income and plans",
+    "Pattern of individual optimization rather than joint planning"
+  ],
+  "breakthroughs_or_insights": [
+    "Megan's first-time admission that she puts things on credit cards to avoid financial conversations",
+    "Recognition that the current separate-but-not-separate system is fundamentally broken",
+    "Megan connecting her spending avoidance to childhood trauma around parents' divorce and father's suicide",
+    "Acknowledgment that both partners want clear rules but haven't created them",
+    "Megan expressing that 'anytime I spend money, it's all guilt-full' - never feels deserving",
+    "Jason realizing his number-focused approach isn't connecting with Megan emotionally",
+    "Recognition that having skin in the game for both partners is essential"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple maintains separate finances but informally shares expenses with no clear rules",
+      "product_implication": "Flexible joint account structure with customizable contribution rules and spending categories for unmarried/non-traditional couples"
+    },
+    {
+      "signal": "Guilt associated with every spending decision regardless of affordability",
+      "product_implication": "Pre-approved spending categories with visual confirmation that purchase is within budget ('You're good to spend this')"
+    },
+    {
+      "signal": "Credit card used to avoid asking partner for money",
+      "product_implication": "Shared expense accounts with automatic categorization that don't require requesting funds from partner"
+    },
+    {
+      "signal": "No visibility into how lifestyle spending compares to what they've budgeted",
+      "product_implication": "Real-time spending tracker against agreed categories with alerts before overspending"
+    },
+    {
+      "signal": "Underestimating actual spending on discretionary categories",
+      "product_implication": "Historical spending analysis showing actual vs. budgeted with category breakdown to surface blind spots"
+    },
+    {
+      "signal": "Discussions happen but decisions don't get made or tracked",
+      "product_implication": "In-app decision logging tied to spending plans - 'You agreed to X on [date]' with accountability tracking"
+    },
+    {
+      "signal": "Variable income makes planning difficult",
+      "product_implication": "Dynamic budgeting that adjusts spending allowances based on actual income received each period"
+    },
+    {
+      "signal": "Emergency fund inadequate relative to asset base and obligations",
+      "product_implication": "Emergency fund calculator tied to actual fixed costs and asset maintenance requirements"
+    },
+    {
+      "signal": "Debt payoff cycles - pay off, re-accumulate",
+      "product_implication": "Post-debt payoff behavioral nudges and automatic redirects of former debt payments to savings"
+    },
+    {
+      "signal": "Major life event (baby) without financial plan",
+      "product_implication": "Life event planning wizards with scenario modeling for income changes, new expenses, and timeline-based action items"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_176_Im_8_mos_pregnant_He_only_wants_to_talk_about_how_much_the_baby_will_cost.txt",
+    "input_tokens": 22362,
+    "output_tokens": 3136,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

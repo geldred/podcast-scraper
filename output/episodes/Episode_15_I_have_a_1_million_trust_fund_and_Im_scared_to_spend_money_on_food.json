@@ -1,0 +1,194 @@
+{
+  "episode_title": "I have a $1 million trust fund and I'm scared to spend money on food",
+  "people": {
+    "names": [
+      "Andy",
+      "Kate",
+      "Ramit Sethi"
+    ],
+    "context": "Engaged couple, early-to-mid 30s. Combined income ~$200,000 (Kate: $160k, Andy: $45k salary + $25k distribution). Andy has $1.1M trust fund and inherited family home (rent-free living). Both parents deceased. Planning wedding and future family."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through willful ignorance",
+      "description": "Deliberately not opening financial statements to avoid confronting reality, leading to massive underestimation of actual wealth",
+      "evidence": "he didn't open the envelope for Merrill Lynch that said what was in his account until three months ago, maybe. So, it was like he got the letters every month, and just put them away, and never opened them.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Deprivation as anxiety management",
+      "description": "Using extreme frugality (worn-out shoes, outdated phone) as a way to feel in control and manage financial anxiety, despite having ample resources",
+      "evidence": "I'll hold on to shoes for a very long time that even have holes in them... in my mind, I'm like, oh, well, I've got to go spend $100 on shoes, and I'm worried that I'm not going to have that $100 to eat later",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Negative linguistic framing",
+      "description": "Consistently using negative or double-negative language that reinforces pessimistic money identity",
+      "evidence": "I asked you, what would you do differently if you felt really good, and you said, I wouldn't feel bad.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Passive financial deference",
+      "description": "One partner consistently defers all financial decisions to the other, avoiding any active participation or skin in the game",
+      "evidence": "I think you're a better planner than I am in general, so if this is the plan you're going with, I'm down with it.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Conflict avoidance through non-engagement",
+      "description": "Partner avoids initiating money conversations because they know it causes discomfort, perpetuating financial distance",
+      "evidence": "I've always known that he felt uncomfortable about money, so I never took that leap... I went to, okay, I'm just not even going to approach it, because I know that it's going to be uncomfortable.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial compartmentalization in relationships",
+      "description": "Keeping finances completely separate despite being in a committed relationship heading toward marriage",
+      "evidence": "Well, right now, there is no joint situation. We don't have anything together.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Scarcity mindset despite abundance",
+      "manifestation": "Andy genuinely believed he couldn't afford food while having $1.1M in a trust fund and using gift cards for groceries",
+      "evidence": "there were days that I couldn't afford food, I felt like... I had gift cards that I would get for Christmas that I would then use to buy food"
+    },
+    {
+      "bias": "Anchoring to parental income",
+      "manifestation": "Andy anchors his financial self-worth to his parents' high earnings, making his own income feel inadequate regardless of actual sufficiency",
+      "evidence": "I don't think I have a job that compares to, let's say, my parents who made a lot of money... I worry about having enough money to have a life that I guess I'm accustomed to or I grew up with"
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Fear of seeing account balances decrease overrides rational assessment of financial health",
+      "evidence": "I didn't want to see the numbers go down, because then I thought it was going to make my anxiety go up."
+    },
+    {
+      "bias": "Present bias (inverted)",
+      "manifestation": "Over-prioritizing future security to the point of sacrificing present quality of life and experiences",
+      "evidence": "we've not ever taken any sort of like extravagant vacation together, because the cost associated with that was anxiety-inducing and stressful"
+    },
+    {
+      "bias": "Estimation bias",
+      "manifestation": "Dramatically underestimating actual wealth - thought trust was ~$200k when it was actually $1.1M",
+      "evidence": "if you had asked him before he ever opened it how much is in there, he would have said about 20% of what was actually in there"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Chronic financial anxiety disconnected from reality",
+      "description": "Daily anxiety about money that persists regardless of actual financial situation or improvements",
+      "trigger": "Any spending decision, even basic necessities like food or shoes"
+    },
+    {
+      "dynamic": "Inherited shame and fear of wastefulness",
+      "description": "Deep-seated fear of being seen as wasteful, stemming from father's reactions to perceived financial irresponsibility",
+      "trigger": "Spending on non-essentials or anything that could be considered discretionary"
+    },
+    {
+      "dynamic": "Sadness and helplessness in partner",
+      "description": "Kate feels sad watching Andy suffer and feels they miss out on shared experiences together",
+      "trigger": "Seeing Andy's anxiety affect their relationship and shared life"
+    },
+    {
+      "dynamic": "Feeling of not being a team",
+      "description": "Kate experiences isolation in financial matters despite feeling like a team in all other areas",
+      "trigger": "Lack of joint financial planning, separate accounts, no shared money discussions"
+    },
+    {
+      "dynamic": "Contribution inadequacy",
+      "description": "Andy feels he doesn't contribute enough because Kate earns 3x his salary, leading to avoidance of joint finances",
+      "trigger": "Income disparity with partner"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Paying high AUM fees to financial advisor on trust fund",
+      "root_cause": "Passive delegation of financial management due to lack of knowledge and avoidance behavior",
+      "evidence": "There's a financial adviser that kind of controls all those things... I bet that financial adviser is being paid very fat 1.25% fee"
+    },
+    {
+      "misstep": "Not opening financial statements for extended periods",
+      "root_cause": "Anxiety-driven avoidance leading to complete disconnection from financial reality",
+      "evidence": "he didn't open the envelope for Merrill Lynch that said what was in his account until three months ago"
+    },
+    {
+      "misstep": "Forgoing experiences and quality of life despite ability to afford them",
+      "root_cause": "Scarcity mindset and anxiety causing unnecessary deprivation",
+      "evidence": "we've not ever taken any sort of like extravagant vacation together, because the cost associated with that was anxiety-inducing"
+    },
+    {
+      "misstep": "No joint financial planning or accounts despite upcoming marriage",
+      "root_cause": "Mutual avoidance - Andy's discomfort and Kate's reluctance to push",
+      "evidence": "right now, there is no joint situation. We don't have anything together"
+    }
+  ],
+  "money_scripts": [
+    "Money is a finite resource that will run out",
+    "I don't earn enough to deserve a comfortable life",
+    "Spending money on myself is wasteful",
+    "I need to match my parents' income to be successful",
+    "Looking at my finances will make things worse",
+    "If I spend money now, I won't have enough to eat later",
+    "My contribution isn't valuable if I earn less",
+    "Being frugal means I'm being responsible",
+    "I don't deserve to feel good about money"
+  ],
+  "relationship_dynamics": [
+    "Mutual avoidance dance - both partners avoid money conversations to prevent discomfort",
+    "Income disparity creates power imbalance and contribution anxiety",
+    "One partner (Kate) wants financial partnership but doesn't push due to partner's anxiety",
+    "Both partners are 'easy' and deferential, leading to no real decisions being made",
+    "Partner walks on eggshells around money topics",
+    "Shared experiences sacrificed due to one partner's financial anxiety",
+    "Financial separation maintained despite emotional intimacy"
+  ],
+  "breakthroughs_or_insights": [
+    "Andy recognizes that feeling good about money is not about a number - 'I don't think it's the number, per se'",
+    "Kate takes the lead and proposes specific contribution split (75/25) for the first time",
+    "Andy asserts a specific want - 10% of savings toward trips, first destination Argentina",
+    "Andy comes alive describing building a home gym, revealing his true money dial is 'creating/building'",
+    "Recognition that negative self-talk ('I don't disagree') reinforces negative money identity",
+    "Understanding that both partners need 'skin in the game' for financial decisions to stick",
+    "Kate articulates a specific rich life vision (Four Charles restaurant experience)"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User avoids opening or checking financial statements due to anxiety",
+      "product_implication": "Gentle, gradual exposure features - summaries before details, positive framing of net worth, celebration of milestones"
+    },
+    {
+      "signal": "Massive gap between perceived wealth and actual wealth",
+      "product_implication": "Net worth visualization with context (percentile comparisons, lifestyle affordability calculators, 'you can afford X' nudges)"
+    },
+    {
+      "signal": "Couples want to feel like a financial team but don't know how to start",
+      "product_implication": "Guided joint account setup with suggested contribution splits based on income, shared goals tracker"
+    },
+    {
+      "signal": "Users don't know what experiences/lifestyle their money can actually support",
+      "product_implication": "Rich life calculator - input goals (vacation, renovation, retirement) and show feasibility with current trajectory"
+    },
+    {
+      "signal": "High advisory fees eroding wealth without user awareness",
+      "product_implication": "Fee analyzer tool showing lifetime cost of current fees vs. alternatives"
+    },
+    {
+      "signal": "Lack of shared financial goals or planning conversations",
+      "product_implication": "Couples goal-setting wizard with prompts (wedding, house, travel, kids) and automated savings allocation"
+    },
+    {
+      "signal": "User has specific 'money dials' but doesn't allocate budget toward them",
+      "product_implication": "Money dial identification quiz with automatic category creation and guilt-free spending encouragement"
+    },
+    {
+      "signal": "Long-term projections are completely unknown or wildly underestimated",
+      "product_implication": "Future self projector showing compound growth with different saving scenarios"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_15_I_have_a_1_million_trust_fund_and_Im_scared_to_spend_money_on_food.txt",
+    "input_tokens": 13940,
+    "output_tokens": 2786,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "episode_title": "I'm quitting my job but I'm worried my husband doesn't support me",
+  "people": {
+    "names": [
+      "Alexandra",
+      "Brandon",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, previously divorced and remarried, ages 33 (Alex) and 34 (Brandon). Brandon earns $135,000/year, Alex recently quit her job (one of 10-15 jobs she's had). They have $85,000 in savings/investments and $78,000 in debt. Catholic upbringing, married young at 20/21 due to family pressure."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through self-denial",
+      "description": "Alex avoids asking for money by simply going without things she wants, rather than having a potentially uncomfortable conversation",
+      "evidence": "I very much feel that whenever I want to spend money on myself, it is an asking for permission and I'd rather not ask permission, so I just go without.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Circular non-decision making",
+      "description": "Both partners talk around issues extensively without reaching concrete decisions or taking action",
+      "evidence": "We spent the first 20 minutes of this call talking about having a conversation.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Decision avoidance through ambiguity",
+      "description": "Brandon gives responses that sound supportive but contain no actual commitment or clear answer",
+      "evidence": "Well, sure, but maybe not, but I guess it's not my place to say, really, and I'll leave it up to you.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Passive life navigation",
+      "description": "Both partners wait for external signs or circumstances to make decisions rather than actively choosing their path",
+      "evidence": "We kind of wait and see what happens, and we have tentative goals or things we think we want in life, but we wait until there's a sign or something happens that allows that to be possible.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Serial job abandonment",
+      "description": "Alex has cycled through 10-15 jobs, quitting when uncomfortable rather than committing to a career path",
+      "evidence": "I've had like 10, 15 different jobs... I throw a wide net at a bunch of different things, and then I see what comes back, and then I go with it.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Entitlement spending without discussion",
+      "description": "Brandon makes purchases unilaterally because he feels he's earned it through working hard",
+      "evidence": "Sometimes, I do feel entitled like if I want to go on eBay, I've earned that, and I'm going to do it, and I'm not going to ask anybody, I'm not going to explain myself to anybody.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Both partners default to avoiding decisions and maintaining current patterns rather than making changes, even when those patterns cause resentment",
+      "evidence": "We do the dance on eggshells, walk across each other, but then we don't get anywhere with it, we maybe just harbor a bit of resentment towards each other."
+    },
+    {
+      "bias": "External locus of control",
+      "manifestation": "Both describe their lives as happening to them rather than being actively shaped by their choices",
+      "evidence": "Maybe part of the problem is we let life decide for us."
+    },
+    {
+      "bias": "Self-serving bias (Brandon)",
+      "manifestation": "Brandon frames his unilateral spending as earned and justified while Alex's requests require joint discussion",
+      "evidence": "I feel entitled to that release because I work hard... I'm going to do it, and I'm not going to ask anybody."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Alex anchors her self-worth and spending rights to her income contribution, believing she doesn't deserve equal treatment",
+      "evidence": "Is it an even budget or is it a minimized budget, because I'm not contributing as much? Like do I not get as much—"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Guilt-driven self-denial",
+      "description": "Alex feels guilty about spending because she doesn't earn income, leading her to deprive herself rather than ask",
+      "trigger": "Any desire to spend money on herself when she's not contributing income"
+    },
+    {
+      "dynamic": "Fear of being the 'bad guy'",
+      "description": "Brandon avoids making any financial decisions that could be perceived as controlling or saying no to Alex",
+      "trigger": "Being asked to approve or deny a spending request"
+    },
+    {
+      "dynamic": "Mutual resentment through avoidance",
+      "description": "Both partners harbor unspoken resentment because issues never get resolved, just circled around",
+      "trigger": "Accumulated unresolved financial conversations"
+    },
+    {
+      "dynamic": "Permission-seeking shame spiral",
+      "description": "Alex experiences asking for money as humiliating, which reinforces her pattern of going without",
+      "trigger": "Needing to request money for personal wants"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Alex quit her job without a financial plan or discussion with Brandon",
+      "root_cause": "Pattern of escaping discomfort rather than planning, combined with avoiding difficult conversations",
+      "evidence": "This most recent one was not as much of a discussion as it was like, I just need to get out of this."
+    },
+    {
+      "misstep": "No framework for personal spending despite having joint finances",
+      "root_cause": "Avoidance of decision-making and fear of conflict around money roles",
+      "evidence": "Alex, what is the SOP for making decisions when it's just for you? If it's just for me, then it's, do I have enough money to cover it or not? And if I don't, then it's a don't buy it."
+    },
+    {
+      "misstep": "Accumulating $78,000 in debt while avoiding financial conversations",
+      "root_cause": "Chronic avoidance of looking at the full financial picture",
+      "evidence": "I think what you're going to realize when you finally check all these boxes is how much of reality you've been ignoring."
+    }
+  ],
+  "money_scripts": [
+    "The husband is the provider, and the woman stays at home",
+    "I can't make money / It's hard for me to make money",
+    "I need to earn money to deserve spending money on myself",
+    "Saying no to my partner makes me controlling/misogynistic",
+    "Working hard entitles me to spend without discussion",
+    "We should follow the path that others expect of us",
+    "Equal contribution means equal income, not equal partnership",
+    "Asking for what I want makes me demanding or selfish"
+  ],
+  "relationship_dynamics": [
+    "One partner earns, other feels they must ask permission for any spending",
+    "Both avoid conflict by never making actual decisions",
+    "Unspoken resentment builds from unresolved issues",
+    "Higher earner makes unilateral purchases while lower earner self-denies",
+    "Walking on eggshells to avoid tension creates more tension",
+    "Neither partner wants to take ownership of financial leadership"
+  ],
+  "breakthroughs_or_insights": [
+    "Brandon realized his non-committal answers stem from not wanting to be 'the bad guy'",
+    "Alex recognized she's been following other people's scripts for who she should be her whole life",
+    "Both acknowledged they've let life decide for them rather than making intentional choices",
+    "They recognized their marriage itself was a result of following others' expectations",
+    "Brandon agreed to let Alex manage the conscious spending plan",
+    "They established preliminary personal spending budgets ($500 each) as a starting framework",
+    "Alex realized she can advocate for Brandon's 'rich life' spending without nitpicking"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No personal spending allocation for non-earning partner",
+      "product_implication": "Allow designation of individual 'guilt-free' spending amounts for each partner regardless of income contribution"
+    },
+    {
+      "signal": "Couples avoid financial conversations because they're overwhelming",
+      "product_implication": "Structured conversation prompts or guided money dates with specific agenda items to discuss"
+    },
+    {
+      "signal": "Higher earner spends freely while lower earner feels they need permission",
+      "product_implication": "Visibility into individual spending patterns with comparison view to surface imbalances"
+    },
+    {
+      "signal": "No framework for recurring personal expenses vs. joint expenses",
+      "product_implication": "Category system that distinguishes personal recurring costs (supplements, hobbies) from household expenses"
+    },
+    {
+      "signal": "Decisions get discussed but never finalized or tracked",
+      "product_implication": "Decision log feature that captures agreed-upon spending rules and makes them visible/enforceable"
+    },
+    {
+      "signal": "Couple hasn't confronted their full financial picture (debt, savings, spending)",
+      "product_implication": "Onboarding flow that surfaces complete financial snapshot before allowing budgeting, making reality unavoidable"
+    },
+    {
+      "signal": "Job changes/income volatility without adjusting spending plans",
+      "product_implication": "Income change detection with automatic prompts to review and adjust spending categories"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_22_Im_quitting_my_job_but_Im_worried_my_husband_doesnt_support_me.txt",
+    "input_tokens": 12254,
+    "output_tokens": 2395,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

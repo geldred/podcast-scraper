@@ -1,0 +1,213 @@
+{
+  "episode_title": "He's not ready for marriage. So why did we buy a house together?",
+  "people": {
+    "names": [
+      "Candace",
+      "Brad",
+      "Ramit Sethi"
+    ],
+    "context": "Unmarried couple, ages 31 and 33, together 5 years, bought house after 1 year of dating. Candace earns $43,260 (down from $64k), Brad earns $70,000 (up from $54k after completing electrician training). House poor with 74% fixed costs, about to increase significantly due to Canadian interest rate changes. Candace wants marriage and kids; Brad feels financially insecure and can't commit."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Brad delegates all financial management and planning to Candace, replicating his parents' dynamic where his mother handled everything",
+      "evidence": "She always just took care of the mortgage, and I just dealt with everything else. And that's just how our dynamic worked, I guess.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Failure to renegotiate financial arrangements after income changes",
+      "description": "Despite Candace's income dropping and Brad's rising, they never discussed adjusting who pays what, leaving Candace paying 74% of mortgage while earning less",
+      "evidence": "Because we never talked about it when things changed, and it just was in my account. Just didn't talk about it.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Impulsive major financial decisions",
+      "description": "Bought house within approximately one week of finding it, after only one year of dating, driven by external pressure rather than readiness",
+      "evidence": "It moved so fast for me, that process. I don't even remember that week. It happened so fast.",
+      "frequency_cue": "one-time"
+    },
+    {
+      "pattern": "Conflict avoidance until intoxication",
+      "description": "Important relationship and financial discussions only surface during arguments after drinking at social events",
+      "evidence": "Most of them, I would say would have spurred from drinking events... Usually, it happens when we come home after parties, and then we'll get in a fight of one thing, and then it'll just snowball into everything.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Extreme financial discipline as coping mechanism",
+      "description": "Candace maintains hyper-detailed tracking and strict spending limits as a way to feel control over an otherwise out-of-control situation",
+      "evidence": "I'm so disciplined because I just want out of this cycle.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Reassurance substituting for commitment",
+      "description": "Brad repeatedly offers emotional reassurance ('it will happen someday') instead of concrete plans or timelines",
+      "evidence": "I always try to give her reassurance. I do love her. I've always loved her. I always tell her that, and I've always wanted to be here.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Social proof / conformity bias",
+      "manifestation": "Bought house because 'that's what you're supposed to do' and mother-in-law's advice, despite being happy renting",
+      "evidence": "I was like everybody else. Was like, yeah, that's what you're supposed to do. You're supposed to buy a home. I'm 27. That would make sense."
+    },
+    {
+      "bias": "Authority bias",
+      "manifestation": "Deferred to Brad's mother who works at a bank as the authority on whether to buy a house",
+      "evidence": "She works at the bank. She knows what she's talking about. That's probably what we should be doing, buying a home."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Brad resists selling the house despite clear financial distress because it represents the established plan/vision",
+      "evidence": "For the longest time, I was very against even the thought of selling the house... we bought the house together. I thought we both really liked the house."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Brad focuses on potentially not being able to buy again rather than the $150-200k gain from selling",
+      "evidence": "If we sold this house, would we ever be able to buy one again? Because the market in our area right now is insane."
+    },
+    {
+      "bias": "Ambiguity aversion",
+      "manifestation": "Brad can't commit to marriage because he needs to 'feel financially secure' but cannot define what that means",
+      "evidence": "What does financially stable mean?... Just not scraping by to pay our bills... No, there's not really a number."
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Attachment to the house because of the emotional investment and vision they created around it",
+      "evidence": "Since we bought the house, we envisioned as making this our house to start a family. And if we sold this house... that vision would be destroyed."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Frustration from unmet expectations",
+      "description": "Candace's vision of marriage and kids within a few years has not materialized after 5 years, leading to chronic frustration",
+      "trigger": "Social events with other couples who are engaged, married, or expecting"
+    },
+    {
+      "dynamic": "Anticipatory anxiety and avoidance",
+      "description": "Brad experiences intense anxiety around milestone moments, expecting conflict rather than connection",
+      "trigger": "Their 5-year anniversary - Brad didn't sleep all week expecting a fight because he hadn't proposed"
+    },
+    {
+      "dynamic": "Resignation and hopelessness",
+      "description": "Both partners express a 'what's the point' attitude about their financial and life situation",
+      "trigger": "Seeing their fixed costs consume all discretionary income with no end in sight"
+    },
+    {
+      "dynamic": "Emotional disconnection through surface-level communication",
+      "description": "Couple avoids deep conversations about feelings and future, keeping everything superficial until it explodes",
+      "trigger": "Any attempt at serious conversation about relationship trajectory"
+    },
+    {
+      "dynamic": "Fear of external judgment",
+      "description": "Both are concerned about what friends and family will think if they sell the house and go back to renting",
+      "trigger": "Consideration of selling the house"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Buying a house after only 1 year of dating while unmarried",
+      "root_cause": "Social pressure, authority bias (mother's advice), and assumption that marriage would naturally follow",
+      "evidence": "I felt that marriage was going to come. And that's also why I bought the house, because I envisioned we would be getting married."
+    },
+    {
+      "misstep": "Liquidating investments for down payment",
+      "root_cause": "Prioritizing homeownership over long-term wealth building due to cultural expectations",
+      "evidence": "Any investments we had, we took out to use on our down payment."
+    },
+    {
+      "misstep": "Not adjusting financial split when incomes changed",
+      "root_cause": "Avoidance of financial conversations and inertia in established patterns",
+      "evidence": "I'm paying 74% of the mortgage... Because we never talked about it when things changed."
+    },
+    {
+      "misstep": "Brad carrying high-interest line of credit while paying minimum",
+      "root_cause": "Lack of debt payoff strategy and understanding of compound interest working against him",
+      "evidence": "It went from a 2% line of credit to a 10% line of credit. So now I'm basically paying three or $400 bi-weekly on it, and I'm still getting three to 400 of interest a month."
+    },
+    {
+      "misstep": "No emergency fund while house poor",
+      "root_cause": "All available cash going to fixed costs, leaving only 2% for savings",
+      "evidence": "Your savings is 2%. That's not good. That means if something bad happens, you're in trouble."
+    }
+  ],
+  "money_scripts": [
+    "You can't rent forever - renting is throwing money away",
+    "A house is the best investment there is",
+    "You're supposed to buy a home by a certain age",
+    "I need to feel financially secure before making major life commitments",
+    "Financial security is a feeling, not a number",
+    "Men should not talk about feelings",
+    "The woman handles the finances (inherited from both families)",
+    "We need to keep up with other couples' milestones",
+    "If he really wanted to marry me, he would find a way regardless of money",
+    "I can't bring a child into this world without being able to give it everything"
+  ],
+  "relationship_dynamics": [
+    "One partner (Candace) manages all finances while the other (Brad) remains passive",
+    "Pursuer-distancer pattern: Candace pushes for commitment, Brad retreats into vagueness",
+    "Social comparison driving relationship conflict - feeling 'behind' other couples",
+    "Replication of parental financial dynamics despite explicitly wanting to avoid it",
+    "Surface-level communication about important topics until alcohol lowers inhibitions",
+    "Unequal financial burden despite role reversal in income",
+    "Candace carries mental load of financial planning and future visioning",
+    "Brad uses reassurance instead of action to manage Candace's concerns"
+  ],
+  "breakthroughs_or_insights": [
+    "Brad realizes his need to feel 'financially secure' before proposing has no concrete definition - it's a feeling, not a number",
+    "Candace recognizes the distinction between reassurance and clarity, and that she's been receiving the former while needing the latter",
+    "Both see how they've replicated their parents' financial dynamics despite wanting something different",
+    "Brad acknowledges he's never been taught to talk about feelings and this is the first time having this type of conversation",
+    "Candace's realization that watching Brad struggle to provide clarity even with Ramit's help was itself the clarity she needed about the relationship",
+    "Understanding that selling the house and walking away with $100k+ is not a worst-case scenario but potentially the best path forward"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couples don't renegotiate expense splits when income ratios change",
+      "product_implication": "Prompt for expense split review when significant income changes are detected; suggest proportional contribution models"
+    },
+    {
+      "signal": "No visibility into true cost of homeownership including upcoming rate changes",
+      "product_implication": "Housing cost projection tool that models interest rate scenarios for variable/renewable mortgages"
+    },
+    {
+      "signal": "Fixed costs creep up without awareness until crisis point",
+      "product_implication": "Fixed cost percentage tracker with alerts when approaching unhealthy thresholds (e.g., above 60%)"
+    },
+    {
+      "signal": "Difficulty defining 'financial security' in concrete terms",
+      "product_implication": "Goal-setting wizard that helps users define specific financial milestones with target numbers and dates"
+    },
+    {
+      "signal": "Couples avoid financial conversations until conflict arises",
+      "product_implication": "Scheduled 'money date' reminders with guided conversation prompts for couples"
+    },
+    {
+      "signal": "One partner carries all financial management burden",
+      "product_implication": "Shared financial dashboard with task assignment features and equal visibility for both partners"
+    },
+    {
+      "signal": "High-interest debt eroding payments without clear payoff timeline",
+      "product_implication": "Debt payoff simulator showing impact of interest rates and projected payoff dates with different strategies"
+    },
+    {
+      "signal": "No annual review of financial infrastructure when circumstances change",
+      "product_implication": "Annual 'Rich Life Review' feature prompting comprehensive financial infrastructure audit in December"
+    },
+    {
+      "signal": "Guilt-free spending tracked manually with extreme precision out of necessity",
+      "product_implication": "Automated discretionary spending tracker with real-time budget remaining notifications"
+    },
+    {
+      "signal": "Major purchase decisions made rapidly without proper analysis",
+      "product_implication": "Big purchase checklist/cooling-off period feature with affordability calculator before committing"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_119_Hes_not_ready_for_marriage_So_why_did_we_buy_a_house_together.txt",
+    "input_tokens": 20148,
+    "output_tokens": 3098,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

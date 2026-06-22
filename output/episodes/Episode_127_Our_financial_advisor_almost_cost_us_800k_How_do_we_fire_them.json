@@ -1,0 +1,213 @@
+{
+  "episode_title": "Our financial advisor almost cost us $800k. How do we fire them?",
+  "people": {
+    "names": [
+      "Jeff",
+      "Susan",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple for 19 years with two kids (ages 12 and 14). Jeff is 51, a surgeon earning $665k/year. Susan is 48, a stay-at-home mom. Combined take-home is $426k. Net worth just over $1M with $914k in debt. They've been paying 1.24% AUM fees to a financial advisor and have a whole life insurance policy they've been fighting about for 10+ years."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Lifestyle creep without tracking",
+      "description": "As income increased dramatically, spending expanded without conscious monitoring, leading to thousands in untracked discretionary spending",
+      "evidence": "We haven't lived on a budget in a while. We just lived our lives and hadn't really accounted for.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Delegation as avoidance",
+      "description": "Handing money management to financial advisors to avoid engaging with complex decisions, trusting experts without scrutinizing their incentives",
+      "evidence": "You're the specialist at this. We specialize in that, and you do what you do best, and we do what we do best.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Conflict avoidance over financial confrontation",
+      "description": "Reluctance to have difficult conversations with financial advisor despite knowing they're being overcharged",
+      "evidence": "The hardest thing is the non-confrontational part. Just dumping sounds easy on Zoom.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Self-deprivation while over-indulging children",
+      "description": "Susan denies herself small luxuries (nails) while allowing unlimited spending for children",
+      "evidence": "I'm not going to get my nails done for the next couple of months because I don't want to spend the $200 a month on me. I rather spend it on something else.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Recurring unresolved argument pattern",
+      "description": "The same financial disagreements replay for years without resolution, creating relationship friction without progress",
+      "evidence": "How long has this conversation been going on? 10, 12 years, I guess.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Inability to set boundaries with children on spending",
+      "description": "Parents avoid saying no to children's spending requests due to emotional discomfort",
+      "evidence": "I have a hard time saying no. I have a hard time saying, you can't have it... Because she enjoys it, and because I'd never got those things, and I'm trying to be very conscious of living my childhood through her.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Jeff justifies continuing whole life policy because they've been paying for 15 years",
+      "evidence": "As Jeff says, we're so far in because we've been paying for it for 15 years. Why stop now?"
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Advisor minimized 1.24% fee by framing it as 'roughly around 1%' with dismissive body language",
+      "evidence": "I'll never forget, he made this face like, oh, it's not that much. And then I was thinking in my head, you're saying 1% because I'm thinking 1% isn't that much, not 28 percent of the returns."
+    },
+    {
+      "bias": "Relative deprivation despite abundance",
+      "manifestation": "Despite earning $665k, Susan still feels there isn't enough money",
+      "evidence": "I'm still thinking about what I'm losing... that there isn't enough, which sounds ridiculous, but that's still the way that I feel. That I don't have enough to do it all."
+    },
+    {
+      "bias": "Authority bias",
+      "manifestation": "Doctors trust financial 'experts' the same way patients trust doctors, without questioning incentives",
+      "evidence": "That concept is drilled into every doctor in med school... The problem is that that's not the same analogy in the financial world."
+    },
+    {
+      "bias": "Mental accounting error",
+      "manifestation": "Treating 1.24% as a small percentage while ignoring the absolute dollar impact ($863k in fees)",
+      "evidence": "I knew there was a huge difference intellectually. I've never really looked at a calculator per se, but I understood the idea of it."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing immediate comfort (avoiding confrontation with advisor) over long-term financial gain",
+      "evidence": "Just dumping sounds easy on Zoom... Is that okay? That's going to be a thing."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Scarcity mindset despite abundance",
+      "description": "Susan experiences chronic anxiety about not having enough money despite very high income",
+      "trigger": "Looking at expenses, making any spending decisions, thinking about future"
+    },
+    {
+      "dynamic": "Shame about being 'fooled'",
+      "description": "Strong emotional reaction to realizing they've been overpaying for financial products",
+      "trigger": "Discussing whole life insurance and advisor fees"
+    },
+    {
+      "dynamic": "Compensatory over-giving to children",
+      "description": "Susan over-indulges children's spending to heal her own childhood deprivation",
+      "trigger": "Children asking for things she never had growing up"
+    },
+    {
+      "dynamic": "Defensive deflection during money conflicts",
+      "description": "Jeff minimizes concerns by pointing to 'bigger picture' to avoid addressing specific issues",
+      "trigger": "Susan raising concerns about specific financial products"
+    },
+    {
+      "dynamic": "Disappointment despite milestone achievement",
+      "description": "First high-paying paycheck brought disappointment rather than joy due to debt and taxes",
+      "trigger": "Receiving first surgeon salary while carrying debt"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Purchased whole life insurance as an intern with very low income",
+      "root_cause": "Targeted by salespeople who prey on doctors with guaranteed future high incomes; trusted 'experts' without questioning",
+      "evidence": "These people come to the hospital... And they look for doctors... Look for the doctors in residency that are only making 60,000 a year."
+    },
+    {
+      "misstep": "Took out loan against whole life policy to pay credit card, now owes $40k at 8% interest",
+      "root_cause": "Using complex financial products without understanding implications; treating policy as emergency fund",
+      "evidence": "Back when making lots of money mistakes. And maybe it was $10,000. And now the outstanding balance 40,000."
+    },
+    {
+      "misstep": "Rolled over retirement accounts to 1.24% AUM advisor instead of low-cost index funds",
+      "root_cause": "Trusted bank referral from realtor; wanted someone else to handle complexity",
+      "evidence": "We were referred by the banker we were using to the wealth management aspect of the bank."
+    },
+    {
+      "misstep": "Bought life insurance on infant children",
+      "root_cause": "Fear-based sales tactics about future insurability",
+      "evidence": "I think when the kids were born, they did sell us life insurance on the kids because of the health and pre approval... We were conned into that."
+    },
+    {
+      "misstep": "Put $30k in an annuity",
+      "root_cause": "Complex tax situation led to what seemed like the only option; didn't seek alternatives",
+      "evidence": "You couldn't put it into something else because of taxes or something, so you put it into an annuity."
+    }
+  ],
+  "money_scripts": [
+    "There's no pot of gold - you're not going to have a lot of money",
+    "I'm not worth spending money on myself",
+    "Money just gets taken care of somehow",
+    "You should trust experts with specialized knowledge",
+    "I have to be able to take care of myself independently",
+    "We're so far in, why stop now (sunk cost)",
+    "If we just had more money, I could do everything",
+    "I should sacrifice so others can have things",
+    "Be very careful with money because it can disappear",
+    "Children should have what I never had"
+  ],
+  "relationship_dynamics": [
+    "One partner raises concerns repeatedly, other deflects by minimizing the issue",
+    "Susan brings up problems, Jeff dismisses as 'not the big picture'",
+    "10+ year recurring argument pattern with no resolution mechanism",
+    "Susan carries anxiety about money while Jeff maintains 'it will work out' stance",
+    "Susan feels she 'dragged Jeff into the mess' from her pre-marriage spending",
+    "Jeff points out Susan's inability to say no to children while expecting her to confront financial advisor",
+    "Susan revealed more financial understanding to Ramit than she shows Jeff privately"
+  ],
+  "breakthroughs_or_insights": [
+    "Seeing $863,000 in projected fees visualized created concrete understanding of cost",
+    "Recognizing that Susan's nail sacrifice mirrors her mother's self-deprivation pattern",
+    "Understanding that high income has been masking poor financial decisions",
+    "Realizing children aren't learning tradeoffs because parents never taught the skill",
+    "Jeff acknowledging that Susan understands more than she's been willing to express",
+    "Susan recognizing her childhood scarcity mindset drives irrational behavior at $665k income",
+    "Connecting that 'feelings are highly uncorrelated with the amount in the bank'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No visibility into actual fee impact over time",
+      "product_implication": "Fee calculator that shows lifetime cost of AUM fees vs alternatives with visual projections"
+    },
+    {
+      "signal": "Spending grew untracked once income exceeded $150k",
+      "product_implication": "Automatic spending category alerts when discretionary spending exceeds historical averages"
+    },
+    {
+      "signal": "Three weeks to complete spending tracking manually",
+      "product_implication": "Automated CSP that pulls transactions and categorizes with minimal user input"
+    },
+    {
+      "signal": "Subscriptions accumulated without awareness ($649/month)",
+      "product_implication": "Subscription detection and audit tool with one-click cancellation"
+    },
+    {
+      "signal": "No mechanism for recurring money conversations",
+      "product_implication": "Built-in money meeting scheduler with pre-populated agenda based on account changes"
+    },
+    {
+      "signal": "Children's spending untracked and unlimited",
+      "product_implication": "Family spending cards with per-child budgets and category limits visible to parents"
+    },
+    {
+      "signal": "Couple couldn't identify where guilt-free spending actually went",
+      "product_implication": "Merchant-level spending breakdown with 'surprise spending' highlights"
+    },
+    {
+      "signal": "Multiple financial products across different institutions created confusion",
+      "product_implication": "Consolidated view of all investment accounts with fee analysis across providers"
+    },
+    {
+      "signal": "Difficulty knowing if they're 'on track' despite high income",
+      "product_implication": "Rich life progress tracker showing if current trajectory meets stated goals"
+    },
+    {
+      "signal": "Emotional spending triggers (children asking, feeling deprived)",
+      "product_implication": "Spending journal that prompts reflection before large purchases in flagged categories"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_127_Our_financial_advisor_almost_cost_us_800k_How_do_we_fire_them.txt",
+    "input_tokens": 23903,
+    "output_tokens": 2957,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

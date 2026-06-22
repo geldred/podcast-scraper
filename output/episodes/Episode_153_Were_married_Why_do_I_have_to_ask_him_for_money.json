@@ -1,0 +1,218 @@
+{
+  "episode_title": "We're married. Why do I have to ask him for money?",
+  "people": {
+    "names": [
+      "Allison",
+      "Dan",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, 36 (Allison) and 37 (Dan), with two young children (1 and 2.5 years old). Living in Bozeman, Montana (HCOL). Combined income ~$188k, Dan earns roughly double Allison's income. Selling Allison's pre-marital condo for ~$200k profit. Core issue: separate finances despite being married, with Allison having to 'ask' Dan for money."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through physical environment manipulation",
+      "description": "Allison deliberately chooses uncomfortable settings (shower) to ask for money, avoiding eye contact and creating physical barriers during financial conversations",
+      "evidence": "Honestly, that's actually probably when we're in the shower, that way I don't have to make eye contact.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Retroactive shame without prospective restraint",
+      "description": "Experiencing shame and guilt after spending but not during the purchasing decision itself",
+      "evidence": "I've talked to my therapist about this. I do in these moments, but not when I'm on Amazon looking at stuff.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Passive-aggressive compliance",
+      "description": "Completing requested financial tasks (expense tracking) with resentment rather than collaboration, undermining the exercise's purpose",
+      "evidence": "And I very spitefully or reluctantly did go through my credit card statements and did Amazon, Walmart, Costco, whatever, and gave him the numbers.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Financial gatekeeping as control mechanism",
+      "description": "Using access to combined accounts as leverage, requiring 'proof' of financial discipline before merging finances",
+      "evidence": "I just need to build my comfortability level with your spending... I haven't been shown there's any discipline with money.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Secret saving as trust repair attempt",
+      "description": "Saving money covertly to prove capability before revealing, rather than collaborating openly",
+      "evidence": "And you're right, I didn't tell you because I was just going to see if I could do it before I told you.",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Drift-based financial system design",
+      "description": "Account structures and bill-splitting arrangements evolving haphazardly without intentional planning",
+      "evidence": "I don't think we came up with it. I think it just happened, to be honest with you.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Anticipatory defeat in money conversations",
+      "description": "Predicting negative outcomes before conversations begin, creating self-fulfilling prophecy",
+      "evidence": "My initial reaction is like, we're going to go to bed, and I'm going to feel like it's all my fault again.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Treating rental income as separate 'found money' that sat unused rather than integrating it into household finances; paying car loan from condo account because it 'just stayed there'",
+      "evidence": "That just sat in an account, and then we use it here and there... I moved it over to there since I had no income and it started just coming out of that account, and then it just stayed there still."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Maintaining separate accounts and complex bill-splitting despite recognizing it causes problems, simply because 'that's how it's always been'",
+      "evidence": "I make the majority of the money in our relationship, and that's just how it's always been. And everything's auto pay... It's just set it and forget it."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Allison anchored to the condo sale price needed to 'double what I paid for it' rather than evaluating current market value objectively",
+      "evidence": "I want to sell it for 400. That will double what I paid for it."
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Dan seeking expense reports to confirm his belief that Allison overspends, rather than to understand and solve jointly",
+      "evidence": "It's like the other stuff... toys for the kids, stuffies for the kids, the laundry basket things for the dryer that cost $17 a piece... when that equates to $100 a month, that's the difference."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing immediate small purchases without considering cumulative impact on monthly budget or savings goals",
+      "evidence": "She spends all of the money available to her, and then she wants more."
+    },
+    {
+      "bias": "Availability heuristic",
+      "manifestation": "Dan's fear of combined accounts driven by vivid memories of past overspending incidents rather than systematic assessment",
+      "evidence": "It freaks me out because... what could that potentially have happened in the future? Because on the flip side, I don't spend money."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Parent-child power dynamic around money",
+      "description": "Financial dependency creates feeling of infantilization for Allison and paternal burden for Dan",
+      "trigger": "Anytime Allison needs to request money for expenses she can't cover"
+    },
+    {
+      "dynamic": "Shame spiral around spending",
+      "description": "Allison experiences intense shame when discussing her spending, leading to defensive reactions and avoidance",
+      "trigger": "Being asked to account for or justify expenses"
+    },
+    {
+      "dynamic": "Isolation and burden for the higher earner",
+      "description": "Dan feels alone in carrying financial responsibility, leading to resentment and guardedness",
+      "trigger": "Unexpected expenses, requests for money, or perceived overspending"
+    },
+    {
+      "dynamic": "Resentment loop",
+      "description": "Allison resents having to ask for money; Dan resents being asked; both feel justified in their positions",
+      "trigger": "Any financial conversation or money request"
+    },
+    {
+      "dynamic": "Relief through transparency",
+      "description": "Both partners experience emotional relief when actual numbers are discussed rather than abstract feelings",
+      "trigger": "Looking at real CSP numbers together, calculating investment projections"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Borrowed against 401k for condo down payment",
+      "root_cause": "Lack of financial knowledge and no alternative savings; short-term thinking about accessing funds",
+      "evidence": "Because I didn't know any better. I needed an extra 10k."
+    },
+    {
+      "misstep": "No prenup despite significant pre-marital asset (condo)",
+      "root_cause": "Avoidance of uncomfortable financial conversations; passive approach to financial planning",
+      "evidence": "I mentioned a prenup. I did very briefly, but no, we didn't do a prenup."
+    },
+    {
+      "misstep": "Rental income left idle in account rather than invested",
+      "root_cause": "Lack of intentional financial planning; treating income streams as separate mental accounts",
+      "evidence": "That just sat in an account, and then we use it here and there."
+    },
+    {
+      "misstep": "Zero retirement contributions despite high income",
+      "root_cause": "No shared financial vision; separate accounts preventing coordinated long-term planning",
+      "evidence": "From your stuff helped me realize that we do not have any retirement savings. We're way behind on that."
+    },
+    {
+      "misstep": "Fixed costs at 75-89% of income",
+      "root_cause": "Unexamined expense growth over time; no regular financial check-ins or budget reviews",
+      "evidence": "75%... It's way too high."
+    }
+  ],
+  "money_scripts": [
+    "The breadwinner gets to control the money decisions",
+    "I have to prove myself worthy of financial partnership",
+    "Asking for money means I've failed",
+    "My partner's spending is the problem, not our system",
+    "If I could just see the numbers/report, I would feel better",
+    "I don't deserve to spend on myself when money is tight",
+    "Saving money is virtuous; spending is irresponsible",
+    "We're behind and will never catch up (scarcity mindset)",
+    "My money and his money are fundamentally different"
+  ],
+  "relationship_dynamics": [
+    "Power imbalance: higher earner controls access to funds",
+    "Surveillance dynamic: one partner monitoring/questioning the other's spending",
+    "Trust deficit used as justification for maintaining control",
+    "Parallel financial lives rather than unified household economy",
+    "Therapist-mediated communication about money (can't discuss directly)",
+    "One partner 'tests' the other before granting financial trust",
+    "Cyclical arguments that end without resolution or action"
+  ],
+  "breakthroughs_or_insights": [
+    "Realizing they can afford to save and invest - 'It's relieving to know that we actually can afford to save and invest some money. It just didn't feel like we could.'",
+    "Dan articulating that feeling 'together' on money would create warmth and safety",
+    "Both recognizing that looking at real numbers provided relief rather than conflict",
+    "Understanding that the condo sale could transform their retirement trajectory ($2.24M projection)",
+    "Allison acknowledging she spends emotionally and needs to pay attention to it",
+    "Dan realizing transparency and communication matter more than surveillance",
+    "Reframing their season of life (young kids) as temporary constraint to embrace rather than fight"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No visibility into combined household spending across separate accounts",
+      "product_implication": "Unified household dashboard that aggregates multiple accounts while preserving individual account ownership"
+    },
+    {
+      "signal": "Shame and avoidance around reviewing spending history",
+      "product_implication": "Non-judgmental spending summaries with neutral language; avoid 'you overspent' framing"
+    },
+    {
+      "signal": "Inability to answer 'what are we spending on groceries?'",
+      "product_implication": "Auto-categorization with merchant-level detail (Walmart breakdown by category, not just total)"
+    },
+    {
+      "signal": "No shared Rich Life vision or financial goals",
+      "product_implication": "Couples goal-setting feature with shared vision builder and progress tracking"
+    },
+    {
+      "signal": "Investment projections created breakthrough moment",
+      "product_implication": "Interactive retirement calculator showing impact of different contribution levels"
+    },
+    {
+      "signal": "Rental income sat idle without purpose",
+      "product_implication": "Income stream detection with prompts to allocate windfall/irregular income"
+    },
+    {
+      "signal": "Fixed costs creep up without awareness",
+      "product_implication": "Fixed cost ratio monitoring with alerts when approaching unhealthy thresholds"
+    },
+    {
+      "signal": "Partner needs 'proof' before trusting with combined finances",
+      "product_implication": "Shared savings goal tracker that shows both partners' contributions transparently"
+    },
+    {
+      "signal": "Seasonal income (commission-based) requires planning",
+      "product_implication": "Variable income smoothing tools; average income projection and reserve recommendations"
+    },
+    {
+      "signal": "Daycare expense dominates budget temporarily",
+      "product_implication": "Life stage expense forecasting showing when temporary costs will end and impact on future budget"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_153_Were_married_Why_do_I_have_to_ask_him_for_money.txt",
+    "input_tokens": 20787,
+    "output_tokens": 2996,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

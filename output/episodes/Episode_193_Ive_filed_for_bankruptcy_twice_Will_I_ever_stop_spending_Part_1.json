@@ -1,0 +1,203 @@
+{
+  "episode_title": "I've filed for bankruptcy twice. Will I ever stop spending? (Part 1)",
+  "people": {
+    "names": [
+      "LaKiesha",
+      "James",
+      "Ramit Sethi"
+    ],
+    "context": "Romantic couple who recently moved in together. LaKiesha is 38, James is 45. She earns ~$88K/year, he earns ~$60K/year. Combined $190K debt ($165K hers, $26K his). She has filed for bankruptcy twice. Marriage is contingent on getting finances aligned. Both have children from previous relationships."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Spontaneous spending despite pre-planning",
+      "description": "LaKiesha creates shopping lists and uses pickup services, but still enters stores and makes unplanned purchases",
+      "evidence": "I went to Target and I was supposed to just drive up and pick something up... I go in. I told him I just wanted to go to the dollar section. I went to the dollar section. I also went to the clearance section. I probably spent 50 more dollars than just the drive up.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Parent-child financial dynamic in relationship",
+      "description": "James takes on 'voice of reason' role, monitoring and questioning LaKiesha's spending 2-3 times per week, recreating his father's dynamic",
+      "evidence": "If it's Amazon, I definitely say something. You don't need to buy that... About two or three times a week.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Seeking external accountability for personal finances",
+      "description": "LaKiesha repeatedly asks others to hold her accountable rather than developing internal control, including her partner and even her teenage daughter",
+      "evidence": "I basically was an open book financially with her and showed her how much I make, what goes where, what debt was, everything. I said, 'This is my budget. I need your help in making sure that we stick to this.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Rationalizing wants as needs",
+      "description": "Both partners convince themselves that discretionary purchases are necessities to justify spending",
+      "evidence": "Getting things that I can't afford, but I would convince myself that it's out of necessity.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Cashing out retirement accounts",
+      "description": "LaKiesha liquidates 401(k)s rather than rolling them over when changing jobs",
+      "evidence": "I've had jobs where I had a 401k or something, and I have cashed those out. I have not rolled them over into anything.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Starting but not completing financial tasks",
+      "description": "LaKiesha begins financial improvement activities but doesn't follow through to completion",
+      "evidence": "I'm more than halfway through it [Ramit's book]... Until I do that thing, I can't move on to the next chapter. I just can't.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Purchase-regret cycle",
+      "description": "LaKiesha experiences brief satisfaction followed immediately by guilt and self-criticism after buying",
+      "evidence": "Sometimes, almost immediately I feel stupid. Honestly. Like, why did I get that?",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias",
+      "manifestation": "Both partners consistently prioritize immediate gratification over future financial security, spending money now rather than saving or investing",
+      "evidence": "I have not thought about the future because the future seems so far away, and I wanted to enjoy my money now."
+    },
+    {
+      "bias": "Optimism bias / Illusion of time",
+      "manifestation": "LaKiesha assumes she has time to fix financial problems later, despite being 38 with no retirement savings",
+      "evidence": "I think I always thought that I had time to figure it out."
+    },
+    {
+      "bias": "Necessity illusion",
+      "manifestation": "James consistently reframes wants as needs to justify purchases he cannot afford",
+      "evidence": "Did I necessarily have to go get a car with payments that were high? I could have made a different choice... getting things that I probably know I can't afford, but I would convince myself that it's out of necessity."
+    },
+    {
+      "bias": "Status quo bias / Fear paralysis",
+      "manifestation": "James has financial education (business degree) but fear prevents him from taking any investment action",
+      "evidence": "I have a business degree, so I've learned a lot of things about investments... I guess I'm just afraid to do something about it."
+    },
+    {
+      "bias": "Anchoring on lifestyle",
+      "manifestation": "LaKiesha bought an Infinity SUV when a paid-off Jetta was working fine, anchoring to a perceived lifestyle standard",
+      "evidence": "My car was paid off. I had a Volkswagen Jetta paid off since the end of last year... It didn't have to be an Infinity SUV. No."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Slot machine emotional reinforcement",
+      "description": "LaKiesha experiences variable emotional outcomes from shopping - sometimes excitement and satisfaction, sometimes shame and embarrassment - mirroring childhood experiences with her gambling mother",
+      "trigger": "Making purchases, especially unplanned ones"
+    },
+    {
+      "dynamic": "Shame spiral around spending",
+      "description": "LaKiesha feels stupid and guilty after purchases but this doesn't prevent future spending, creating a recurring shame cycle",
+      "trigger": "Realizing a purchase was unnecessary or impulsive"
+    },
+    {
+      "dynamic": "Fear-based financial paralysis",
+      "description": "James experiences fear that prevents him from taking positive financial actions like investing, despite having the knowledge",
+      "trigger": "Considering investment decisions or major financial moves"
+    },
+    {
+      "dynamic": "Identity construction through purchases",
+      "description": "LaKiesha buys items to feel accomplished, productive, successful, and independent",
+      "trigger": "Seeing a potential purchase that represents a capability or identity"
+    },
+    {
+      "dynamic": "Anxiety about uncovering unconscious patterns",
+      "description": "LaKiesha experiences elevated heart rate and fear when connections between childhood and current behavior are revealed",
+      "trigger": "Ramit drawing connections between her mother's behavior and her own"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Filed for bankruptcy twice",
+      "root_cause": "No future orientation combined with 'can I get away with it' mentality inherited from mother",
+      "evidence": "I actually filed twice. But the first time it was dismissed."
+    },
+    {
+      "misstep": "Buying luxury SUV while in $165K debt",
+      "root_cause": "Prioritizing image and immediate wants over financial reality; rationalizing wants as needs",
+      "evidence": "My car note is $820 a month... It didn't have to be an Infinity SUV. No."
+    },
+    {
+      "misstep": "Zero savings at ages 38 and 45",
+      "root_cause": "Systemic failure to prioritize future self; money viewed as disposable",
+      "evidence": "No investments, no savings. Okay... Zero savings and zero investments. How come? I don't have a good reason."
+    },
+    {
+      "misstep": "Cashing out 401(k)s instead of rolling over",
+      "root_cause": "Present bias and failure to consider future self",
+      "evidence": "I've had jobs where I had a 401k or something, and I have cashed those out."
+    },
+    {
+      "misstep": "Excessive Amazon ordering requiring bulk delivery containers",
+      "root_cause": "Compulsive spending driven by emotional needs and lack of accountability",
+      "evidence": "There was one point in time where I had so many packages that they just took that plastic package and left it inside the building. And inside that package there was five, seven different packages."
+    }
+  ],
+  "money_scripts": [
+    "Money is disposable - it comes and goes",
+    "I need someone external to hold me accountable with money",
+    "I can get away with it",
+    "Work hard and just get by",
+    "The future is far away - enjoy money now",
+    "If I want something, I can convince myself I need it",
+    "There's no such thing as guilt-free spending",
+    "I don't deserve to have my own money respected",
+    "Money problems only affect me, so it doesn't matter"
+  ],
+  "relationship_dynamics": [
+    "Parent-child dynamic: James as 'voice of reason' questioning LaKiesha's purchases",
+    "LaKiesha seeking accountability partner rather than equal financial partner",
+    "Marriage contingent on financial alignment - high stakes but low current alignment",
+    "Different spending patterns but shared lack of future orientation",
+    "LaKiesha inherited distrust around money from mother's betrayal; may affect partnership",
+    "James recreating his father's role of financial authority figure"
+  ],
+  "breakthroughs_or_insights": [
+    "LaKiesha connecting her shopping behavior to her mother's gambling - the 'slot machine' of emotional reinforcement",
+    "James recognizing he's recreating his father's 'voice of reason' role, putting LaKiesha in the 'irresponsible child' position",
+    "Both recognizing the phrase 'work hard and get by' has limited their financial vision",
+    "LaKiesha identifying 'can I get away with it' as a life motto inherited from her mother",
+    "LaKiesha recognizing she's seeing her daughter repeat the same patterns - three-generation cycle",
+    "James connecting his fear of investing to not having a 'future James' in view"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User makes lists and pre-orders but still overspends when entering stores",
+      "product_implication": "Real-time spending alerts when user enters retail locations; friction/confirmation step before unplanned purchases"
+    },
+    {
+      "signal": "User experiences immediate regret after purchases but doesn't return items",
+      "product_implication": "24-hour purchase reflection prompts; easy return tracking and reminders; 'cooling off' period feature"
+    },
+    {
+      "signal": "User needs external accountability to control spending",
+      "product_implication": "Optional accountability partner feature to share spending summaries; spending commitments with check-ins"
+    },
+    {
+      "signal": "User has no visibility into the impact of present spending on future self",
+      "product_implication": "Future self visualization showing retirement impact of current spending choices"
+    },
+    {
+      "signal": "User cashes out retirement accounts when changing jobs",
+      "product_implication": "Automatic rollover assistance; prominent warnings showing true cost of early withdrawal"
+    },
+    {
+      "signal": "User doesn't track miscellaneous/guilt-free spending accurately",
+      "product_implication": "Automatic categorization with 'unplanned purchase' tagging; monthly unplanned spending summaries"
+    },
+    {
+      "signal": "User convinces themselves wants are needs",
+      "product_implication": "Pre-purchase prompt asking 'Is this a want or a need?' with spending category history"
+    },
+    {
+      "signal": "Fixed costs artificially low due to underreported debt payments",
+      "product_implication": "Debt payment verification and true fixed cost calculation; alerts when reported payments don't match debt levels"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_193_Ive_filed_for_bankruptcy_twice_Will_I_ever_stop_spending_Part_1.txt",
+    "input_tokens": 23473,
+    "output_tokens": 2894,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

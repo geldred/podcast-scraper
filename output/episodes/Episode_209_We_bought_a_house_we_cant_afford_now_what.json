@@ -1,0 +1,202 @@
+{
+  "episode_title": "We bought a house we can't afford, now what?",
+  "people": {
+    "names": [
+      "Sunnie",
+      "Jazmyne",
+      "Ramit Sethi"
+    ],
+    "context": "Married queer couple, both 28 years old. Sunnie is Black and trans, Jazmyne is mixed race. Combined income $180,000 ($147k Sunnie, $44k Jazmyne). Just purchased first home for $526k in DC area, motivated by fear of political climate changes. Have $45k in credit card/consumer debt, zero investments, minimal savings."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through 'I don't know' responses",
+      "description": "Jazmyne repeatedly defaults to 'I don't know' when asked about specific goals, career plans, or financial details, using uncertainty as a shield against engagement",
+      "evidence": "And her response was, 'I don't know. I don't know. I don't know. I don't know.' And I got frustrated in the restaurant and it got really hostile.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Provider overcompensation and rescuing",
+      "description": "Sunnie takes on all financial responsibility and decision-making, saying 'I got it' without running actual calculations, enabling partner's disengagement",
+      "evidence": "I asked him 100 times in this process, 'You sure you have it? You sure you can't afford it?' And I used the word you because I know what I bring to the table.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Fear-driven major financial decisions",
+      "description": "Making the largest purchase of their lives based on political fear rather than financial readiness or planning",
+      "evidence": "I brought it up to her about buying a house when the political climate changed... I just thought it was really important for us to have at least property that was ours.",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Payment plan normalization",
+      "description": "Defaulting to financing options for purchases that could be saved for, treating credit as primary purchasing method",
+      "evidence": "Only really when she wants to put stuff on the payment plan... Anything.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Subscription blindness",
+      "description": "Accumulating recurring charges without tracking or awareness of total cost",
+      "evidence": "I can look at my bank statement and it'd be like Apple just took out $2 and 99 cents. Apple took out $7 and 49 cents. Apple took out 15.99.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Goal-setting avoidance through timeline extension",
+      "description": "Extending deadlines to avoid accountability, similar to parents' 'maybe later' responses",
+      "evidence": "I think realistically for me is paying off that debt at least within the next five years, not just two years... I like to give myself some leeway.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Sunnie believing he could handle all expenses without running calculations, assuming future income would solve current shortfalls",
+      "evidence": "I thought that I would be able to handle everything... my solution is always just to make more money."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Living paycheck to paycheck despite high income, prioritizing immediate comfort over long-term security",
+      "evidence": "You're speeding through life right now, and I'm just enjoying the moment. I just want to be alive and enjoy life."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Jazmyne remaining in a career she's not passionate about and avoiding change despite dissatisfaction",
+      "evidence": "I do know I struggle with change, so starting over is pretty scary... I have my moments where I hate my job, moments where I love it."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Trusting lender's maximum approval amount as guidance for what they could afford",
+      "evidence": "So you make 147 a year and they told you you could pay 850 for a house? Okay. Attention all lenders in America."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Avoiding investment due to fear of losing money, keeping funds in low-yield accounts instead",
+      "evidence": "I'm scared of doing something wrong and not being able to come back from it... I can't lose my money in investing."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around perceived inadequacy",
+      "description": "Jazmyne comparing herself unfavorably to Sunnie, questioning why he chose her, leading to paralysis rather than action",
+      "trigger": "When others point out her potential or push her to make changes"
+    },
+    {
+      "dynamic": "Rejection sensitivity around asking for money",
+      "description": "Deep discomfort asking spouse for money due to childhood experiences of being told no",
+      "trigger": "Needing to ask Sunnie for purchases, even shared household expenses"
+    },
+    {
+      "dynamic": "Provider anxiety and hypervigilance",
+      "description": "Sunnie feeling constant pressure to handle everything financially, leading to overcommitment",
+      "trigger": "Any situation where Jazmyne shows disengagement or says 'I don't know'"
+    },
+    {
+      "dynamic": "Fear-based urgency",
+      "description": "Political climate creating existential urgency around homeownership for safety and security",
+      "trigger": "Political changes, news about LGBTQ+ rights, racial justice issues"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Purchased home without running comprehensive affordability calculations",
+      "root_cause": "Provider identity causing Sunnie to overcommit; fear of political climate overriding financial planning",
+      "evidence": "You just made the biggest purchase of your life. You did not look at a number on a computer screen."
+    },
+    {
+      "misstep": "Doubled housing expenses without increasing income or cutting other costs",
+      "root_cause": "Failure to understand total cost of ownership; emotional decision-making",
+      "evidence": "So you basically doubled your expenses on housing... Did you guys double your income? No."
+    },
+    {
+      "misstep": "Holding cash in business account while carrying 18% APR credit card debt",
+      "root_cause": "Siloed thinking about business vs. personal finances; lack of optimization",
+      "evidence": "You have money just sitting in a savings account. Makes no sense. How much money you have sitting in your business checking account? 4,500."
+    },
+    {
+      "misstep": "Zero retirement investing despite employer 401k match",
+      "root_cause": "Fear of investing, lack of knowledge, and prioritizing present spending",
+      "evidence": "You get a 401(k) match? 6%. Did you set it up? Not yet."
+    },
+    {
+      "misstep": "Accumulating $12k in credit card debt with no payoff plan",
+      "root_cause": "Reliance on partner to handle finances; avoidance of confronting debt",
+      "evidence": "There's no way you can be making $180,000 and have $10,000 plus in credit card debt."
+    }
+  ],
+  "money_scripts": [
+    "Money is scarce - 'not now, maybe later'",
+    "The provider must handle everything financially alone",
+    "I don't deserve to spend on myself (must ask permission)",
+    "Making more money will solve all problems",
+    "Homeownership equals safety and security",
+    "If I don't try, I can't fail",
+    "My partner's money isn't really my money even though we're married",
+    "Investing is gambling and I could lose everything",
+    "If I set ambitious goals and fail, I'll be disappointed so better not to try"
+  ],
+  "relationship_dynamics": [
+    "Provider/dependent dynamic where one partner handles all financial responsibility",
+    "Indirect communication - neither partner being truly direct about needs or concerns",
+    "Rescuer/rescued pattern preventing partner from developing financial agency",
+    "Conflict avoidance leading to swept-under-rug issues",
+    "Mismatched urgency - one partner speeding, one floating",
+    "Separate finances despite marriage, creating 'your money/my money' mentality",
+    "One partner pushing for growth while other resists change"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognition that 'I don't know' mirrors parents' 'maybe later' avoidance pattern",
+    "Jazmyne acknowledging she needs support, not rescue",
+    "Sunnie realizing his 'I got it' claims were unfounded and enabling",
+    "Understanding that neither has been truly direct with the other about money",
+    "Jazmyne choosing 'assertive' as her new approach",
+    "Recognition that Sunnie's business income wasn't being counted or optimized",
+    "Realization that floating through life won't achieve the Rich Life they described"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No visibility into combined household finances despite being married",
+      "product_implication": "Joint dashboard that shows combined net worth, income, and expenses with clear contribution visibility"
+    },
+    {
+      "signal": "Subscription creep without awareness of total recurring charges",
+      "product_implication": "Automated subscription detection and tracking with total monthly recurring cost display and cancellation recommendations"
+    },
+    {
+      "signal": "Credit card debt accumulating without payoff timeline",
+      "product_implication": "Debt payoff calculator with visual timeline and automated extra payment suggestions based on available funds"
+    },
+    {
+      "signal": "Business income not integrated into personal financial planning",
+      "product_implication": "Small business income integration that suggests optimal distribution between business reserves and personal debt payoff"
+    },
+    {
+      "signal": "No understanding of total cost of homeownership before purchase",
+      "product_implication": "Home affordability calculator showing TCO including maintenance, insurance, taxes, and impact on other financial goals"
+    },
+    {
+      "signal": "401k match going unclaimed due to setup friction",
+      "product_implication": "Employer benefit detection with guided setup and 'money left on table' alerts"
+    },
+    {
+      "signal": "Fear of investing leading to zero portfolio",
+      "product_implication": "Low-stakes investment onboarding with small starting amounts, educational content, and 'this is what $50/month becomes' projections"
+    },
+    {
+      "signal": "Disparity in financial engagement between partners",
+      "product_implication": "Partner engagement features - shared goals, collaborative budgeting tasks, 'your turn' prompts to distribute financial tasks"
+    },
+    {
+      "signal": "No emergency fund buffer for high-income earners",
+      "product_implication": "Emergency fund progress tracker with scenario modeling ('if X lost job, you have Y weeks of runway')"
+    },
+    {
+      "signal": "Cash sitting in low-yield account while paying high-interest debt",
+      "product_implication": "Automated 'debt vs. savings optimization' alerts showing interest rate arbitrage opportunities"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_209_We_bought_a_house_we_cant_afford_now_what.txt",
+    "input_tokens": 27929,
+    "output_tokens": 2836,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

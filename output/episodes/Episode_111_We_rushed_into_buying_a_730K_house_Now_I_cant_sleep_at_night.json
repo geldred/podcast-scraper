@@ -1,0 +1,195 @@
+{
+  "episode_title": "We rushed into buying a $730K house. Now I can't sleep at night",
+  "people": {
+    "names": [
+      "Jonathan",
+      "Shalom",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, 5 years together. Jonathan is 31, works as a program manager in tech. Shalom is 27, a nurse who recently finished her second degree. Combined income not specified but appear upper-middle class. Recently purchased a $730K home in the Pacific Northwest after rushing the decision. Jonathan manages all finances; Shalom is largely disengaged from financial planning."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Shalom completely delegates all financial planning, budgeting, and decision-making to Jonathan, allowing her to avoid engaging with money entirely",
+      "evidence": "I never had to live by myself after– we got married right after graduation, so I never had to experience even after getting a job what it means to plan or actually budget. A lot of it has been done by Jonathan.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Panic-then-commit decision making",
+      "description": "The couple made their largest financial decision (house purchase) in a rushed, emotionally-driven manner despite Jonathan's analytical tendencies",
+      "evidence": "We saw this place, and then we had to buy it a week after... Things go very, very fast. You start looking at houses, and then you get into negotiations, and then things go very fast.",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Analysis paralysis on small decisions, impulsivity on large ones",
+      "description": "Jonathan obsesses over small purchases (couch, shrubs) while having rushed into the biggest purchase of their lives",
+      "evidence": "What surprised me most was how much time we spend focusing and arguing about small financial decisions like whether to buy a couch or which restaurant to visit and how little time we spend on large, important, life-changing decisions like buying a house.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Competitive bidding escalation",
+      "description": "Once emotionally invested in the house hunt, they escalated their bid to 'win' against other buyers rather than stick to their budget",
+      "evidence": "The house we were looking at, someone else had an offer down. So I think it'd gotten like, how can we win the house?",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Physical manifestation of financial stress",
+      "description": "Jonathan experiences severe physical symptoms (panic attacks, insomnia) related to debt and financial decisions",
+      "evidence": "For the two weeks before closing, almost every night I had panic attacks. Yeah, crazy level of anxiety. The psychological burden of debt for me, I don't know, I felt it in my body in a very real way.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Peace through ignorance",
+      "description": "Shalom maintains emotional calm by deliberately not engaging with financial details",
+      "evidence": "So I live with peace, and he loses his sleep.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Scarcity mindset / Fear of missing out",
+      "manifestation": "Believed they had to buy immediately because prices would only go up and this was their only chance at an affordable home",
+      "evidence": "Housing is so expensive in Seattle, and this was on the lower house market. And if we ever buy a place, this might be the lowest price we would get for the area we're in."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Jonathan used generic online estimates (like 1% maintenance rule) rather than actual costs for their specific situation, leading to underestimating true expenses",
+      "evidence": "The issue is I used these ballpark numbers, but I didn't actually get the real numbers. And so for me, I think I didn't quite internalize it. I looked up online how much you generally spend on things, but because I was using just general numbers, I didn't really personalize it."
+    },
+    {
+      "bias": "Planning fallacy",
+      "manifestation": "Underestimated the true all-in costs of homeownership, only realizing after purchase that they'd be paying significantly more than modeled",
+      "evidence": "In your model, Jonathan, had you calculated that it would cost 5,500 a month? No."
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Once earnest money was down, felt committed to proceeding even as doubts grew",
+      "evidence": "The issue is once you put your money down, uh, put big earnest payment, then–"
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Shalom values immediate tangible improvements (floors) over past experiences (wedding) or future flexibility",
+      "evidence": "I think I would choose the floor because we're going to have it for the next 30 years."
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Shalom assumes everything will work out financially without examining the specifics",
+      "evidence": "I have this big picture of like, oh, it's fine. We'll be fine."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Anxiety displacement to partner",
+      "description": "Jonathan absorbs all financial worry while Shalom remains emotionally unburdened, creating an imbalanced emotional load",
+      "trigger": "Any financial decision or uncertainty, especially around the house"
+    },
+    {
+      "dynamic": "Guilt-driven purchasing",
+      "description": "Jonathan felt he was failing Shalom by not buying the house, leading him to proceed despite his own severe anxiety",
+      "trigger": "Shalom's desire for the house combined with societal expectations about providing",
+      "evidence": "When he says no, he felt like he was not doing the right thing for me."
+    },
+    {
+      "dynamic": "Values conflict manifesting as spending fights",
+      "description": "Disagreements about couches and shrubs are proxies for deeper differences about what 'home' means to each person",
+      "trigger": "Any purchase decision related to the house"
+    },
+    {
+      "dynamic": "Shame around financial literacy gaps",
+      "description": "Shalom experiences distress when confronted with financial decisions she doesn't understand",
+      "trigger": "Being asked to make financial choices independently, like retirement enrollment"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "More than doubled housing costs without fully modeling the impact ($1,800 rent to $5,500+ all-in)",
+      "root_cause": "Used generic percentages rather than actual quotes; emotional momentum overrode financial analysis",
+      "evidence": "We're paying about 1,800, um, per month for rent... We're paying 4,150, which I didn't put on the plan, but next year, it's going to be going up 500, and then the year after that, it's going up 500."
+    },
+    {
+      "misstep": "Spent $15K on floor renovation immediately after depleting savings for down payment",
+      "root_cause": "Prioritized aesthetics over financial recovery; no cooling-off period after major purchase",
+      "evidence": "First day we own the house, we end up remodeling the floors, and we paid the same amount [as the wedding, $15K]."
+    },
+    {
+      "misstep": "Escalated from $700K to $730K bid in competitive situation",
+      "root_cause": "Emotional attachment and competitive framing ('winning' the house) overrode budget discipline",
+      "evidence": "Our first bid was originally going for 700... we had to counter the full price. 730."
+    },
+    {
+      "misstep": "One partner completely uninformed about household financial position",
+      "root_cause": "Default gender roles, convenience, and avoidance of financial anxiety",
+      "evidence": "Have you ever seen these numbers before? Not this part."
+    }
+  ],
+  "money_scripts": [
+    "Money management is the man's responsibility",
+    "If the numbers work on paper, the decision is sound",
+    "Debt is a psychological burden that must be felt physically",
+    "It's always cheaper to buy than rent (challenged in episode)",
+    "Money put into a house is always recoverable",
+    "We need a house with a yard for kids (cultural script)",
+    "If you trust your partner, you don't need to understand the finances",
+    "Being careful with money means being careful with small purchases",
+    "The house will appreciate and it will all work out",
+    "I should be able to provide what my partner wants"
+  ],
+  "relationship_dynamics": [
+    "One partner (Jonathan) controls all financial planning while the other (Shalom) completely disengages",
+    "Financial stress is absorbed entirely by one partner, creating resentment potential",
+    "Major decisions made to please the other partner despite personal misgivings",
+    "Different values about home/house creating ongoing conflict",
+    "Shalom warned by her family that she was 'expensive' - pre-existing narrative about her spending",
+    "Jonathan's anxiety interpreted as him being controlling rather than stressed",
+    "House purchase became a proxy for proving love/commitment"
+  ],
+  "breakthroughs_or_insights": [
+    "Jonathan realized they spend extensive time on small decisions (couch) but rushed the biggest decision (house)",
+    "Shalom shifted from refusing to wait for a couch to being willing to wait a year after a guided conversation",
+    "Recognition that their communication pattern (avoidance + hyper-control) only works at low financial stakes",
+    "Jonathan articulated that $15K on wedding brought more joy than $15K on floors - clarifying his values",
+    "Acknowledgment that the house purchase has forced them to communicate about money for the first time",
+    "Understanding that Shalom's 'peace' comes at the cost of Jonathan's sleep - the system has hidden costs"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "One partner has never seen core financial metrics (net worth, assets, debt totals)",
+      "product_implication": "Simplified financial dashboard designed for the 'non-financial' partner with plain language explanations; onboarding that ensures both partners view key numbers"
+    },
+    {
+      "signal": "Used generic online estimates instead of personalized cost projections for major purchase",
+      "product_implication": "Home affordability calculator that pulls actual local data (property tax rates, insurance quotes, utility averages) rather than national percentages"
+    },
+    {
+      "signal": "No shared system for making purchase decisions together",
+      "product_implication": "Joint 'wish list' feature where both partners can add desired purchases, assign priority/timeline, and see how each fits into budget"
+    },
+    {
+      "signal": "Physical anxiety symptoms from financial stress",
+      "product_implication": "Financial health check-in prompts that connect emotional state to money; stress-reducing features like 'worst case' scenario modeling to reduce catastrophizing"
+    },
+    {
+      "signal": "Underestimated true all-in housing costs until after purchase",
+      "product_implication": "Post-purchase housing cost tracker that captures ALL home expenses (mortgage, taxes, insurance, utilities, maintenance, improvements) and compares to original estimates"
+    },
+    {
+      "signal": "Conflict over specific purchases (couch, kitchen) without framework for prioritization",
+      "product_implication": "Shared savings goals with visual progress tracking; ability to create and fund multiple 'buckets' for different home improvements"
+    },
+    {
+      "signal": "Impulse decision-making in high-pressure situations (competitive bidding)",
+      "product_implication": "Pre-set 'guardrails' or commitment devices for major purchases; 24-48 hour cooling off prompts before large transactions"
+    },
+    {
+      "signal": "No regular cadence for financial conversations",
+      "product_implication": "Built-in 'money date' scheduler with guided conversation prompts and shared agenda"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_111_We_rushed_into_buying_a_730K_house_Now_I_cant_sleep_at_night.txt",
+    "input_tokens": 15894,
+    "output_tokens": 2987,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

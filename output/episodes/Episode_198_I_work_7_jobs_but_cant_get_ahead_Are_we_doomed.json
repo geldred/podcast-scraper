@@ -1,0 +1,222 @@
+{
+  "episode_title": "I work 7 jobs but can't get ahead: Are we doomed?",
+  "people": {
+    "names": [
+      "Juan",
+      "Amber",
+      "Ramit Sethi"
+    ],
+    "context": "Unmarried couple together 3.5 years, living together. Juan (43) and Amber (40). Combined income ~$175K-198K/year. Juan works 7 jobs (personal trainer, boxing coach, climbing guide, property manager, translator, social media). Amber is a freelance business consultant with unstable income. Both feel behind on retirement with only $80K invested at their ages."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Income diversification through job multiplication rather than value optimization",
+      "description": "Juan works 7 jobs making less than $1,000/month per job instead of charging market rates for fewer, higher-value services",
+      "evidence": "I just always assumed that because I didn't go to college and I didn't have a degree that an abundance of money was just not going to be something that was going to be available to me.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Chronic undercharging due to projected scarcity onto clients",
+      "description": "Juan assumes clients share his scarcity mindset and prices services based on what he imagines they can afford rather than market value",
+      "evidence": "I always see it through the lens that they might also not have enough money to afford it. And so I usually price things like super, super low.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial enabling of family members without boundaries",
+      "description": "Juan sends money to his sister every other month for years without addressing underlying financial issues",
+      "evidence": "Semi-regularly. I'd say every other month... Couple years, three years, four years. I wish it wasn't that way.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Spending justification through Rich Life misinterpretation",
+      "description": "Using philosophical concepts to justify discretionary purchases without proper financial planning",
+      "evidence": "This is your fault. This is my Rich Life... We have five motorcycles.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Impulsive large purchases without financial analysis",
+      "description": "Making major purchases based solely on available cash without considering opportunity cost or future goals",
+      "evidence": "I'm like, 'Do I have enough in the bank to pay for cash?' Yes. Then I go and buy it.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Financial concealment for experiential upgrades",
+      "description": "Amber hides true costs of purchases from Juan to avoid conflict while still getting desired experiences",
+      "evidence": "And so I sprung for the difference in price to get us this nice hotel. And I told Juan it cost a lot less so that the amount that we split was much closer to the budget we had set.",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Rapid reactive cost-cutting during income drops",
+      "description": "Both partners immediately took action when income dropped - Juan sought more jobs, Amber cut personal training and sought gig work",
+      "evidence": "So the moment that that happened, I started looking for more jobs... Yeah, I mean I also took on extra gigs, pet sitting. Those kinds of quick fixes.",
+      "frequency_cue": "situational"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "False consensus effect",
+      "manifestation": "Juan assumes everyone operates from the same scarcity mindset he does, pricing services low because he believes clients can't afford more",
+      "evidence": "Juan's framework of how he doesn't want to burden his friends or these other clients by charging more makes the assumption that everybody's operating from that same mindset, which is not the case."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Juan anchored his self-worth to his lack of formal education, assuming it limits his earning potential despite 20+ years of expertise",
+      "evidence": "I just always assumed that because I didn't go to college and I didn't have a degree that an abundance of money was just not going to be something that was going to be available to me."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing current experiences (travel, motorcycles) over long-term retirement security despite being behind on savings",
+      "evidence": "Juan and I do a really good job at living our Rich Life today, but because of that approach, we're not really well set up for retirement."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Juan fears losing current clients and relationships more than he values potential gains from charging more",
+      "evidence": "The question is, say like tomorrow I'm going to charge 125 but now I'm working with people that I don't necessarily connect with. Is that worth it?"
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Juan maintained his 'dirtbag climber' identity and financial approach for 20+ years despite changed circumstances",
+      "evidence": "The mentality of the dirtbag climber is that you live on as little as possible so that you can just have enough gas to make the trip to the next destination, and I just saw the world through that lens."
+    },
+    {
+      "bias": "Sunk cost / guilt-driven compensation",
+      "manifestation": "Juan continues to financially support family to make up for past behavior as a teenager, even when it harms his current financial health",
+      "evidence": "I was not a good sibling. I was not a good son. Caused a lot of heartache and a lot of grief. I'm forever trying to make up for that."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Fear and anxiety about abundance",
+      "description": "Juan experiences fear when confronted with the possibility of financial abundance, as it conflicts with his identity formed in scarcity",
+      "trigger": "Discussions about earning more money or having financial security"
+    },
+    {
+      "dynamic": "Guilt-driven financial decisions",
+      "description": "Juan makes financial decisions to atone for perceived failures as a sibling/son during his teenage years",
+      "trigger": "Family members requesting financial help"
+    },
+    {
+      "dynamic": "Emotional withholding in partnership",
+      "description": "Juan doesn't typically share feelings of fear and vulnerability with Amber despite being together 3.5 years",
+      "trigger": "Direct questioning by a third party (Ramit) about emotions"
+    },
+    {
+      "dynamic": "Frustrated advocacy",
+      "description": "Amber has been trying to influence Juan's financial behavior for years and feels vindicated when external validation confirms her perspective",
+      "trigger": "Ramit confirming what she's been saying about charging more"
+    },
+    {
+      "dynamic": "Rebellion against parental financial patterns",
+      "description": "Amber consciously rejected her father's extreme frugality and became a spender, while simultaneously replicating some of her mother's financial behaviors",
+      "trigger": "Experiences of deprivation during childhood"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Accumulated 5 motorcycles worth ~$50K in savings instead of investing",
+      "root_cause": "Lack of designated purpose for savings combined with misunderstanding of 'Rich Life' philosophy; no investment automation",
+      "evidence": "At one point I had almost 50,000... What happened to it?... We have five motorcycles."
+    },
+    {
+      "misstep": "Only $80K invested at ages 40 and 43 despite combined income of $175K+",
+      "root_cause": "Delayed financial education (Juan didn't learn about money until age 40), prioritizing current experiences over future security",
+      "evidence": "The only thing you've learned about money have come from Amber. And since you've been together for three years, that means you really started learning about money around the age of 40."
+    },
+    {
+      "misstep": "Working 7 jobs while earning less than $1,000/month per job",
+      "root_cause": "Adopting mother's model of grinding through multiple jobs instead of optimizing income per hour",
+      "evidence": "The model that I had for money as it pertains to like savings, I had always learned it was like you put it under the mattress... if you want something and you don't currently have enough to get it with the job that you have, that you get another job."
+    },
+    {
+      "misstep": "Charging $35/hour for 20 years of climbing expertise (recently raised to $75)",
+      "root_cause": "Projecting own scarcity mindset onto clients; confusing clients with friends; discomfort with charging money",
+      "evidence": "How much do you charge for that service? 75. That's just until recently because I was charging 35."
+    },
+    {
+      "misstep": "Doubling vacation budget ($3K to $6K) without financial planning",
+      "root_cause": "Different spending philosophies between partners; lack of agreed-upon budget enforcement; 'it could be better' mindset without accountability",
+      "evidence": "Well, we spent a lot more... I think it was six."
+    },
+    {
+      "misstep": "Amber declared bankruptcy over $3,000 in college",
+      "root_cause": "Lack of financial knowledge; poor negotiation with creditors; possibly normalized by mother's multiple bankruptcies",
+      "evidence": "I got in over my head and it was such a small amount. It was $3,000, I think... I tried to work with them to pay them a smaller amount and they refused."
+    }
+  ],
+  "money_scripts": [
+    "You have to work hard and sacrifice sleep to earn money",
+    "If you need more money, get another job",
+    "Paying money is a burden I don't want to put on others",
+    "I don't deserve to charge premium rates without a college degree",
+    "Money is scarce and we shouldn't ask for more than we need",
+    "Blood is blood - you must always say yes when family asks for money",
+    "I can make up for past wrongs by giving money",
+    "Living well today is worth sacrificing future security",
+    "It could always be worse (used to justify contentment with less)",
+    "It could always be better (used to justify spending more)",
+    "If I have cash in the bank, I can afford to buy it",
+    "Nice people don't charge their friends market rates"
+  ],
+  "relationship_dynamics": [
+    "Amber as financial educator/initiator, Juan as reluctant learner - power imbalance around financial knowledge",
+    "Spender (Amber) vs. frugal-but-impulsive (Juan) creates tension around discretionary purchases",
+    "Amber conceals spending to avoid conflict while achieving desired experiences",
+    "Financial independence maintained despite 3.5 years together - not yet merged finances",
+    "Juan's family obligations create undiscussed drain on household resources",
+    "Amber repeatedly advocates for Juan to value himself more; feels unheard until external validation",
+    "Both partners adopted opposite-parent financial behaviors: Amber became spender like mom despite dad's frugality; Juan adopted mom's grind mentality"
+  ],
+  "breakthroughs_or_insights": [
+    "Juan recognizing that not everyone operates from a scarcity mindset - some clients want to pay premium rates",
+    "Understanding that simply Venmoing money to family isn't empowering them and may perpetuate dependency",
+    "Realizing that the 'Rich Life' concept requires discipline and intentionality, not just spending on whatever feels good",
+    "Juan verbalizing for the first time that he feels 'scared' about finances - emotional vulnerability he hadn't shown Amber",
+    "Concrete math showing that small changes (selling bikes, increasing income, reducing gifts) could take them from $1.4M to $3.5M at retirement",
+    "Juan understanding that charging more could actually improve client quality and allow him to work fewer jobs",
+    "Recognition that boundaries with family are essential - can't let others control your Rich Life"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No visibility into where $2,835/month 'guilt-free spending' actually goes",
+      "product_implication": "Automatic categorization and visualization of discretionary spending with month-over-month trends"
+    },
+    {
+      "signal": "Couple maintains separate finances but needs to plan jointly for retirement",
+      "product_implication": "Household financial planning view that shows combined trajectory while respecting individual accounts"
+    },
+    {
+      "signal": "Savings account with no designated purpose led to impulsive spending ($50K → motorcycles)",
+      "product_implication": "Sub-savings accounts with named goals (e.g., 'Motorcycle Fund', 'Family Support', 'Vacation') and progress visualization"
+    },
+    {
+      "signal": "No tracking of recurring family financial support ($300 every other month for years)",
+      "product_implication": "Category for 'family transfers' with historical tracking and annual summaries to inform boundary-setting"
+    },
+    {
+      "signal": "Difficulty understanding compound growth and retirement projections",
+      "product_implication": "Interactive retirement calculator showing impact of behavior changes (e.g., 'If you invest $X more per month, here's your new trajectory')"
+    },
+    {
+      "signal": "Freelancer income volatility creates planning uncertainty",
+      "product_implication": "Income smoothing view for variable earners showing rolling averages and safe spending thresholds"
+    },
+    {
+      "signal": "Budget set for trips but no mechanism to enforce it (Turkey: $3K budget → $6K spent)",
+      "product_implication": "Trip/event budgeting feature with real-time spending alerts and partner visibility"
+    },
+    {
+      "signal": "Multiple income streams (7 jobs) with no per-stream ROI analysis",
+      "product_implication": "Income source tracking with hourly rate calculation to identify highest-value work"
+    },
+    {
+      "signal": "Confusion about how CSP percentages relate to actual cash flow",
+      "product_implication": "Visual breakdown showing 'Here's your $X in guilt-free spending - here's where it went' with transaction-level detail"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_198_I_work_7_jobs_but_cant_get_ahead_Are_we_doomed.txt",
+    "input_tokens": 29731,
+    "output_tokens": 3531,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "episode_title": "We just got married but I'm scared to combine our income and debts",
+  "people": {
+    "names": [
+      "John",
+      "Lindsey",
+      "Ramit Sethi"
+    ],
+    "context": "Newly married couple (about 1 year), blended family with 5 children from previous marriages. Combined income ~$150,000 (Lindsey earns ~$90K, John earns ~$59K). John has $125,000+ in debt and pays ~50% of take-home pay in child support. Lindsey owns the home and pays all housing expenses."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Learned helplessness triggered by perceived loss of earnings",
+      "description": "John views every dollar earned as money that will be taken away (to child support, debt, ex-wife), leading to complete financial disengagement and avoidance",
+      "evidence": "I'm not even going to see it. It's not even mine for the next 100,000 years.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Defensive deflection through 'burden' framing",
+      "description": "When confronted with financial reality or offers of help, John erupts with aggressive statements about not being a burden, derailing productive conversation",
+      "evidence": "I'm not a fucking burden. I'm not here to be anybody's burden. I'm good. I'm not your money bitch, like I'm not your money burden.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Lifestyle inflation despite negative net worth",
+      "description": "Both partners continue spending on discretionary activities (skiing, weekly restaurant visits, wine) while carrying massive debt and insufficient savings",
+      "evidence": "yesterday, when we went snowboarding, and we took the kids... you have like $125,000 in debt or more, to me, that's crazy. If you have that much money in debt, you don't go skiing.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Spite-based purchasing decisions",
+      "description": "John made a major financial decision (leasing an expensive truck) motivated by emotional desire to spite his ex-wife rather than financial logic",
+      "evidence": "he bought it because he wanted to spite his ex-wife",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Savings without purpose leading to depletion",
+      "description": "Lindsey accumulates savings without defined goals, then spends it impulsively when opportunities arise",
+      "evidence": "I had 5,000, and now, it's down to three... Because you have no purpose behind it. It's just, 'Oh, I know I should probably save more.'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Immediate minimization after breakthrough insight",
+      "description": "When John acknowledges a painful truth about his financial psychology, he immediately backtracks and minimizes it",
+      "evidence": "I say I'm defeated, but right now, in these couple of days, I'm feeling a little bit down, but that's not my personality.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Learned helplessness",
+      "manifestation": "John believes effort is futile because earnings feel pre-allocated to child support and debt, leading to complete financial passivity",
+      "evidence": "it's just this cycle of helplessness, I guess... Defeated... what's the point? Like what am I, just working to make money to pay this fucking idiot?"
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Both partners prioritize immediate gratification (skiing, dining out, wine) over long-term debt payoff despite acknowledging they live beyond their means",
+      "evidence": "you took a ski trip like yesterday, and I'm looking at, you have like $125,000 in debt or more"
+    },
+    {
+      "bias": "Zero-sum thinking",
+      "manifestation": "John frames every dollar earned as a loss to his ex-wife, making financial progress feel like personal defeat",
+      "evidence": "the more you win, the more you actually lose, and who really wins?... She wins."
+    },
+    {
+      "bias": "Anchoring on net income",
+      "manifestation": "Both partners focus on net income without understanding gross income, missing the full picture of their actual earnings and investment contributions",
+      "evidence": "So, I know what I make net, 4800 a month in net... we want to look at the gross amount"
+    },
+    {
+      "bias": "Optimism bias about work ethic solving financial problems",
+      "manifestation": "John believes he can simply outwork his debt through hustle, not recognizing the math doesn't support this",
+      "evidence": "Other than working really, really hard or something... You can't outwork yourself from certain things. You can't... you can't outwork the cost of a 50,000-dollar truck, not at your income."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around financial contribution",
+      "description": "John's inability to contribute equally financially triggers intense shame that manifests as anger and defensive outbursts about not being a 'burden'",
+      "trigger": "Any discussion of Lindsey helping with his debt or acknowledging income disparity"
+    },
+    {
+      "dynamic": "Resentment as financial paralysis",
+      "description": "Deep resentment about child support payments creates emotional block that prevents John from engaging with any financial planning",
+      "trigger": "Any acknowledgment that his earnings go to child support (to ex-wife)"
+    },
+    {
+      "dynamic": "Anxiety-driven financial avoidance",
+      "description": "Lindsey experiences genuine anxiety about money that she's never addressed, leading to head-in-the-sand behavior",
+      "trigger": "Confronting combined financial picture or debt"
+    },
+    {
+      "dynamic": "Post-conversation conflict escalation",
+      "description": "After difficult financial conversations, John's unprocessed emotions lead to fights rather than resolution",
+      "trigger": "Having productive financial discussions that surface uncomfortable truths"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Leasing an expensive truck ($50K) on insufficient income",
+      "root_cause": "Emotional decision driven by spite toward ex-wife and identity needs ('farm boy' masculinity), combined with rationalization about needing reliable transportation",
+      "evidence": "When I leased it out, I was like, I can't really afford this, but I got a shitty car, I rationalized it... he bought it because he wanted to spite his ex-wife"
+    },
+    {
+      "misstep": "Car loan at 9%+ interest rate",
+      "root_cause": "Lack of financial literacy about refinancing options and not prioritizing big-ticket optimization",
+      "evidence": "do you know I'm paying over 9% interest rate for my car payment?"
+    },
+    {
+      "misstep": "Minimal 401(k) contribution for 10 years at employer with benefits",
+      "root_cause": "Financial avoidance and lack of understanding about employer investment options",
+      "evidence": "I have a 401(k), which I'm contributing like minimally. I just saw that I have almost $20,000 in that... You're probably leaving like 10 to $25,000 a year on the table... How long have you been working at this company?... Almost 10 years."
+    },
+    {
+      "misstep": "Not knowing if 401(k) is actually invested vs. sitting in cash",
+      "root_cause": "Complete disengagement from investments and assuming contributions equal investing",
+      "evidence": "Do you know what it's invested in?... No."
+    },
+    {
+      "misstep": "Planning to buy out truck lease with no savings or plan",
+      "root_cause": "Magical thinking about future income without concrete strategy",
+      "evidence": "I was planning on buying it out... With what money were you going to buy it out?... I didn't have that piece."
+    }
+  ],
+  "money_scripts": [
+    "Every dollar I earn is already gone before I get it",
+    "I'm not a burden - I must pull my own weight financially or I'm worthless",
+    "Working harder will solve any financial problem",
+    "Men should be financial providers, not recipients of help",
+    "If I can't afford something, I'll figure it out later",
+    "Accepting financial help from a partner diminishes my value",
+    "Money management is too complicated for me to understand",
+    "Saving money without a purpose is good enough",
+    "Small daily expenses matter more than big-ticket items"
+  ],
+  "relationship_dynamics": [
+    "Higher-earning wife walks on eggshells around lower-earning husband's financial shame",
+    "One partner (John) reacts with anger when the other (Lindsey) attempts supportive financial discussions",
+    "Lindsey offers help, John rejects it as emasculating, creating stalemate",
+    "Unresolved resentment toward ex-spouse poisons current marriage financial discussions",
+    "Both avoid setting clear financial rules, hoping for magical resolution",
+    "Pattern of going to bed angry after financial conversations rather than reaching resolution"
+  ],
+  "breakthroughs_or_insights": [
+    "John acknowledges his truck purchase was motivated by spite toward ex-wife",
+    "John verbalizes that he feels 'defeated' and like an 'indentured servant' - core of his avoidance",
+    "Recognition that John's 'every dollar earned feels like a loss' mindset drives all his financial behavior",
+    "Lindsey realizes she's never done emotional work around her money anxiety",
+    "Lindsey discovers she's been leaving $10-25K annually on the table in employer benefits",
+    "Both acknowledge they've been living above their means",
+    "John admits he has never said 'I can't afford that' and NOT bought something"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Users don't know their gross vs. net income breakdown",
+      "product_implication": "Income visualization that shows gross income, tax withholdings, pre-tax contributions, and true net - highlighting 'hidden' money going to investments"
+    },
+    {
+      "signal": "Savings without defined purpose gets spent impulsively",
+      "product_implication": "Goal-based savings buckets with visual progress and automatic protection against withdrawal for undefined purposes"
+    },
+    {
+      "signal": "Users unaware of high interest rates on existing loans",
+      "product_implication": "Loan health dashboard showing interest rates with benchmarks and refinancing opportunity alerts"
+    },
+    {
+      "signal": "401(k) contributions happening without awareness of investment allocation",
+      "product_implication": "Connected retirement account view showing if money is invested vs. in cash, with simple allocation recommendations"
+    },
+    {
+      "signal": "Couples need neutral space to discuss finances without triggering shame/defensiveness",
+      "product_implication": "Structured couples financial review mode with guided prompts, shared visibility, and explicit roles (e.g., 'John's debt tracker' vs. 'Household expenses')"
+    },
+    {
+      "signal": "No visibility into debt payoff timeline based on different payment amounts",
+      "product_implication": "Interactive debt payoff calculator showing 'if you pay X, debt-free by Y' with multiple scenarios"
+    },
+    {
+      "signal": "Discretionary spending happening without awareness it exceeds sustainable levels",
+      "product_implication": "Real-time spending alerts comparing discretionary spending to debt obligations, with gentle friction before purchases"
+    },
+    {
+      "signal": "Users need to see non-monetary contributions valued in household financial picture",
+      "product_implication": "Household contribution tracker that includes both financial and non-financial contributions to validate partners who earn less"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_32_We_just_got_married_but_Im_scared_to_combine_our_income_and_debts.txt",
+    "input_tokens": 15769,
+    "output_tokens": 2919,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

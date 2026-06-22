@@ -1,0 +1,187 @@
+{
+  "episode_title": "Before kids I made 20k/month. Now he wants me to be a housewife (Part 2)",
+  "people": {
+    "names": [
+      "Kara",
+      "Drake",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, ages 38 and 37, together 13 years, with two infant children (4 weeks and 16 months). Both entrepreneurs with variable income. Currently earning ~$145k combined annually but spending more than they make. Have $339k debt (mostly student loans), $4,500 in investments, zero savings. Previously earned $250k+ when Kara's business was thriving. In financial crisis mode."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Deflection through grievance during vulnerable moments",
+      "description": "When one partner opens up emotionally, the other redirects to their own complaints rather than acknowledging the vulnerability",
+      "evidence": "After Kara shares deep feelings about identity loss, Drake responds: 'It's very emasculating when you–' Ramit intervenes: 'Wait, wait, wait, where's this coming from? Hold on. What did you hear her say just now?'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Control through over-involvement in financial tasks",
+      "description": "One partner micromanages shared financial activities, creating friction and preventing collaboration",
+      "evidence": "Kara: 'I was frustrated because I had the specific numbers because I've been a budgeting warrior for the last three months... I was trying to facilitate the conversation so that it wasn't just me filling out the whole thing by myself, and he was still back on a different part.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Escalation spirals disguised as problem-solving",
+      "description": "Conversations that start as practical planning quickly devolve into accusation and counter-accusation",
+      "evidence": "Ramit: 'You notice how easily you both have shifted back into option one instead of option two?' Kara: 'I saw it. Yes. I just saw it.' Ramit: 'You two love it. You love it. You realize that?'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "High-income spending amnesia",
+      "description": "Despite earning significant money, couple has no record or memory of where it went and no investments to show for it",
+      "evidence": "Ramit: 'You made a lot of money in the past... Is that fair? You were making 250,000 a year. Your current investments are $4,500. What does that tell you?' Kara: 'I would agree with that, which is I blew a bunch of money.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Delay through perfectionism",
+      "description": "Insistence on getting things 'right' prevents forward movement and creates tension",
+      "evidence": "Kara: 'I don't like to get things wrong, and I don't like to, um, I want to get things right. I'm always trying to get it right, and I didn't get this right.'",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Drake believes earning more money will solve problems despite evidence that higher income hasn't helped before",
+      "evidence": "Ramit: 'If you make $360,000 like you put in the CSP, it's not going to make any difference. Making more money is not going to solve your problem. There's something deeper going on.'"
+    },
+    {
+      "bias": "Availability heuristic",
+      "manifestation": "Drake anchors to his one exceptional month rather than his average performance",
+      "evidence": "Drake: 'Last month, I made more money than I've ever made in my life. I brought home $17,000.' Yet his average is $5,500/month."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Kara anchors her identity and expectations to her peak earning period, making current reality feel like failure",
+      "evidence": "Kara: 'Two years ago, pre-marriage, pre-babies, I had really shifted my identity around money... I had created something that my mom, she just couldn't believe it.'"
+    },
+    {
+      "bias": "Fundamental attribution error",
+      "manifestation": "Each partner attributes their own behavior to circumstances but the other's behavior to character",
+      "evidence": "Drake attributes Kara's controlling behavior to her character ('masculine energy') while attributing his need for control to circumstances ('the very specific drive that not all men but most men have')."
+    },
+    {
+      "bias": "Planning fallacy",
+      "manifestation": "Couple believes they can fix crisis through effort alone without accounting for the variability that created it",
+      "evidence": "Drake confidently commits to $12k/month: 'I feel confident about that.' Despite inconsistent income history."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Identity grief manifesting as control",
+      "description": "Kara's loss of multiple identities (actor, high earner, entrepreneur) drives her to control what she can, including finances and Drake",
+      "trigger": "Having children, moving from LA, losing acting career, business income declining"
+    },
+    {
+      "dynamic": "Validation-seeking through financial performance",
+      "description": "Drake's self-worth is tied to Kara's reaction to his earnings rather than the earnings themselves",
+      "trigger": "Bringing home money and not receiving expected praise: 'Last month, I made more money than I've ever made in my life... and the way it was received wasn't the way that I would have liked it to have been received.'"
+    },
+    {
+      "dynamic": "Intergenerational pattern repetition",
+      "description": "Kara unconsciously recreates her mother's exhausting, resentful relationship with work and money",
+      "trigger": "Having children activated dormant patterns: 'Something so primal, like having children, happens to you, and all of a sudden, poof, I'm my mom again.'"
+    },
+    {
+      "dynamic": "Fear-based communication avoidance",
+      "description": "Drake withholds thoughts and feelings to avoid conflict, building resentment",
+      "trigger": "Anticipating negative reaction from Kara: 'There's some fear. There's some fear with being direct with my wife.'"
+    },
+    {
+      "dynamic": "Softness as currency",
+      "description": "Both partners crave tenderness but struggle to initiate it, creating emotional starvation",
+      "trigger": "Kara after Drake's apology: 'I just needed a little bit of softness and some validation... I could literally feel the muscles in my back relax.'"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Made $700,000+ over several years with only $4,500 in investments",
+      "root_cause": "No automated savings system, lifestyle inflation, identity tied to spending",
+      "evidence": "Ramit: 'Over the course of the last few years, what did you say you've made? Probably $700,000 plus?' Kara: 'Collectively, yeah.' Ramit: 'Again, I want to emphasize $4,500 in investments.'"
+    },
+    {
+      "misstep": "Zero emergency savings with two infants and variable income",
+      "root_cause": "Fixed costs at 84% of income leaving no room for savings, denial about financial risk",
+      "evidence": "Ramit: 'You have zero in savings. That seems really dangerous for parents of two extremely young kids.'"
+    },
+    {
+      "misstep": "Spending more than earning monthly",
+      "root_cause": "Failure to adjust lifestyle to new income reality post-children",
+      "evidence": "Kara: 'It's more than that because we're spending more than we're making right now... We're week by week right now.'"
+    },
+    {
+      "misstep": "Suggesting vacation spending while in financial crisis",
+      "root_cause": "Disconnect between emotional wants and financial reality, lack of internalized priorities",
+      "evidence": "Drake: 'We need some vacation.' Ramit: 'No, you do not need a vacation when you have 339,000 of debt and no savings.'"
+    }
+  ],
+  "money_scripts": [
+    "Work hard. Don't ask nobody for nothing. Never accept a handout.",
+    "Rich people are greedy.",
+    "Men should be providers and protectors.",
+    "A woman supporting a man is emasculating.",
+    "Making more money will solve our problems.",
+    "Being soft or affectionate means losing control or identity.",
+    "I have to be excellent at everything or I'm failing.",
+    "Financial control equals safety."
+  ],
+  "relationship_dynamics": [
+    "Power struggle over financial leadership as income dynamics shift",
+    "One partner (Kara) controls details while the other (Drake) focuses on big picture, creating mismatch",
+    "Validation-seeking cycle: Drake wants appreciation, Kara wants partnership, neither gets what they need",
+    "Gender role confusion: both have conflicting beliefs about who 'should' do what",
+    "Communication through monologue rather than dialogue",
+    "Conditional support: help is offered with strings attached",
+    "Defensive listening: hearing what the other says but responding to a different agenda"
+  ],
+  "breakthroughs_or_insights": [
+    "Kara realizing she's recreating her mother's exhausted, resentful relationship with money and work",
+    "Drake recognizing that his verbose communication style causes problems and committing to be more concise",
+    "Both acknowledging they've been operating as opponents rather than teammates",
+    "Discovery that Drake could help with Kara's proven business rather than betting everything on his inconsistent one",
+    "Understanding that right/wrong isn't the correct lens for collaborative financial planning",
+    "Recognition that their argument patterns are a choice they keep making: 'You two love it. You love it.'",
+    "Kara acknowledging that her need for control during identity loss was pushing Drake away"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couples fill out financial plans separately and then argue over discrepancies",
+      "product_implication": "Collaborative budgeting interface where both partners can see each other's inputs in real-time with built-in prompts for discussion"
+    },
+    {
+      "signal": "High earners with variable income have no visibility into spending over time",
+      "product_implication": "Long-term income and spending trends dashboard showing 'money in vs. money out' over years, not just months"
+    },
+    {
+      "signal": "Zero savings with high-risk income situation creates existential anxiety",
+      "product_implication": "Emergency fund runway calculator showing 'weeks of expenses covered' with alerts when dropping below threshold"
+    },
+    {
+      "signal": "One partner tracks everything, the other is disconnected from the numbers",
+      "product_implication": "Partner financial awareness features: weekly summaries sent to both partners, celebration moments for joint wins"
+    },
+    {
+      "signal": "Couple doesn't know specific monthly income needed to break even",
+      "product_implication": "Break-even calculator that shows required monthly income based on current fixed costs with clear visual"
+    },
+    {
+      "signal": "Arguments triggered by small spending decisions (wrong credit card, grocery store)",
+      "product_implication": "Spending rules engine where couples pre-agree on which accounts to use for which categories, with gentle nudges at point of purchase"
+    },
+    {
+      "signal": "No memory of where large amounts of historical income went",
+      "product_implication": "Annual spending retrospective feature showing categorized spending over time with 'money memory' insights"
+    },
+    {
+      "signal": "Need for celebration of financial wins to build positive association with money management",
+      "product_implication": "Achievement and milestone celebrations for debt paydown, savings goals, income targets with shareable moments"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_118_Before_kids_I_made_20kmonth_Now_he_wants_me_to_be_a_housewife_Part_2.txt",
+    "input_tokens": 18244,
+    "output_tokens": 2988,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "episode_title": "We spent $80,000 more than we made last year (Part 1)",
+  "people": {
+    "names": [
+      "Adrienne",
+      "Rob",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Adrienne is 59 and Rob is 62. Rob owns a business, Adrienne stopped working as a massage therapist during the pandemic. They went from $60,000 in debt 18 years ago to a $2 million net worth. They're worried about whether they have enough for retirement and struggling to enjoy their wealth."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Compulsive financial monitoring",
+      "description": "Rob checks financial accounts every other day or more frequently, logs into credit card apps to track spouse's spending in near real-time, maintains 10 financial apps on his phone",
+      "evidence": "I would say, now, probably every other day, every third day sometimes... It was looking at all the bank accounts and credit card statements every day, and now it's every second or third day.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Annual catastrophizing ritual",
+      "description": "Rob performs a yearly pattern of sitting Adrienne down to express financial doom, which she has learned to treat like weather that will pass",
+      "evidence": "Pretty much every single year... he would sit me down, and he would look at me very intently, and he would say, my business is not going well. Things are going terribly. This is not going to work out.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Post-enjoyment guilt spiral",
+      "description": "After spending money on enjoyable experiences, Rob experiences fear and regret that retroactively diminishes the enjoyment",
+      "evidence": "Yes, and then I get scared later. I'd say, at the end of the year, when I look and see we spent 80,000 more than we made, I get scared.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Financial role abdication after partnership",
+      "description": "Adrienne was highly engaged with money when single but gradually ceded control to Rob after marriage, creating a passive-active dynamic",
+      "evidence": "I let Rob be more engaged with our money because it seemed like his zone of genius... I think it shifted a lot in terms of our power dynamics.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Defensive credentialing around money competence",
+      "description": "Adrienne immediately establishes her financial credentials when Rob describes himself as the money person, revealing sensitivity about her role",
+      "evidence": "I just want to say that I started this money journey. I'm the one that was the catalyst for us going on a money journey... I just want to be clear that I started this journey.",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Physical documentation as emotional anchor",
+      "description": "Rob maintains 18 years of handwritten yellow sheets tracking net worth monthly, which serves as proof of their financial journey and his control",
+      "evidence": "I've got 18 years' worth of yellow sheets, which is our archaic way of determining our net worth... We used to do this monthly.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Availability heuristic",
+      "manifestation": "Rob's fear of running out of money is shaped by vivid memories of his father's financial decline and his mother's terror, making financial disaster feel imminent",
+      "evidence": "I really thought that our family was going to run out of money for food. My mom was a saver. My dad was a spender. She was scared, and I grew up scared."
+    },
+    {
+      "bias": "Anchoring to past scarcity",
+      "manifestation": "Despite having $2 million net worth, Rob's behavior is anchored to when they were $60,000 in debt, still checking accounts compulsively",
+      "evidence": "You're at the opposite end, and yet you are still behaving as if you are poor."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Rob focuses intensely on the $80,000 overspend rather than the $88,000 net worth increase, weighting the loss more heavily",
+      "evidence": "Last year we spent 80,000 more than we made. In spite of that, our net worth went up by $88,000... it was very surrealistic."
+    },
+    {
+      "bias": "Proportionality neglect",
+      "manifestation": "Rob questions a $79 bakery expense while having $2 million in assets, treating small amounts with disproportionate concern",
+      "evidence": "I asked the question. I don't think I was accusing anybody of anything. I was just trying to find out why something that I thought 20 bucks would cost 79 bucks."
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Adrienne interprets information through a lens that confirms Rob is in charge and she lacks agency, even though she drove their initial financial turnaround",
+      "evidence": "I felt like Rob is really in charge of the money because he is the one that is looking at the money. He is the one that is making the money."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Fear contagion from partner",
+      "description": "Rob's anxiety about money spreads to Adrienne, causing her to question her own perception of reality",
+      "trigger": "When Rob expresses fear about finances, especially during his annual catastrophizing"
+    },
+    {
+      "dynamic": "Shame about not earning",
+      "description": "Adrienne feels diminished worth and reduced agency because she hasn't earned income since the pandemic",
+      "trigger": "Any financial disagreement or spending decision, like the bakery incident"
+    },
+    {
+      "dynamic": "Retroactive enjoyment destruction",
+      "description": "Positive experiences become tainted when followed by financial criticism or worry",
+      "trigger": "Rob's post-spending fear responses, like after the Tahiti trip"
+    },
+    {
+      "dynamic": "Walking on eggshells normalization",
+      "description": "Adrienne has learned to manage Rob's emotional volatility around money the same way she managed her father's",
+      "trigger": "Rob's cyclical fear episodes, which she now treats as 'weather'"
+    },
+    {
+      "dynamic": "Pride-fear oscillation",
+      "description": "Rob swings between feeling proud of their accomplishments and terrified about the future, often within short periods",
+      "trigger": "Looking at net worth (pride) vs. looking at spending or income fluctuations (fear)"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Following Suze Orman's investment advice for years",
+      "root_cause": "Seeking rules and structure for safety without evaluating if the advice was optimal for their situation",
+      "evidence": "We've been following Suze Orman's advice on investing, and it was a disaster. It was not working at all."
+    },
+    {
+      "misstep": "Allowing money dates to become sporadic after accumulating wealth",
+      "root_cause": "False sense of security from having money, combined with Rob taking over and Adrienne disengaging",
+      "evidence": "Now we have them a little bit more sporadically... It's not on the calendar."
+    },
+    {
+      "misstep": "Rob questioning small expenses while not having clear guilt-free spending agreements",
+      "root_cause": "Anxiety-driven monitoring without having established spending autonomy for each partner",
+      "evidence": "I think we have a rule. Anything less than $100, we don't have to discuss... Wait, 80 is less than 100, so how do you reconcile that?"
+    }
+  ],
+  "money_scripts": [
+    "Money can run out at any moment, even when there's plenty",
+    "The person who earns the money has more say in how it's spent",
+    "Worrying about money is responsible behavior",
+    "If you follow the rules, you'll be financially safe",
+    "Small expenses matter and need to be tracked",
+    "Enjoying money now means you might not have enough later",
+    "Math ability determines financial competence",
+    "Being good with money means being vigilant and anxious",
+    "My worth is tied to my earning capacity",
+    "Disaster is always right around the corner"
+  ],
+  "relationship_dynamics": [
+    "One partner (Rob) has taken over financial management while the other (Adrienne) has become passive",
+    "Emotional volatility around money from one partner creates eggshell-walking behavior in the other",
+    "The non-earning partner feels diminished agency in financial decisions",
+    "Both partners recreate dynamics from their parents' marriages",
+    "Fear-based communication about money rather than collaborative vision-building",
+    "Unspoken rules about spending that get selectively enforced based on Rob's anxiety level"
+  ],
+  "breakthroughs_or_insights": [
+    "Rob recognizing the parallel between his father's emotional volatility and his own behavior around money",
+    "Adrienne articulating that she wants the yellow pages to tell a story of freedom and generosity, not just numbers",
+    "Rob acknowledging he's been worried about money for 57 years and wanting to stop",
+    "Recognition that their money dates declining coincided with Rob taking on more and Adrienne disengaging",
+    "Adrienne connecting her love of rules to seeking safety from childhood financial chaos",
+    "Rob seeing that checking accounts every day vs. every third day doesn't change his underlying fear"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Compulsive account checking behavior that doesn't provide peace of mind",
+      "product_implication": "Weekly or monthly financial health summaries that reduce need for constant checking while providing reassurance; usage pattern alerts that flag anxiety-driven checking behavior"
+    },
+    {
+      "signal": "No clear guilt-free spending boundaries that both partners understand and respect",
+      "product_implication": "Personal spending allowances with clear visibility for both partners; spending autonomy zones that don't trigger notifications to the other partner"
+    },
+    {
+      "signal": "Difficulty connecting spending to positive life experiences rather than just numbers",
+      "product_implication": "Memory tagging for expenses - attach photos, notes, or ratings to spending; annual 'Rich Life review' that shows experiences purchased, not just categories"
+    },
+    {
+      "signal": "Money dates becoming sporadic without calendar accountability",
+      "product_implication": "Built-in money date scheduler with agenda templates and automated reminders; shared financial review dashboard designed for couples"
+    },
+    {
+      "signal": "One partner monitoring spending creates surveillance feeling",
+      "product_implication": "Privacy settings for small purchases under agreed thresholds; delayed notification options to prevent real-time monitoring"
+    },
+    {
+      "signal": "Net worth tracking disconnected from spending/income patterns",
+      "product_implication": "Integrated view showing net worth changes alongside spending patterns and income; scenario modeling for 'what if we spend X more this year'"
+    },
+    {
+      "signal": "Difficulty articulating and tracking progress toward Rich Life vision",
+      "product_implication": "Goal-setting feature that captures qualitative Rich Life vision alongside quantitative targets; progress tracking against life goals, not just financial metrics"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_157_We_spent_80000_more_than_we_made_last_year_Part_1.txt",
+    "input_tokens": 22704,
+    "output_tokens": 2801,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

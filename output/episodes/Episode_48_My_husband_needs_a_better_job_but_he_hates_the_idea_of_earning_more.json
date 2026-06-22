@@ -1,0 +1,182 @@
+{
+  "episode_title": "My husband needs a better job but he hates the idea of earning more",
+  "people": {
+    "names": [
+      "Kara",
+      "Sean",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple with a 10-month-old daughter, together 5 years. Kara (nurse) earns $100k, Sean (college athletics administrator) earns ~$50k. Combined income $150k. Recently bought a house. Kara wants to reduce her hours but feels trapped because Sean's career is stagnant with no promotion path."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial passivity through learned helplessness",
+      "description": "Sean avoids taking initiative on career advancement and financial decisions, citing ignorance as a barrier rather than seeking solutions",
+      "evidence": "I don't know what I don't know. I can't even start the learning process because I don't really know what questions I should be asking.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Wet blanket response to partner's proposals",
+      "description": "Sean consistently responds to Kara's ideas with skepticism and deflection rather than engagement or alternatives",
+      "evidence": "You didn't offer an alternative, did you? You didn't say, 'Well, you know what? That's an interesting couch. But I really think that I'm going to look into three other couches and find something at 50% off of that price.' You didn't do that?",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Compensatory over-functioning by higher earner",
+      "description": "Kara takes on job searching, financial planning, and future visioning for both partners because Sean won't initiate",
+      "evidence": "I'm the one who is looking for these jobs for him, which makes me sound like a crazy person, like a crazy wife. But I'm just so desperate to know that there's something more waiting for us.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Short-term thinking as avoidance strategy",
+      "description": "Sean compartmentalizes life into weekly chunks to avoid confronting larger career and financial questions",
+      "evidence": "I'm definitely more of a one day to one week at a time kind of person. Just manage one week's worth of routine or challenges at a time.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Achievement without celebration",
+      "description": "Kara refuses to acknowledge financial wins until complete perfection is achieved",
+      "evidence": "I paid off my car. I paid off a good amount of student loans... I now have just $22,000 of student loans versus 100k... No, because I haven't finished.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Outsourcing financial decisions to perceived authority",
+      "description": "Couple deferred investment decisions to a fee-based advisor without understanding costs or alternatives",
+      "evidence": "We've been sitting down with an investment advisor through a local church that we started to work with.",
+      "frequency_cue": "situational"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Sean remains in a dead-end job for nearly a decade despite acknowledging burnout and lack of advancement potential",
+      "evidence": "I've done that for almost a decade. I know it's a sunk cost fallacy in some ways, like I've put in all this time. I don't want to give up now."
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Sean explicitly acknowledges but still acts on this bias, using time invested as justification for staying",
+      "evidence": "I've put in all this time. I don't want to give up now, but I really like what I do."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Sean's expectations for income are anchored to his childhood poverty rather than market rates or his potential",
+      "evidence": "Growing up with a family that made nowhere near that and still seemed happy, I guess."
+    },
+    {
+      "bias": "Analysis paralysis",
+      "manifestation": "Sean creates elaborate mental chess games about career moves that result in no action",
+      "evidence": "I feel like I only have so many moves that could make on the chess board that would end with everyone feeling successful and happy."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Sean prioritizes current job satisfaction and comfort over future financial security",
+      "evidence": "The fact that I do get some emotional satisfaction or personal satisfaction from the kind of work that it is probably does cut down on the urgency a little bit."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around never being enough",
+      "description": "Kara feels ashamed about spending even after massive debt payoff achievements",
+      "trigger": "Any spending decision or incomplete financial goal"
+    },
+    {
+      "dynamic": "Loneliness from carrying the family vision",
+      "description": "Kara feels isolated as the sole dreamer and planner in the relationship",
+      "trigger": "When Sean fails to initiate plans or share his own aspirations"
+    },
+    {
+      "dynamic": "Protective numbness through disengagement",
+      "description": "Sean opts out emotionally from financial and career conversations to avoid feelings of inadequacy",
+      "trigger": "Comparisons to others' success or discussions about his career trajectory"
+    },
+    {
+      "dynamic": "Frustration converting to tears",
+      "description": "Kara becomes emotional when confronting the gap between her vision and their reality",
+      "trigger": "Discussing Sean's inability to articulate his own rich life vision"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Hired a fee-based financial advisor charging approximately 1% of assets",
+      "root_cause": "Lack of financial knowledge combined with desire to 'do something' together as a couple; seeking external authority to validate decisions",
+      "evidence": "We've been sitting down with an investment advisor through a local church... I think there's a ladder based on performance of the actual accounts."
+    },
+    {
+      "misstep": "Bought a house that pushed fixed costs to 78% of take-home pay",
+      "root_cause": "Fear of missing out on housing market combined with rent-vs-buy simplification",
+      "evidence": "Looking at other properties that we would have liked to rent and recognizing that those were going to be pretty close to what a mortgage would be."
+    },
+    {
+      "misstep": "Sean stayed at a job for 8-9 years earning below minimum wage per hour worked",
+      "root_cause": "Fear of competition, learned helplessness, and valuing comfort over growth",
+      "evidence": "They divide my actual salary by the hours I put in, you still make more than I do... And they didn't even give him a 401k."
+    }
+  ],
+  "money_scripts": [
+    "I can never catch up to wealthy people, so why try",
+    "Rich people use money as a weapon and are unhappy",
+    "If I make more money, I might become an asshole",
+    "I don't deserve to celebrate until everything is perfect",
+    "Having a child means fun with money is over",
+    "My worth is tied to being the provider/higher earner",
+    "Asking for help is weakness",
+    "Being content with less is virtuous",
+    "If I don't know something about money, I can't learn it"
+  ],
+  "relationship_dynamics": [
+    "Leader-follower dynamic where one partner drives all decisions and the other passively agrees",
+    "Kara seeks permission/validation from Sean even though she's the higher earner and more knowledgeable",
+    "Sean's disengagement reads as not caring to Kara",
+    "Kara job-hunting for Sean creates resentment and parent-child dynamic",
+    "Lack of shared vision creates disconnection even during quality time",
+    "Sean's practical objections function as rejection of Kara's bids for connection"
+  ],
+  "breakthroughs_or_insights": [
+    "Sean recognizing that his career passivity connects to childhood experience of feeling he could never catch up in California",
+    "Sean finally stating a concrete income goal of $75-90k after being pushed",
+    "Both partners realizing the couch argument isn't about the couch—it's about engagement and dreaming together",
+    "Kara seeing that her achievement-without-celebration pattern means money will never feel good",
+    "Sean articulating he wants to increase investments after seeing compound interest projections",
+    "Recognition that Sean's 'practical' responses are actually wet blanket behavior that shuts down connection"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple lacks visibility into whether their spending ratios are healthy",
+      "product_implication": "Automated fixed cost percentage calculator with benchmarks and alerts when housing exceeds recommended thresholds"
+    },
+    {
+      "signal": "No celebration of debt payoff milestones despite massive progress",
+      "product_implication": "Progress celebration features that mark and reward debt payoff milestones before completion"
+    },
+    {
+      "signal": "Hidden fee structures from financial advisors not understood by users",
+      "product_implication": "Fee analyzer that shows true cost of advisory fees over time in dollar terms, not percentages"
+    },
+    {
+      "signal": "Couple making purchase decisions without knowing if they can afford it",
+      "product_implication": "Quick affordability checker that shows how a discretionary purchase fits within guilt-free spending budget"
+    },
+    {
+      "signal": "No shared financial vision between partners",
+      "product_implication": "Guided rich life visioning tool for couples that helps articulate shared goals before budgeting"
+    },
+    {
+      "signal": "One partner handles all financial research and planning",
+      "product_implication": "Task assignment and accountability features for couples to share financial responsibilities"
+    },
+    {
+      "signal": "Compound interest is abstract and hard to believe",
+      "product_implication": "Interactive investment growth calculator showing personalized projections based on current savings rate"
+    },
+    {
+      "signal": "Income stagnation not surfaced as a problem until crisis",
+      "product_implication": "Income growth tracker with prompts to evaluate career trajectory annually"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_48_My_husband_needs_a_better_job_but_he_hates_the_idea_of_earning_more.txt",
+    "input_tokens": 19424,
+    "output_tokens": 2563,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

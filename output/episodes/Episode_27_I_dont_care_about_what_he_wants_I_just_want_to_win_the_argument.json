@@ -1,0 +1,193 @@
+{
+  "episode_title": "I don't care about what he wants, I just want to win the argument",
+  "people": {
+    "names": [
+      "Tami",
+      "Mike",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, mid-30s, together 17 years, have a 2-year-old son named Rowan. Household income $135,000, with Mike earning approximately $30,000 more than Tami. Both grew up lower-middle class with financial trauma. Live in the Midwest with low cost of living."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Competitive spending surveillance",
+      "description": "Mike routinely monitors and questions Tami's spending, while Tami hides purchases or downplays amounts. Both track each other's purchases to use as ammunition in arguments.",
+      "evidence": "\"Anytime we spend more than, I would say, like 50-ish dollars, we usually check in with each other... for me to just go and drop like $250 dollars at Target was kind of a big deal.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Verbal jabs as financial control mechanism",
+      "description": "Both partners use humor and sarcasm to police each other's spending, disguising criticism as jokes to avoid direct confrontation.",
+      "evidence": "\"I made a joke, it was joking, but he still made a comment to Courtney... he said something like make sure she doesn't spend too much or something.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Score-keeping on purchases",
+      "description": "Both partners mentally track each other's 'bad' purchases to use as leverage in future arguments, creating a catalog of financial grievances.",
+      "evidence": "\"She's like, 'Oh, you're always trying to wear me down about something like big electronic thing'... He's got this freaking kayak hanging up in the garage, and he's used it three times.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Defensive spending concealment",
+      "description": "Tami proactively hides or minimizes purchases to avoid Mike's scrutiny, then sometimes reveals them as a joke.",
+      "evidence": "\"I brought in mine and Courtney's bags together, and was like, 'I only spent a little bit of money', and he was just like, 'Are you kidding me?'\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Grand gesture followed by retreat",
+      "description": "Mike makes bold financial commitments (like buying London tickets) but slowly talks himself out of them over time, reverting to defensive financial posture.",
+      "evidence": "\"I slowly talked my way backwards out of it, and was like, 'Actually, we need the money, because we don't want to rent this apartment. We should work towards buying this condo.'\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Emotional shutdown during financial conflict",
+      "description": "Tami describes 'blacking out' during money arguments, unable to engage productively when conflict escalates.",
+      "evidence": "\"Honestly, I'm terrible when we get into fights like that, because I tend to just almost like black out, like I can't even tell you details of any of the argument.\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Income-based entitlement bias",
+      "manifestation": "Mike believes his higher income entitles him to more spending flexibility while Tami should make cuts.",
+      "evidence": "\"To me, that meant like, you make cuts, but I'll get a little more flexibility, because I make like $30,000 more or whatever, which is not a fair assumption.\""
+    },
+    {
+      "bias": "Loss aversion / Scarcity mindset",
+      "manifestation": "Mike's childhood financial trauma causes him to catastrophize small expenses and play 'not to lose' rather than to win.",
+      "evidence": "\"When I was younger, my dad had like much medical issues, and we ended up with like a $100,000 medical bills, and vehicles being repossessed... I always have just lived under the assumption that if we're not penny-pinching.\""
+    },
+    {
+      "bias": "Identity-based limiting belief",
+      "manifestation": "Tami cannot conceive of being wealthy because it conflicts with her lower-middle-class identity and understanding of who becomes a millionaire.",
+      "evidence": "\"I just think of millionaires as like celebrities, and like creating their own businesses, like Fortune 500-type people.\""
+    },
+    {
+      "bias": "Anchoring on small amounts",
+      "manifestation": "Both partners fixate on $50-250 purchases despite having $135K income and $156K invested, treating small amounts as significant.",
+      "evidence": "\"You make $135,000 a year and you're interrogating each other about gas station snacks.\""
+    },
+    {
+      "bias": "Negativity bias in partner perception",
+      "manifestation": "When asked to envision positive scenarios, Tami immediately extracts negative interpretations.",
+      "evidence": "\"You went in there surgically... and you surgically, with your forceps, pulled out the only two possible negative things you could have pulled out of that story.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around spending",
+      "description": "Tami feels 'small and less than' when Mike questions her spending, which connects to deeper feelings of inadequacy in the relationship.",
+      "trigger": "Mike's questioning of purchases and comments about earning more money"
+    },
+    {
+      "dynamic": "Control-seeking anxiety",
+      "description": "Mike experiences anxiety when he doesn't know where Tami and the money are going, leading to surveillance behaviors.",
+      "trigger": "Tami leaving the house or making purchases without prior approval"
+    },
+    {
+      "dynamic": "Victory-seeking at partner's expense",
+      "description": "Both partners derive satisfaction from 'winning' financial arguments, which has become addictive despite damaging the relationship.",
+      "trigger": "Any opportunity to highlight the other's 'bad' purchase or financial decision"
+    },
+    {
+      "dynamic": "Parental fear and guilt",
+      "description": "Both become emotional when considering how their financial dynamic affects their son, revealing deep fear of repeating their parents' patterns.",
+      "trigger": "Ramit's question about their 8-year-old son mimicking their behavior"
+    },
+    {
+      "dynamic": "Dream suppression",
+      "description": "Tami has learned to minimize or avoid sharing desires because she anticipates Mike's rejection.",
+      "trigger": "Being asked about travel dreams or rich life vision"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Canceling London trip after booking tickets 18 months in advance",
+      "root_cause": "Mike's fear-based financial thinking and inability to commit to experiences, rationalizing retreat with 'practical' reasons",
+      "evidence": "\"I slowly talked my way backwards out of it... rationalized why it was better that way.\""
+    },
+    {
+      "misstep": "Skipping destination weddings and experiences to 'save' money",
+      "root_cause": "Playing defense financially, treating every expense as a potential catastrophe",
+      "evidence": "\"We skipped a destination wedding, or skipped this, or that, or whatever.\""
+    },
+    {
+      "misstep": "Fighting over $50-250 purchases while earning $135K",
+      "root_cause": "Lack of shared financial vision causing both partners to fight for 'their share' of discretionary spending",
+      "evidence": "\"Without a shared vision, you know what happens? Couples bicker over 10-dollar purchases.\""
+    },
+    {
+      "misstep": "Under-investing relative to income and cost of living",
+      "root_cause": "No clear wealth-building strategy or shared vision for the future",
+      "evidence": "\"Depending on your goals, I'd like to see your investments get up to 15, 20% of your gross income.\""
+    }
+  ],
+  "money_scripts": [
+    "The person who earns more should have more control and spending power",
+    "Financial disaster is always around the corner",
+    "Millionaires are celebrities and Fortune 500 people, not people like us",
+    "If I don't watch my partner's spending, they'll ruin us",
+    "Buying things for myself is something I need permission for",
+    "I have to get mine before my partner takes it",
+    "Being practical means not taking trips or having experiences",
+    "Small purchases add up to disaster"
+  ],
+  "relationship_dynamics": [
+    "Higher earner uses income as leverage in financial decisions",
+    "One partner controls/monitors while other hides purchases",
+    "Both partners use sarcasm and 'jokes' to criticize without direct confrontation",
+    "Competitive dynamic where both want to 'win' rather than collaborate",
+    "No shared financial vision leads to adversarial positions",
+    "Intergenerational pattern repetition (Tami's parents had same dynamic with credit card hiding)",
+    "Both partners suppress dreams to avoid partner's rejection"
+  ],
+  "breakthroughs_or_insights": [
+    "Mike realizes he can no longer distinguish between joking and genuine concern about money",
+    "Both recognize they're playing 'to win' at each other's expense rather than building together",
+    "Tami connects current dynamic to her parents' relationship and realizes she's repeating it",
+    "Mike acknowledges he's 'playing life not to lose' rather than going on offense",
+    "Both realize their small-purchase fights stem from lack of shared vision",
+    "When guided to collaborate on a rich life vision, they naturally build on each other's ideas",
+    "Mike articulates that they spend more competing for individual purchases than a shared trip would cost"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Partners interrogate each other about any purchase over $50",
+      "product_implication": "Agreed-upon 'no questions asked' spending thresholds with automatic categorization as personal discretionary"
+    },
+    {
+      "signal": "Purchases being hidden or anxiety around disclosing spending",
+      "product_implication": "Transparent shared dashboard with pre-approved individual spending allowances that don't require disclosure"
+    },
+    {
+      "signal": "No shared vision for what money is for",
+      "product_implication": "Collaborative goal-setting feature where couples create and visualize shared financial dreams together"
+    },
+    {
+      "signal": "Partners tracking each other's 'bad' purchases as ammunition",
+      "product_implication": "Focus on progress toward shared goals rather than transaction-level monitoring; reduce granular purchase visibility"
+    },
+    {
+      "signal": "Unable to answer 'where do you want to travel' due to fear of rejection",
+      "product_implication": "Private 'wish list' feature where each partner can add dreams before sharing/merging with partner"
+    },
+    {
+      "signal": "Grand plans get abandoned over time due to fear",
+      "product_implication": "Goal commitment features with automatic savings and milestone celebrations to maintain momentum"
+    },
+    {
+      "signal": "Income disparity creates power imbalance in spending decisions",
+      "product_implication": "Equalized 'fun money' allocations regardless of income contribution, with clear visualization of shared household contributions"
+    },
+    {
+      "signal": "Childhood financial trauma creating current anxiety",
+      "product_implication": "Security metrics and 'runway' visualizations showing months of expenses covered to reduce catastrophic thinking"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_27_I_dont_care_about_what_he_wants_I_just_want_to_win_the_argument.txt",
+    "input_tokens": 16485,
+    "output_tokens": 2886,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "episode_title": "We've fought about money for 29 years. Is it time for divorce?",
+  "people": {
+    "names": [
+      "Kevin",
+      "Ebony",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, both 52 years old, married 29 years. Two children (young adults), one about to go to college. Combined household income not explicitly stated but Ebony is an attorney who took a pay cut for less toxic work environment. $135,000 in debt, $413,000 net worth. Ebony manages all finances, Kevin has been largely disengaged."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Kevin has completely delegated all financial worry and management to Ebony, allowing him to remain optimistic and disengaged while she carries the entire burden",
+      "evidence": "\"Because Ebony has it under control.\" and \"I truly didn't know she was this passionate... I guess all along she's been telling me this, and, as you said, I've tuned her out or blocked her out\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Control through complexity",
+      "description": "Ebony creates overly complex financial systems that only she can understand, which reinforces her identity as the smart/savior figure and makes it impossible for Kevin to participate",
+      "evidence": "\"He doesn't understand my system. It is overly complex.\" and Ramit noting \"if no one else can understand your system, if Kevin tries to do it and fails, then what does that make you?\" Ebony responds: \"The savior.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Debt payoff/accumulation cycle",
+      "description": "The couple repeatedly pays off debt then re-accumulates it, demonstrating unresolved behavioral patterns rather than income problems",
+      "evidence": "\"We were down to our last $25,000, and I said, do you know what? We paid off all the credit cards... And then we agreed we would do a consolidation loan... But you saw the statements. There's credit card. So now we basically doubled it\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Sniping as communication default",
+      "description": "The couple uses running jokes and subtle insults as their primary mode of interaction around difficult topics",
+      "evidence": "\"I call him Mr. Magoo. He just walks around with his glasses and can't see anything, but everything's going to work out perfectly.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Indirect request-making",
+      "description": "Ebony expresses frustration and hints at what she needs but doesn't make direct requests, then resents Kevin for not responding",
+      "evidence": "\"Unless I say I need you to do and fill in the blank, it means I'm not going to engage.\" Ramit: \"So why not just say that if you know that?\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Savings hoarding despite debt",
+      "description": "Ebony refuses to use savings for intended purposes, preferring to put expenses on credit cards to maintain the psychological comfort of seeing money in savings",
+      "evidence": "\"Sometimes when I should take money out of the savings because I've saved up, like this is for this expense, I don't want to. I want to put it on a credit card because I feel like if I deplete my savings, disaster is just around the corner.\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Kevin consistently believes things will work out without evidence or a plan, using future events (kids leaving) as justification for inaction",
+      "evidence": "\"Everything is going to improve, number one, simply with time... at least four years from now, we'll have a better control of everything.\" Ramit asks: \"Can you show me the numbers behind that, or is that just a feeling?\""
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite 29 years of the same dysfunctional money dynamic and acknowledgment that the budget doesn't work, neither has changed the fundamental approach",
+      "evidence": "\"You've been doing this for 29 years, correct?... And your budget is zero sum... How much debt do you currently have? ... $135,000... Are the budgets actually working?\" Ebony: \"No, the budgets aren't working\""
+    },
+    {
+      "bias": "Illusion of control",
+      "manifestation": "Ebony's elaborate spreadsheet system provides psychological comfort of control while producing poor outcomes",
+      "evidence": "\"It gives me a false sense of control. I get it. Yeah, I know.\""
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Kevin anchors to the idea that expenses will drop 50% when kids leave, without examining whether this is accurate or sufficient",
+      "evidence": "\"Our expenses will go down anywhere from 40 to 50%... That was my train of thought.\" Ramit: \"Can you show me the numbers behind that?\""
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Ebony stays in a lower-paying job to avoid potential toxicity, even though doubling her salary would solve most financial problems",
+      "evidence": "\"I could probably double my salary... I really like what I do now... I've been in some very toxic workplaces... I just don't want to be miserable 10 to 12 hours a day again.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Fear of homelessness and catastrophe",
+      "description": "Ebony has a vivid, recurring fear of ending up homeless that drives much of her financial anxiety and hoarding behavior",
+      "trigger": "Any depletion of savings or financial uncertainty"
+    },
+    {
+      "dynamic": "Identity threat from financial failure",
+      "description": "Ebony's self-worth is tied to being the 'smart one' and savior; financial failure would shatter this identity",
+      "trigger": "Any sign that her systems aren't working or that she's not in control"
+    },
+    {
+      "dynamic": "Resentment from unequal burden",
+      "description": "Ebony carries deep resentment from being solely responsible for finances while Kevin remains disengaged",
+      "trigger": "Kevin's optimism, avoidance, or statements like 'it'll work out'"
+    },
+    {
+      "dynamic": "Shutdown and withdrawal",
+      "description": "Kevin physically and emotionally withdraws when money is mentioned, avoiding the discomfort of financial conversations",
+      "trigger": "Any mention of money or financial topics"
+    },
+    {
+      "dynamic": "Desire to abdicate responsibility",
+      "description": "Despite controlling behavior, Ebony secretly wishes she could stop being responsible and let things fall apart",
+      "trigger": "Accumulated stress from carrying financial burden alone"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Consolidated debt then re-accumulated credit card debt, essentially doubling their debt load",
+      "root_cause": "No behavioral change accompanied the debt payoff; underlying spending patterns and communication issues remained",
+      "evidence": "\"We agreed we would do a consolidation loan and pay off the rest... But you saw the statements. There's credit card. So now we basically doubled it\""
+    },
+    {
+      "misstep": "Giving away approximately $100,000+ to extended family over the years",
+      "root_cause": "Kevin's generous nature and family obligations combined with lack of boundaries and joint financial planning",
+      "evidence": "\"I've given away hundreds of thousands of dollars to his relatives to help them... We raised this child for 13 years... his other siblings, we've helped bail them out of jail, paid for them to– housing.\""
+    },
+    {
+      "misstep": "Ebony took a pay cut for less toxic work, shifting stress from work to finances",
+      "root_cause": "Trauma from toxic workplaces combined with lack of belief that she could find both good pay and good culture",
+      "evidence": "\"I actually took a pay cut, and so I've shifted my stress from work stress to money stress.\""
+    },
+    {
+      "misstep": "Using credit cards instead of designated savings",
+      "root_cause": "Psychological need to see money in savings account overrides rational financial decision-making",
+      "evidence": "\"I want to put it on a credit card because I feel like if I deplete my savings, disaster is just around the corner.\""
+    }
+  ],
+  "money_scripts": [
+    "Money is for covering bills, not building wealth",
+    "Disaster is always around the corner",
+    "If I lose control, everything falls apart",
+    "It will all work out somehow",
+    "Being good with money means tracking everything obsessively",
+    "Asking for help means admitting failure",
+    "The smart one should handle the money",
+    "Men should step up and lead financially",
+    "Having savings visible = safety; depleting savings = danger"
+  ],
+  "relationship_dynamics": [
+    "One partner (Ebony) controls all finances while the other (Kevin) completely disengages",
+    "Mutual dishonesty about spending - 'I've lied to myself. He's lied to me, and I guess I've lied to him too'",
+    "Running jokes used as weapons ('Mr. Magoo', 'the smartest one in the room')",
+    "Indirect communication leading to unmet expectations and resentment",
+    "Kevin's avoidance enables Ebony's control, which enables Kevin's avoidance (reinforcing cycle)",
+    "29 years of never exploring why the other behaves the way they do around money",
+    "Extended family financial support creating strain on the marriage"
+  ],
+  "breakthroughs_or_insights": [
+    "Ebony recognizing her spreadsheets give her 'a false sense of control' rather than actual financial improvement",
+    "Kevin acknowledging 'I didn't know it was this deep' and realizing he's been tuning Ebony out for years",
+    "Ebony admitting she sometimes wants 'this facade to die so that I can just be... the not responsible one'",
+    "Both recognizing the ask-and-receive dynamic works: 'I asked, and I received'",
+    "Ebony feeling 'seen for the first time in a long time' when Kevin genuinely acknowledged her burden",
+    "Recognition that a 2x salary increase is possible and would solve most financial problems",
+    "Understanding that their communication patterns, not the specific dollar amounts, are the core problem"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "One partner manages everything, other has no visibility or engagement",
+      "product_implication": "Shared dashboard with automatic partner notifications and engagement prompts; 'financial health check-in' reminders for both partners"
+    },
+    {
+      "signal": "Complex, homegrown budgeting systems that don't produce results",
+      "product_implication": "Simple, pre-built templates that focus on key ratios (fixed costs %) rather than line-item tracking; 'system health' indicator showing if budget is actually working"
+    },
+    {
+      "signal": "Repeated debt payoff/accumulation cycles without understanding root causes",
+      "product_implication": "Debt payoff milestone tracking with behavioral pattern alerts; celebration of payoffs paired with spending guardrails to prevent reaccumulation"
+    },
+    {
+      "signal": "Savings hoarding while accumulating high-interest debt",
+      "product_implication": "Intelligent prompts showing cost of holding savings vs. paying debt; 'true cost' calculator for credit card usage when savings exist"
+    },
+    {
+      "signal": "Fear-based financial decisions driven by catastrophic thinking",
+      "product_implication": "Emergency fund visualization showing months of runway; stress-test scenarios ('what if you lost your job?') with actual numbers to replace vague fears"
+    },
+    {
+      "signal": "No regular money conversations despite decades together",
+      "product_implication": "Guided 'money date' feature with conversation prompts; weekly/monthly check-in templates with positive framing"
+    },
+    {
+      "signal": "Fixed costs at 91% leaving no margin for error",
+      "product_implication": "Prominent fixed cost ratio display with clear guidance on target ranges; alerts when ratio becomes dangerous"
+    },
+    {
+      "signal": "Extended family financial support draining resources",
+      "product_implication": "Family support tracking category with lifetime totals; boundary-setting tools and visualizations of impact on household goals"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_115_Weve_fought_about_money_for_29_years_Is_it_time_for_divorce.txt",
+    "input_tokens": 22204,
+    "output_tokens": 3138,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

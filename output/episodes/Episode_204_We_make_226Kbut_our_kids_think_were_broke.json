@@ -1,0 +1,189 @@
+{
+  "episode_title": "We make $226K but our kids think we're broke",
+  "people": {
+    "names": [
+      "Lisa",
+      "Marcus",
+      "Ramit Sethi",
+      "Frank"
+    ],
+    "context": "Lisa (37) and Marcus (38/39) are married 14 years with four kids ages 5-14. Marcus is the sole earner as an accountant making approximately $226K. Lisa is a stay-at-home homeschooling mom with a social work background. They have $747K net worth but struggle to communicate about money. Frank is a returning guest from Netflix show, now full-time content creator."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Pursuer-distancer dynamic around money conversations",
+      "description": "Lisa initiates all money conversations while Marcus withdraws and avoids, creating an escalating cycle where her pursuit intensifies his retreat",
+      "evidence": "The more you avoid, what is her response to that? 'The more intense she gets.' Yeah. She chases you. It's really common, one of the most common dynamics.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Compensatory over-functioning by one partner",
+      "description": "Lisa takes on all financial planning, investing, and decision-making because Marcus won't engage, creating learned helplessness in him and resentment in her",
+      "evidence": "Who decided to apply and for you to come out here? You did? 'Oh yeah, that was me.' Is that common in your relationship? 'Oh yeah.' 'Absolutely. Everything.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Loan as escape hatch from financial planning",
+      "description": "When pressed to engage with financial planning, Marcus immediately jumps to taking out a loan rather than creating a thoughtful plan",
+      "evidence": "'I could just go get a loan.' 'Oh my God. No, no, no, no. We're not getting a loan. That's not what we're doing.'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Emotional needs disguised as material requests",
+      "description": "Lisa's truck request is actually about freedom, autonomy, and feeling trapped as a homeschooling mom, but gets communicated as a purchasing decision",
+      "evidence": "'It would be freedom. I am just desperate to travel, to see new things, to meet new people. So yes, that truck for me represents being able to truly just go and experience things.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Conflict avoidance through 'you decide' delegation",
+      "description": "Marcus shuts down and tells Lisa to do whatever she wants rather than engaging as a partner in decisions",
+      "evidence": "She wants to dream, she wants to get excited, but Marcus shuts down and tells Lisa, 'Do whatever you want with the money.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-deprecation as deflection",
+      "description": "Marcus uses self-deprecating humor about being 'dull and boring' to avoid deeper engagement with his feelings and role in finances",
+      "evidence": "'I'm an accountant. I'm dull and boring, and I don't like spending money. And that stereotypical accountant at your office that is just a buzzkill, that's me with our personal finances.'",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Learned helplessness",
+      "manifestation": "Marcus has convinced himself he cannot engage in financial conversations despite being a professional accountant, creating paralysis",
+      "evidence": "'I have no idea what I'm doing and I get overwhelmed at it and just avoid it.'"
+    },
+    {
+      "bias": "All-or-nothing thinking",
+      "manifestation": "Marcus interprets 'I want a truck' as 'go get a truck immediately with a loan' rather than seeing it as an invitation to plan together",
+      "evidence": "When Lisa says, 'I want a truck,' what do you hear? 'Go get a truck.' Meaning she says, 'I want a truck,' and you hear she's telling you to go get a truck."
+    },
+    {
+      "bias": "Identity-based limiting beliefs",
+      "manifestation": "Both partners have internalized identities that prevent effective money conversations - Marcus as 'dull accountant who hates spending' and Lisa as 'non-feeling practical person'",
+      "evidence": "'We have an accountant that doesn't do numbers and we have a social worker that can't do feelings.'"
+    },
+    {
+      "bias": "Scarcity mindset despite abundance",
+      "manifestation": "With $747K net worth and $226K income, they've created an atmosphere where their kids think they're broke",
+      "evidence": "'They think we're broke as a joke.'"
+    },
+    {
+      "bias": "Present bias / temporal discounting",
+      "manifestation": "Despite having resources, they haven't built adequate emergency savings (only 2 weeks) while having significant investments",
+      "evidence": "Right now they have two weeks of savings. If something went wrong... two weeks, and they are in real trouble, especially with four kids."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Inadequacy spiral in the provider role",
+      "description": "Marcus feels inadequate as sole earner when he can't immediately provide what Lisa requests, leading to shutdown rather than problem-solving",
+      "trigger": "Any request from Lisa that he perceives as requiring immediate financial action"
+    },
+    {
+      "dynamic": "Loneliness and neglect from financial isolation",
+      "description": "Lisa feels emotionally abandoned and unheard when Marcus won't engage in financial conversations, interpreting it as him not caring about her values",
+      "trigger": "Marcus's avoidance of financial discussions"
+    },
+    {
+      "dynamic": "Shame about spending on self",
+      "description": "Marcus experiences spending on himself as selfish, believing all money should go to family",
+      "trigger": "Any consideration of personal spending"
+    },
+    {
+      "dynamic": "Vulnerability anxiety from financial dependency",
+      "description": "Lisa feels money doesn't belong to her as the non-earning spouse, creating anxiety about her position",
+      "trigger": "Lack of joint financial communication"
+    },
+    {
+      "dynamic": "Conflict-as-weather pattern",
+      "description": "Marcus treats Lisa's financial conversations as storms to endure rather than opportunities to connect",
+      "trigger": "Any money topic initiated by Lisa"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Zero monthly investment contributions despite $450K in investments",
+      "root_cause": "Disconnect between past investment behavior and current systems; likely accumulated before current avoidance patterns intensified",
+      "evidence": "Investments, what? Are at zero? How can investments be at $0 per month, but they have $450,000 of investments?"
+    },
+    {
+      "misstep": "Only two weeks of emergency savings with four dependents and single income",
+      "root_cause": "Avoidance of comprehensive financial planning and discussion about risk",
+      "evidence": "Right now they have two weeks of savings. If something went wrong... if he lost his job, two weeks, and they are in real trouble, especially with four kids. That's a huge single point of failure."
+    },
+    {
+      "misstep": "Children have developed money anxiety from witnessing parental conflict",
+      "root_cause": "Using conflict rather than collaboration for money discussions, modeling scarcity despite abundance",
+      "evidence": "'Mom and dad, I wish that when you talk about money, it wasn't an argument, it was a conversation you had between the two of you. I don't need you to talk to me about it. Just talk to yourselves without me hearing from across the street.'"
+    }
+  ],
+  "money_scripts": [
+    "Money conversations are inherently stressful and something to endure",
+    "The man should be able to provide whatever the family needs immediately",
+    "Spending money on myself is selfish when I have a family",
+    "Not being able to afford something means personal failure",
+    "Money doesn't belong to the non-earning spouse",
+    "Feelings have no place in financial discussions - it's just math",
+    "If you can't do it perfectly, don't engage at all",
+    "Wanting things means being ungrateful for what you have"
+  ],
+  "relationship_dynamics": [
+    "One partner carries all financial mental load while the other completely disengages",
+    "She points, he shoots - one-directional decision making across all domains",
+    "Lisa jumps in to rescue Marcus from uncomfortable moments, preventing his growth",
+    "Financial conversations devolve into accusations of ingratitude",
+    "14 years of marriage without discussing feelings about money",
+    "Secret emotional burden - Marcus sees therapist alone rather than addressing issues together",
+    "Monologue-style communication without reciprocal engagement"
+  ],
+  "breakthroughs_or_insights": [
+    "Lisa's realization: 'I don't do feelings' - recognizing her own emotional avoidance despite having social work background",
+    "Marcus acknowledging his anxiety is the driver: 'The biggest detriment... is not acknowledging my anxieties'",
+    "Lisa realizing she shut Marcus down with 'It's just math' when he tried to share feelings",
+    "Marcus discovering he actually enjoys spending money (Jefferson Hotel) - challenging his 'hate spending' identity",
+    "Lisa recognizing the truck represents freedom and escape from monotony, not just a purchase",
+    "Both realizing their conflict is being transmitted to their children intergenerationally",
+    "Lisa's post-show insight: 'When Marcus and I aren't talking about it, it feels like something that doesn't belong to me'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Non-earning spouse feels disconnected from household finances",
+      "product_implication": "Equal visibility dashboards and notifications for both partners regardless of who earns; explicit 'household money' framing vs individual accounts"
+    },
+    {
+      "signal": "Couples avoid money conversations because they don't know how to structure them",
+      "product_implication": "Guided money conversation prompts with suggested topics, time limits, and positive framing; 'Money Date' feature with agenda templates"
+    },
+    {
+      "signal": "No visibility into debt payoff timeline for most people",
+      "product_implication": "Automatic debt payoff date calculator with countdown and celebration milestones (they had this figured out - rare)"
+    },
+    {
+      "signal": "Emergency fund inadequacy despite income - two weeks for family of 6",
+      "product_implication": "Emergency fund adequacy calculator based on dependents, income sources, and risk factors with automated alerts"
+    },
+    {
+      "signal": "Investments set up but no ongoing contributions",
+      "product_implication": "Investment contribution monitoring with 'you haven't contributed in X months' nudges and one-click restart options"
+    },
+    {
+      "signal": "Kids perceive family as broke despite $226K income and $747K net worth",
+      "product_implication": "Family financial health score or visualization that could be shared age-appropriately; 'money confidence' metric"
+    },
+    {
+      "signal": "Big purchases (truck) cause conflict because no framework for planning together",
+      "product_implication": "Shared goal planning with contribution tracking, timeline visualization, and 'what if' scenarios for major purchases"
+    },
+    {
+      "signal": "CSP completion was transformative - 'it really opened my eyes'",
+      "product_implication": "Onboarding that creates comprehensive spending picture automatically; 'financial snapshot' that updates monthly with insights"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_204_We_make_226Kbut_our_kids_think_were_broke.txt",
+    "input_tokens": 23047,
+    "output_tokens": 2884,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

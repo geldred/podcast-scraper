@@ -1,0 +1,200 @@
+{
+  "episode_title": "We're worth $5.5M but I feel like it doesn't belong to me",
+  "people": {
+    "names": [
+      "Matt",
+      "Ruane",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, together 13 years, married 9 years. Matt is 40, Ruane is 38. Two children. Live in Toronto. Combined net worth $5.5-5.7M, household income ~$650K CAD. Matt is former investment banker, Ruane is a registered respiratory therapist working part-time. Matt earns significantly more and manages multiple investment properties."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Decision avoidance through circular discussion",
+      "description": "Couple discusses financial decisions at length but never reaches explicit conclusions, leaving room for unilateral action or stagnation",
+      "evidence": "I think this is the crux of a lot of what happens between the two of us, is that we talk about it. We talk around it. We just put a pin in it, and then it just never gets picked back up.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Unilateral financial decision-making",
+      "description": "Higher-earning partner makes major financial decisions without explicit consent, rationalizing urgency or partner unavailability",
+      "evidence": "I got home after the boys from school, and he's like, oh, we got a condo. And I was like, huh?",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Self-deprivation as identity",
+      "description": "Lower-earning partner refuses to spend on self despite having resources, conflating sacrifice with virtue and contribution",
+      "evidence": "I just don't buy myself anything. I wear the same clothes all the time. I don't shop on a regular basis for myself. I just haven't prioritized buying something new for myself.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Spreadsheet-based persuasion failure",
+      "description": "Finance-minded partner attempts to address emotional concerns with data and models, which consistently fails to resonate",
+      "evidence": "I've tried to distill it down. No, it doesn't work... More than I can count [spreadsheet tabs].",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Resistance to delegation despite resources",
+      "description": "Despite high wealth, couple resists outsourcing tasks (laundry, groceries, childcare) due to control issues and identity preservation",
+      "evidence": "We're also a bit OCD in how things are done and folded. And sometimes it's better left to do it yourself than let someone else do it.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Calendar over-commitment blocking priorities",
+      "description": "Stated priorities (quality time together) consistently lose to existing calendar obligations that feel unmovable",
+      "evidence": "So right now our next date night is October 18... That's a month away.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "A single conversation about 'my money is my money' from 10+ years ago continues to anchor Ruane's entire perception of the marriage finances",
+      "evidence": "I've expressed to him that my money psychology when it comes to him is because of that conversation."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite recognizing they could hire help to buy back time, they resist changing established routines and responsibilities",
+      "evidence": "That's how we divvied up the responsibilities, I guess."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Matt's early protective stance about assets stemmed from fear of losing half in divorce, despite no evidence partner would leave",
+      "evidence": "If there's no prenup and we're married and the next month she decides she made a mistake, she can walk away with half or more, or worse."
+    },
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Ruane views Matt's income as entirely separate from her own despite being married, treating household wealth as 'his money'",
+      "evidence": "I feel like any money he makes is not mine."
+    },
+    {
+      "bias": "Scarcity mindset (despite abundance)",
+      "manifestation": "Both partners identify scarcity thinking inherited from parents who deprived themselves, continuing pattern despite $5.5M net worth",
+      "evidence": "One of the things that I think we've both seen our parents do is deprive themselves of all kinds of things in the goal of trying to give a better life for us."
+    },
+    {
+      "bias": "Present bias (inverted)",
+      "manifestation": "Couple over-indexes on future accumulation while under-spending in present, unable to shift from accumulation to enjoyment mode",
+      "evidence": "The switch hasn't flicked fully for me yet where now I can say, okay, let's enjoy this. Let's not die when we're 90 with 25 million in the account."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Foundational trust wound from prenup conversation",
+      "description": "A single conversation about keeping finances separate created lasting emotional damage that neither has processed or resolved",
+      "trigger": "Any discussion of 'our money' vs 'his money' or financial decisions that feel unilateral"
+    },
+    {
+      "dynamic": "Feeling undervalued due to income disparity",
+      "description": "Lower earner equates financial contribution with personal worth, feeling less valuable despite extensive non-financial contributions",
+      "trigger": "Seeing combined income numbers where her contribution appears small"
+    },
+    {
+      "dynamic": "Parenting-induced relationship disconnection",
+      "description": "Intensity of early parenting created emotional distance between partners, with Ruane admitting she 'didn't like him for a long time'",
+      "trigger": "Discussion of quality time or the 'thousand days of darkness' parenting young children"
+    },
+    {
+      "dynamic": "Gratitude deficit creating resentment",
+      "description": "Matt acknowledges he doesn't express gratitude well, leaving Ruane feeling unappreciated for her efforts to connect",
+      "trigger": "Ruane's efforts to engage with his interests (podcast, finances) going unacknowledged"
+    },
+    {
+      "dynamic": "Guilt-driven spending avoidance",
+      "description": "Ruane feels she cannot spend freely because the money 'isn't hers,' creating self-imposed deprivation",
+      "trigger": "Any personal purchase consideration"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Bringing up prenup without follow-through",
+      "root_cause": "Fear-based self-protection combined with poor communication skills at the time",
+      "evidence": "I said what's mine is mine, and what's yours is yours... We never did a prenup."
+    },
+    {
+      "misstep": "Zero savings rate despite $650K income",
+      "root_cause": "Over-allocation to investment properties and lifestyle creep without intentional savings structure",
+      "evidence": "So your savings are at zero. Why is that? It's all in the investments, I guess."
+    },
+    {
+      "misstep": "Underspending on guilt-free spending",
+      "root_cause": "Scarcity mindset and inability to transition from accumulation to enjoyment phase",
+      "evidence": "How are you the only people on this podcast who are under their guilt-free spending and you have five and a half million dollars?"
+    },
+    {
+      "misstep": "Buying $400K condo without partner's explicit agreement",
+      "root_cause": "Pattern of vague discussions without clear decisions combined with unilateral risk tolerance",
+      "evidence": "We decide, I think it's best to just do it us. And then I don't think the money really worked at the time, so we decided that it wasn't going to go forward. And then when he bought it..."
+    }
+  ],
+  "money_scripts": [
+    "My money is my money, your money is your money",
+    "I'm not worth as much because I earn less",
+    "Money I didn't earn doesn't belong to me",
+    "Sacrificing for children is what good parents do",
+    "You can't enjoy money until you've accumulated enough",
+    "Spending on myself means taking from the family",
+    "Data and spreadsheets should resolve emotional money concerns",
+    "There's always another investment opportunity I shouldn't miss",
+    "Being OCD about tasks means I must do them myself",
+    "Quality time will happen eventually if we just keep working"
+  ],
+  "relationship_dynamics": [
+    "Income disparity creating power imbalance in financial decisions",
+    "Higher earner makes unilateral decisions, lower earner feels excluded",
+    "One partner (Ruane) holds onto past hurts, other partner (Matt) unaware of lasting impact",
+    "Both want same thing (quality time) but can't coordinate to achieve it",
+    "Emotional expression asymmetry - she's 'soft and gooey,' he's 'hard and tough'",
+    "Parenting stress drove wedge between partners that hasn't fully healed",
+    "Pattern of talking around issues rather than making explicit decisions together"
+  ],
+  "breakthroughs_or_insights": [
+    "Ruane realizing she is wealthy and has contributed significantly despite earning less",
+    "Matt acknowledging the prenup conversation was 'a horrible mistake' and 'worst of both worlds'",
+    "Both recognizing their 'dancing around topics' pattern prevents concrete decisions",
+    "Understanding that their underspending on guilt-free spending directly causes their lack of quality time",
+    "Ruane recognizing her 'hemming and hawing' as a behavioral pattern",
+    "Matt verbalizing for first time that he was afraid of losing Ruane",
+    "Recognition that what got them here (saving, accumulating) won't get them to the next step"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Lack of explicit decision documentation in financial discussions",
+      "product_implication": "Joint decision-making feature that requires both partners to explicitly approve/reject major purchases with timestamp and reasoning"
+    },
+    {
+      "signal": "Lower-earning partner feels disconnected from household wealth",
+      "product_implication": "Unified net worth view that shows 'household' totals without income attribution, emphasizing combined achievements"
+    },
+    {
+      "signal": "Zero savings rate despite high income",
+      "product_implication": "Automatic savings allocation triggered when income exceeds spending plan, with alerts for zero-savings months"
+    },
+    {
+      "signal": "Underspending on guilt-free categories despite budget",
+      "product_implication": "Underspending alerts and 'use it or lose it' guilt-free spending buckets with suggestions for how to spend"
+    },
+    {
+      "signal": "Couple wants quality time but can't schedule it",
+      "product_implication": "Integration with calendar apps to suggest and auto-book recurring 'money date' or 'date night' appointments"
+    },
+    {
+      "signal": "One partner uses complex spreadsheets partner doesn't understand",
+      "product_implication": "Simplified dashboard view option showing only key metrics (net worth, monthly surplus, goal progress) without overwhelming detail"
+    },
+    {
+      "signal": "Historical money conversation causing ongoing resentment",
+      "product_implication": "Prompted 'money values' conversation starter that helps couples articulate and document shared financial principles"
+    },
+    {
+      "signal": "Resistance to hiring help despite having resources",
+      "product_implication": "Time-vs-money calculator showing hourly value of their time compared to cost of outsourcing specific tasks"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_131_Were_worth_55M_but_I_feel_like_it_doesnt_belong_to_me.txt",
+    "input_tokens": 19096,
+    "output_tokens": 2926,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

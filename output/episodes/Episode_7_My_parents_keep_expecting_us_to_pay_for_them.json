@@ -1,0 +1,163 @@
+{
+  "episode_title": "My parents keep expecting us to pay for them",
+  "people": {
+    "names": [
+      "Barry",
+      "Maria",
+      "Ramit Sethi"
+    ],
+    "context": "Married Pakistani-American couple in their mid-20s with household income of $275,000. Barry is a first-generation immigrant (born in Pakistan, blue-collar family background), Maria was born and raised in the US (white-collar professional parents). They have joint finances and are navigating cultural expectations around financially supporting Barry's parents, who are not financially independent and may expect to live with them in the future."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Chronic people-pleasing leading to financial compliance",
+      "description": "Barry consistently agrees to financial requests from family to avoid conflict, even when he disagrees with them internally",
+      "evidence": "\"I think personally, one of my weaknesses is that I can be a people pleaser sometimes.\" and \"I don't think I've said no to those [monetary asks].\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Strategic silence to avoid being blamed for change",
+      "description": "Maria deliberately stays quiet on family financial matters to avoid being seen as the daughter-in-law who changed Barry",
+      "evidence": "\"A lot of why I just felt silent is not that I was silent, but because I just didn't want to be the daughter-in-law that came in and changed things. And that's just everyone's worst nightmare.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Sweeping under the rug with small amounts",
+      "description": "Couple concedes on smaller financial requests to avoid conflict, while knowing the fundamental issue remains unresolved",
+      "evidence": "\"We ended up going with the three-way split just because the cost wasn't so high that it really mattered... But the fundamental issue is still there.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Reactive rather than proactive financial giving",
+      "description": "The couple responds to unexpected financial requests as they come rather than setting predetermined boundaries or budgets",
+      "evidence": "\"At any given time, someone can be like, give me $10,000 or give me $100, and that doesn't feel good.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Post-compliance resentment expression",
+      "description": "Barry complies with financial requests but then expresses anger afterward, rather than setting boundaries upfront",
+      "evidence": "\"The resentment actually did come out. I mean, I had kind of an angry conversation afterwards, after we had made the donation, which isn't the ideal outcome of this.\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Social proof / Conformity bias",
+      "manifestation": "Barry feels compelled to donate because cousins and brother already contributed, making non-compliance socially unacceptable",
+      "evidence": "\"The cousins and brother had paid up, would have made it look very bad if we didn't pay up. And so, we were cornered in that sort of a situation.\""
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Barry struggles to deviate from established family financial patterns even when they conflict with his own values and goals",
+      "evidence": "\"In our community growing up, I've seen how negatively it's been talked upon when somebody doesn't take care of their parents. It's something that is a very bad mark to have.\""
+    },
+    {
+      "bias": "Loss aversion (social/reputational)",
+      "manifestation": "Fear of being seen as a 'bad son' or 'renegade' outweighs potential gains from setting healthy boundaries",
+      "evidence": "\"I don't want to be in a position where I'm considered to be somebody that's a renegade, it's just me and Maria, and I've abandoned my previous family and my parents.\""
+    },
+    {
+      "bias": "Anchoring on cultural scripts",
+      "manifestation": "Barry anchors on traditional expectations even while intellectually disagreeing with them",
+      "evidence": "\"I had a tough time figuring out how to come up with a logical reason why we shouldn't go three-ways. Everything just came across as being maybe stingy.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame and embarrassment around family financial behavior",
+      "description": "Barry feels embarrassed by his father's public financial behaviors in front of Maria's parents",
+      "trigger": "Father handing him the check at a dinner with in-laws present"
+    },
+    {
+      "dynamic": "Confusion and frustration from lack of agency",
+      "description": "Maria feels confused and frustrated when financial decisions are made on their behalf without consultation",
+      "trigger": "Being signed up for charity donations without being asked"
+    },
+    {
+      "dynamic": "Fear of betrayal accusation",
+      "description": "Barry anticipates emotional devastation from parents if he sets boundaries, framing it as betrayal",
+      "trigger": "Contemplating telling parents they cannot live with them"
+    },
+    {
+      "dynamic": "Walking on eggshells to avoid bad daughter-in-law label",
+      "description": "Maria self-censors to avoid being blamed for changing family dynamics",
+      "trigger": "Any family financial discussion where she might have input"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Donating $2,000 to family charity under pressure without discussion",
+      "root_cause": "Social pressure from family members who had already contributed, combined with inability to set boundaries",
+      "evidence": "\"My cousins and my brother had all pitched and he convinced them all to pitch in. And it wasn't a small amount that he was asking from my family.\""
+    },
+    {
+      "misstep": "Money taken from Barry's account by parents during high school internship",
+      "root_cause": "Normalized family financial enmeshment and lack of boundaries from early age",
+      "evidence": "\"When I started interning... I really didn't save much money from it, because it would be going from my bank account to my parents, sometimes, without even me knowing.\""
+    },
+    {
+      "misstep": "Repeatedly paying for family dinners due to assumption rather than agreement",
+      "root_cause": "Unspoken cultural expectation that successful son pays, combined with people-pleasing behavior",
+      "evidence": "\"My dad got the check, and then he handed it over to me.\""
+    }
+  ],
+  "money_scripts": [
+    "Sons are obligated to financially support their parents",
+    "Saying no to family financial requests makes you a bad person",
+    "If you earn more, you should contribute more to family expenses",
+    "Financial generosity loses value when it's expected rather than chosen",
+    "Setting financial boundaries means abandoning family",
+    "Married couples with two incomes should be treated as two separate contributors",
+    "Being seen as stingy is worse than giving money you don't want to give",
+    "Financial independence means having control over your own generosity"
+  ],
+  "relationship_dynamics": [
+    "One partner (Maria) must stay silent to avoid being blamed for changing family dynamics",
+    "Cultural differences between spouses' families create tension around expectations",
+    "Partner recognizes she cannot force change - he must own it himself",
+    "One partner carries the burden of family financial expectations while other observes",
+    "Joint finances mean one partner's family obligations become shared obligations",
+    "Avoiding small conflicts leads to unresolved fundamental disagreements"
+  ],
+  "breakthroughs_or_insights": [
+    "Barry realizes he presents others' perspectives before his own as a pattern",
+    "Maria articulates that she cannot make Barry change - he must own it himself",
+    "Barry successfully role-plays setting a boundary with his parents for the first time",
+    "Reframing from 'convincing' parents to 'telling them with love' what he can do",
+    "Understanding that the hardest conversations will be about small amounts because they redefine the relationship",
+    "Recognizing that proactive rules (charity budget) prevent reactive guilt-tripping",
+    "Barry shifts from 'Maria and I as couple' to 'this is my decision' when addressing family"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Unexpected, irregular financial requests from family create stress and lack of control",
+      "product_implication": "Family support budget category with annual caps and tracking; alerts when approaching limits"
+    },
+    {
+      "signal": "No predetermined budget for charitable giving leads to reactive, pressured donations",
+      "product_implication": "Annual giving budget planner with monthly allocation and 'budget exhausted' notification feature"
+    },
+    {
+      "signal": "Couple needs to present united front on financial decisions to extended family",
+      "product_implication": "Shared spending rules/policies feature that both partners can reference and cite"
+    },
+    {
+      "signal": "Lack of visibility into cumulative family support spending over time",
+      "product_implication": "Family support spending dashboard showing historical patterns and totals by family member/category"
+    },
+    {
+      "signal": "Need to track and potentially limit spending on specific relationships/categories",
+      "product_implication": "Relationship-based spending tags and budgets (in-laws, siblings, charity) with customizable limits"
+    },
+    {
+      "signal": "Difficulty having financial boundaries without a system to point to",
+      "product_implication": "Shareable 'financial policy' document generator that couples can create and reference when declining requests"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_7_My_parents_keep_expecting_us_to_pay_for_them.txt",
+    "input_tokens": 11887,
+    "output_tokens": 2370,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "episode_title": "98% of our net worth is in real estate. Are we in trouble?",
+  "people": {
+    "names": [
+      "Georgia",
+      "James",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Georgia (36) and James (41), with children. Own four properties (one primary residence, three rentals) worth $1.8M total. 98% of net worth in real estate, all within a few miles of each other. Ten years ago they were getting groceries from the food bank; James's mother loaned them $20K for their first down payment. Both have family histories of bankruptcy."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Risk blindness through optimism bias",
+      "description": "James consistently focuses on upside potential while dismissing or ignoring downside risks, viewing bold moves as inherently positive",
+      "evidence": "\"I very often tend to ignore the risk altogether.\" and \"the biggest hurdle to making things like this happen is just believing you can and taking the step.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Compensatory hypervigilance",
+      "description": "Georgia creates spreadsheets and runs numbers repeatedly as a way to manage anxiety about risk that isn't being addressed at the decision-making level",
+      "evidence": "\"And it explains why, Georgia, you're creating all these spreadsheets. It doesn't really do anything.\" \"No, it doesn't do anything.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Timing as avoidance mechanism",
+      "description": "Both partners use timing discussions to delay making actual strategic decisions about portfolio rebalancing",
+      "evidence": "\"I think it's a decoy. I think it's a way for us to not have to come to an agreement right in this moment.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Reflexive disagreement pattern",
+      "description": "James's automatic first response to Georgia's suggestions is to disagree, triggering defensiveness and eroding trust",
+      "evidence": "\"There's a pattern of behavior in our relationship where I'll say something and his knee-jerk reaction is to disagree with it. And then I'm automatically defensive. And it erodes trust.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Gut-based decision making vs. analytical approach",
+      "description": "James relies on intuition from podcasts and 'gut feeling' while Georgia uses data analysis, creating fundamental incompatibility in decision processes",
+      "evidence": "\"She is very intelligent and has got a near photographic memory, whereas I do things a lot by my gut.\"",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Survivorship bias",
+      "manifestation": "Both partners heavily weight their own successful real estate experience, underweighting the many investors who lost money in similar strategies",
+      "evidence": "\"My gut says we wait three years and allow a little bit more equity to build\" combined with Ramit's observation: \"You only hear from the winners.\""
+    },
+    {
+      "bias": "Recency bias",
+      "manifestation": "Assuming 18% annual appreciation will continue because it has for seven years, despite historical evidence that such returns revert to mean",
+      "evidence": "\"Our market has been performing at 18% per year over the last seven years.\" Ramit responds: \"In my models... the bad scenario that I assume is really bad.\""
+    },
+    {
+      "bias": "Overconfidence bias",
+      "manifestation": "James believes his podcast education gives him reliable intuition for 'good moves' despite limited experience and high-risk concentration",
+      "evidence": "\"I feel like I have listened to 100-plus hours of podcasts surrounding finance and real estate, read a couple of books at least, and have got what I think is a strong intuition for good moves.\""
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite acknowledging risk, James defaults to keeping current allocation because changing feels like 'sacrificing' gains",
+      "evidence": "\"Sacrificing equity that has outperformed the market by more than double over the last few years, I think he thinks it's too big of a sacrifice.\""
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Both anchor to current property values and recent appreciation rates when projecting future scenarios, using 5% as 'conservative' when it's actually optimistic",
+      "evidence": "\"What growth rate did you assume per year?\" \"5%.\" \"That's pretty high.\""
+    },
+    {
+      "bias": "Loss aversion (inverted)",
+      "manifestation": "James is more afraid of missing potential gains than losing what they have, prioritizing upside capture over downside protection",
+      "evidence": "\"We lost so much time at the beginning of our lives... I'm feeling like we're behind. And if we don't make aggressive and bold plays...\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Anxiety from unacknowledged vulnerability",
+      "description": "Georgia carries the emotional burden of risk awareness alone, feeling responsible for planning for disasters her partner won't acknowledge",
+      "trigger": "James dismissing or not seeing risk in their concentrated portfolio"
+    },
+    {
+      "dynamic": "Scarcity trauma driving opposing behaviors",
+      "description": "Both experienced financial hardship (food bank, family bankruptcies) but respond oppositely - Georgia seeks security through diversification, James seeks to 'catch up' through aggressive risk",
+      "trigger": "Discussions about investment strategy and pace of wealth building"
+    },
+    {
+      "dynamic": "Feeling dishonored and unheard",
+      "description": "Georgia feels her analytical contributions are dismissed in favor of James's gut instincts, creating resentment",
+      "trigger": "James's reflexive disagreement with her suggestions"
+    },
+    {
+      "dynamic": "Fear of returning to poverty",
+      "description": "Deep-seated anxiety about repeating family patterns of bankruptcy drives Georgia's push for diversification",
+      "trigger": "Awareness that 98% of net worth is in one asset class in one location"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Cashed out 401k and stock portfolio to buy second property",
+      "root_cause": "FOMO and belief that real estate would continue outperforming, combined with lack of diversification understanding",
+      "evidence": "\"I thought it was such a great idea that I actually emptied out my stock portfolio and my 401k in order to buy our second property.\""
+    },
+    {
+      "misstep": "98% concentration in single asset class in single geographic location",
+      "root_cause": "Success reinforcing the belief that more of the same strategy is optimal, combined with not understanding systematic vs. idiosyncratic risk",
+      "evidence": "\"So you have 90-plus percent of your portfolio in one asset class in the same location.\""
+    },
+    {
+      "misstep": "Not accounting for labor costs in real estate ROI calculations",
+      "root_cause": "Incomplete understanding of true cost basis and desire to see returns as higher than they are",
+      "evidence": "\"Are you all factoring in how much your hourly rate would be for your maintenance?\" \"Not at all.\""
+    },
+    {
+      "misstep": "Using overly optimistic assumptions in financial projections",
+      "root_cause": "Confirmation bias - wanting to believe current trajectory will continue",
+      "evidence": "Georgia assumes 5% annual appreciation as her 'conservative' scenario when Ramit suggests negative 10% would be appropriate for bad-case planning"
+    }
+  ],
+  "money_scripts": [
+    "Bold moves are necessary to catch up from a late start",
+    "Believing in yourself is the biggest hurdle to wealth building",
+    "Real estate is safer/better than the stock market",
+    "If something has worked, keep doing more of it",
+    "Diversification means sacrificing potential gains",
+    "I need to accumulate as much as possible before I can feel secure",
+    "Financial security requires constant vigilance and planning (Georgia)",
+    "Past success validates future strategy",
+    "We don't deserve to relax until we've 'made it'"
+  ],
+  "relationship_dynamics": [
+    "One partner (James) drives decisions through gut instinct while the other (Georgia) is relegated to 'cleaning up messes'",
+    "Reflexive disagreement pattern erodes trust over time",
+    "Georgia feels her analytical approach is dishonored in favor of James's intuition-based approach",
+    "Timing discussions used as proxy for avoiding real strategic disagreements",
+    "Shared trauma (poverty, family bankruptcy) manifests in opposite investment philosophies",
+    "Productive conflict resolution skills demonstrated - ability to clarify, ask questions, and find middle ground when facilitated"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognizing that timing should come last, after strategy and principles are agreed upon",
+    "James acknowledging: \"I don't look at risk the same way that you do, but I think that I'm absolutely willing to have a date with you and strategize\"",
+    "Georgia identifying that timing talk is a 'decoy' to avoid making decisions",
+    "Both agreeing on a target allocation (roughly 50-55% non-real-estate) for the first time",
+    "James understanding that Georgia's comfort level has value: \"that's not to say that I also don't see the value in your comfort level being met\"",
+    "Realizing they don't actually know how to buy index funds - identifying a knowledge gap preventing action",
+    "James's post-episode realization: \"one of our ideas does not need to exclude the other\""
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple lacks shared visibility into true portfolio allocation and risk exposure",
+      "product_implication": "Portfolio concentration alerts and diversification score showing exposure by asset class and geography"
+    },
+    {
+      "signal": "Users don't know basic mechanics of how to execute investment changes (e.g., buying index funds)",
+      "product_implication": "Step-by-step guided workflows for common investment actions with educational context"
+    },
+    {
+      "signal": "Couples use timing discussions to avoid strategic decisions",
+      "product_implication": "Decision facilitation tools that separate 'what' and 'why' questions from 'when' questions"
+    },
+    {
+      "signal": "Real estate investors don't account for labor/time costs in their ROI calculations",
+      "product_implication": "True cost calculator for real estate that includes time tracking and imputed labor costs"
+    },
+    {
+      "signal": "Users assume overly optimistic projections without modeling downside scenarios",
+      "product_implication": "Scenario planning tool that requires users to model bad/medium/good cases with guardrails on assumptions"
+    },
+    {
+      "signal": "Partners have different risk tolerances but no framework to reconcile them",
+      "product_implication": "Couples risk assessment tool that surfaces each partner's preferences and suggests compromise allocations"
+    },
+    {
+      "signal": "Spreadsheet creation as anxiety management rather than decision tool",
+      "product_implication": "Action-oriented dashboards that connect analysis to specific next steps and decisions"
+    },
+    {
+      "signal": "Users want to rebalance but lack a clear action plan",
+      "product_implication": "Rebalancing recommendation engine with specific steps: 'To reach your 50/50 target, consider selling Property X and investing proceeds in Y'"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_59_98_of_our_net_worth_is_in_real_estate_Are_we_in_trouble.txt",
+    "input_tokens": 12865,
+    "output_tokens": 2851,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

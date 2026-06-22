@@ -1,0 +1,191 @@
+{
+  "episode_title": "Am I a bad mom if we can't do a 7k Disney trip",
+  "people": {
+    "names": [
+      "Kristine",
+      "David",
+      "Ramit Sethi"
+    ],
+    "context": "Kristine (32, business operations manager) and David (38, military, retiring in 2 months) are married with 5 kids in a blended family. Household income ~$213K. They have credit card debt, minimal savings ($7K), zero investments, and are closing on a $630K house. David has pension/disability income coming (~$7K/month post-retirement)."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Emotional spending as guilt compensation",
+      "description": "Kristine spends on her children to compensate for guilt about her divorce and to maintain an identity as a 'good mom'",
+      "evidence": "Me and their dad divorced, so I feel like maybe I put them in a bad situation. When they're with me, I don't want them to feel sad, or I don't want them to feel hurt, or I don't want them to have negative feelings when they're around mom.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "False resistance followed by capitulation",
+      "description": "David initially says no to spending requests but consistently caves when pushed, creating a predictable pattern children exploit",
+      "evidence": "Regardless of what we set down, I'm going to be a complete pushover for my family, especially my wife. If she says, well, I want to do this, I'm not going to put my foot down and say no, we're not.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Budget creation without adherence",
+      "description": "Kristine creates detailed spreadsheets that provide false comfort but are not followed",
+      "evidence": "I could put two spreadsheets all day, every day, but do I stick to it 100%? No... It gives me that sense of, we're okay. Or we're going to be okay. Yeah. It's the feelings.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Credit card as permission slip",
+      "description": "Using credit card availability as justification for purchases rather than actual affordability",
+      "evidence": "We have our credit cards. They have high spending limits on it... if we put it on a credit card, we're going to pay it off as soon as possible.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Scope creep in planned expenses",
+      "description": "Planned expenses consistently expand beyond original scope (2 kids becomes 5, $5K budget becomes $8K ring)",
+      "evidence": "So it turned from going with five of us to going with seven of us... $5,000 to what we saved. You got your budget ready to go. You spent $8,300 and something.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Emotional triangulation with spending",
+      "description": "Children learn to bypass the 'no' parent and go to the 'yes' parent for purchases",
+      "evidence": "If they ask me, dream on. Yeah, good luck. No... And then they ask mom, and then what does mom say? Let's plan a trip to Disneyland.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing immediate happiness and experiences over long-term financial security, especially around retirement",
+      "evidence": "I'm not focusing on actually what's coming in when it comes to spending... I'm like, we can just spend it. Because I'm okay using credit cards."
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Believing future income will solve current overspending problems without concrete plans",
+      "evidence": "I'm building on my business and gaining more money and seeing that I have a lot more money than we've had in the past, so those things are easier to get paid off of."
+    },
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Treating 0% APR debt as 'free money' and separating debt from overall financial picture",
+      "evidence": "My truck is at 0% interest. So the loan that we have on my truck, that's one of the things that I've learned, is if you have 0% interest loan and you're paying it off on time, it's free money."
+    },
+    {
+      "bias": "Loss aversion (social)",
+      "manifestation": "Fear of being seen as a 'bad mom' or 'tyrant' outweighs financial logic",
+      "evidence": "If you were to say no to Disneyland now, describe who you would be as a mom. Not caring. A bad mom."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Anchoring to available credit limits rather than actual budget constraints",
+      "evidence": "Based on what I know is in my account and what I know is in our shared accounts. I know there's enough money in there to pay for that."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Guilt-driven generosity spiral",
+      "description": "Kristine overcompensates for perceived failures (divorce, family struggles) through financial giving to children, family, and friends",
+      "trigger": "Seeing family members struggle or children potentially feeling 'left out'"
+    },
+    {
+      "dynamic": "Avoidance through delegation",
+      "description": "David expresses concerns but doesn't enforce boundaries, allowing him to maintain 'responsible' identity while avoiding conflict",
+      "trigger": "Any pushback from wife or children ('come on, dad')"
+    },
+    {
+      "dynamic": "Fear of being the 'tyrant'",
+      "description": "David fears replicating his strict stepfather's parenting style, causing him to overcorrect by being permissive with money",
+      "trigger": "Memories of his stepfather's authoritarian approach"
+    },
+    {
+      "dynamic": "Identity threat response",
+      "description": "Kristine experiences saying 'no' as a fundamental threat to her identity as a caring, supportive mother and family member",
+      "trigger": "Any request for financial help from children, family, or friends"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Disney trip doubled from $3,500 planned to $7,000 actual",
+      "root_cause": "No agreed-upon budget, scope creep (2 kids to 5), poor planning (running out of snacks), and emergency spending (van breakdown)",
+      "evidence": "We did not identify a budget. It was just a free for all... I was like, okay, well, we don't have any more snacks, so let's just buy them food from around the park."
+    },
+    {
+      "misstep": "Ring purchase 66% over budget ($5K planned, $8.3K spent)",
+      "root_cause": "Emotional decision-making justified by 0% APR rationalization",
+      "evidence": "I said, let's upgrade your ring. $5,000 to what we saved. You got your budget ready to go. You spent $8,300 and something."
+    },
+    {
+      "misstep": "Zero investment contributions despite $213K income",
+      "root_cause": "All discretionary income directed to lifestyle spending and debt servicing",
+      "evidence": "If we just skip down really quick to investments, you have zero. And savings, you're saving $175 a month."
+    },
+    {
+      "misstep": "Buying $630K house with no down payment while carrying credit card debt",
+      "root_cause": "Using VA loan eligibility as permission to purchase without evaluating true affordability",
+      "evidence": "So we have a VA loan. We don't have to put any down... The mortgage is going to be, I believe a 4,100 and something payment a month."
+    }
+  ],
+  "money_scripts": [
+    "Good moms spend money on their kids to show love",
+    "If I can pay it off eventually, it's fine",
+    "Credit card availability means I can afford it",
+    "Saying no to my kids makes me a bad parent",
+    "We'll figure it out - we always do",
+    "Taking care of others financially is how I show I care",
+    "Making more money will solve our spending problems",
+    "0% APR debt is free money",
+    "Experiences and memories justify any cost",
+    "I can't say no when someone is hurting or struggling"
+  ],
+  "relationship_dynamics": [
+    "Good cop/bad cop parenting with children exploiting the pattern",
+    "One partner creates plans, the other disengages ('What's the point?')",
+    "Lack of trust in financial agreements - plans are made but not followed",
+    "David voices concerns but defers to Kristine's decisions, enabling her spending",
+    "Separate visions for major decisions (trip scope, budget expectations)",
+    "Kristine seeks to convince David rather than collaborate with him",
+    "David uses token resistance to maintain 'responsible' identity without enforcing boundaries"
+  ],
+  "breakthroughs_or_insights": [
+    "Kristine recognizes she uses spending to maintain identity as 'good mom' and fears saying no makes her a 'bad mom'",
+    "Both acknowledge they have no shared financial vision or goals",
+    "David admits he's an enabler who gives false resistance",
+    "Kristine realizes spreadsheets give her comfort but don't change behavior",
+    "Recognition that current patterns will perpetuate across generations to their children",
+    "Concept of being 'Team Herm' - partners who can count on each other",
+    "David reframes from 'tyrant' to 'leader' - respected vs. feared",
+    "Kristine articulates she can help family in ways other than money"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Budget created but not tracked or enforced in real-time",
+      "product_implication": "Real-time spending alerts against category budgets with friction when approaching limits"
+    },
+    {
+      "signal": "Trips and events consistently exceed planned budgets",
+      "product_implication": "Event/trip budget planning tool that pre-allocates funds and tracks spending against it in real-time"
+    },
+    {
+      "signal": "Credit card spending disconnected from actual affordability assessment",
+      "product_implication": "Spending approval feature that shows impact on monthly budget and debt payoff timeline before purchase"
+    },
+    {
+      "signal": "No visibility into household net position (debt vs. assets vs. cash flow)",
+      "product_implication": "Net worth dashboard with visual representation of debt payoff progress and investment growth"
+    },
+    {
+      "signal": "Multiple separate plans and visions between partners",
+      "product_implication": "Joint goal-setting feature with shared visibility and accountability for both partners"
+    },
+    {
+      "signal": "Emotional spending triggered by guilt or desire to help family",
+      "product_implication": "Designated 'giving' fund with clear limits, showing how helping others fits within overall plan"
+    },
+    {
+      "signal": "0% APR and 'pay later' options create false sense of affordability",
+      "product_implication": "Debt obligation tracker that shows total committed future payments across all financing arrangements"
+    },
+    {
+      "signal": "Major life transition (retirement) approaching with no adjusted financial plan",
+      "product_implication": "Income change scenario planner showing spending sustainability under new income levels"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_145_Am_I_a_bad_mom_if_we_cant_do_a_7k_Disney_trip.txt",
+    "input_tokens": 20926,
+    "output_tokens": 2857,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

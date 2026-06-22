@@ -1,0 +1,167 @@
+{
+  "episode_title": "I hide my spending from my husband",
+  "people": {
+    "names": [
+      "Chuck",
+      "Mary",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Mary (37, originally from Argentina) and Chuck (38), living in Los Angeles with three children. Household income of $450,000/year. Mary hides spending from Chuck and feels judged for luxury purchases; Chuck feels unable to spend on himself despite being the primary earner."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial secrecy as shame avoidance",
+      "description": "Mary hides purchases from Chuck to avoid judgment and disappointment, then reveals them casually after the fact",
+      "evidence": "I definitely hid the fact that I did a cold sculpting treatment... I ended up telling him, but it was in a very casual way like, yeah, I did this, they gave me payments, which they're going to be for the rest of my life, and it's not a big deal.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Deferred consequence thinking",
+      "description": "Mary makes financial commitments with a 'figure it out later' mentality, committing to payment plans without discussing them",
+      "evidence": "Because we need it at the moment, I just think I can figure it out later. I'm like, I'll figure it out later, I'll pay for it, I don't know, with a gift money or something.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-deprivation despite high income",
+      "description": "Chuck denies himself discretionary spending (personal training, gym) even though they can afford it, believing he needs to earn significantly more first",
+      "evidence": "I'm frustrated I can't do more for myself. I feel like I'm working hard and doing a lot to provide for the family, yet I come last in it.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Pursuer-withdrawer financial dynamic",
+      "description": "Chuck pursues accountability on spending, Mary retreats and feels judged, creating a repetitive dance that never resolves",
+      "evidence": "I noticed this role of the pursuer and pursued, you're coming and saying, hey, what's up with the spending? And you're feeling judged, you're feeling guilty, uh-oh, I may have overspent again, retreat.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Children mirroring financial secrecy",
+      "description": "Children have learned to suggest hiding purchases from dad, replicating Mary's behavior",
+      "evidence": "My kids, they're like, can we buy this? But we're not going to tell Poppy, and I'm like, no, we shouldn't lie to him.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Wealth denial / Reference point bias",
+      "manifestation": "Despite earning $450K/year, Mary doesn't feel wealthy because expenses consume income and lifestyle doesn't match 'rich and famous' imagery",
+      "evidence": "450 sounds like a lot, and I don't feel like we have that much for some reason... it doesn't seem like we're living this lavish, fabulous life of the rich and famous."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Chuck anchors his ability to afford personal training to a much higher income threshold rather than current spending allocation",
+      "evidence": "How much money are you going to have to make in order for you to be able to get even one personal training session per week? 'I don't know. Maybe 50% more right now.'"
+    },
+    {
+      "bias": "Scarcity mindset persistence",
+      "manifestation": "Mary's childhood scarcity continues to drive compensatory spending behavior decades later, despite financial security",
+      "evidence": "Once I discovered that good life, I was like, I want it all. I never want to feel deprived again."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Mary prioritizes immediate purchases over abstract future financial goals because 'protection' and 'flexibility' don't motivate her",
+      "evidence": "I heard nothing. There's nothing there that motivates me to change."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around 'frivolous' spending",
+      "description": "Mary feels her desires are illegitimate and shameful when compared to 'rational' investments, leading to hiding behavior",
+      "trigger": "Chuck dismissing luxury purchases as not important compared to investments"
+    },
+    {
+      "dynamic": "Guilt about self-care",
+      "description": "Both partners feel guilt about spending on themselves - Mary hides it, Chuck simply doesn't do it",
+      "trigger": "Any discretionary spending that feels 'selfish' or outside practical necessities"
+    },
+    {
+      "dynamic": "Fear of judgment driving secrecy",
+      "description": "Mary's fear of Chuck's disappointment leads to hiding expenses, which then creates more tension when revealed",
+      "trigger": "Anticipation of Chuck's reaction to non-essential purchases"
+    },
+    {
+      "dynamic": "Resentment from self-sacrifice",
+      "description": "Chuck's frustration builds from constantly putting himself last while working hard to provide",
+      "trigger": "Seeing discretionary spending while denying himself basic self-care like gym membership"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Committing to $7,000 CoolSculpting with payment plan without discussing with spouse",
+      "root_cause": "Shame about body image combined with fear of judgment led to secret financial commitment",
+      "evidence": "I actually hid it for a while from him, and I was scared to tell him, because I didn't want him to judge me for it or get disappointed at me."
+    },
+    {
+      "misstep": "No shared financial plan or budget despite high income",
+      "root_cause": "Avoidance of difficult money conversations and lack of aligned vision",
+      "evidence": "They have the money, yet they lack a shared plan... worst of all, there's no real consequences. What's the effect of any of this? And the truth is nothing, really."
+    },
+    {
+      "misstep": "Lifestyle inflation consuming entire high income",
+      "root_cause": "Prioritizing visible lifestyle markers (housekeeper, private school) without budgeting for personal discretionary spending",
+      "evidence": "Our income is really good, but we also have a lot of luxuries that we choose to have, like having a full-time housekeeper. So, that obviously doesn't leave a lot of room for discretionary spending."
+    }
+  ],
+  "money_scripts": [
+    "There's not enough - we're too many",
+    "I never want to feel deprived again",
+    "Material possessions prove I've made it",
+    "Spending on myself is selfish",
+    "I need to earn more before I can spend on myself",
+    "Designer items are frivolous vs. investments are responsible",
+    "If I can't have everything, I should hide what I take",
+    "The provider should come last"
+  ],
+  "relationship_dynamics": [
+    "Pursuer (Chuck on accountability) - Withdrawer (Mary into secrecy) pattern",
+    "Secret spending as conflict avoidance",
+    "One partner (Mary) spends freely while other (Chuck) self-deprives",
+    "Lack of shared financial vision despite shared life goals",
+    "Judgment rather than curiosity about partner's spending motivations",
+    "Children being triangulated into financial secrecy",
+    "Fear of recreating parents' marriage failure over money disagreements"
+  ],
+  "breakthroughs_or_insights": [
+    "Mary acknowledging that $450K is genuinely wealthy, not just 'doing fine'",
+    "Chuck realizing he'll never get personal training if they don't change their approach",
+    "Understanding that Mary's Chanel bag desire connects to childhood deprivation (prosciutto and Coca-Cola as symbols of abundance)",
+    "Recognition that children are already learning unhealthy money patterns",
+    "Mary's realization that she needs concrete, exciting goals to motivate change - not abstract 'financial flexibility'",
+    "Both recognizing their parents' money conflicts led to divorce in their 60s, and they're on similar path"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Partner hides purchases to avoid judgment, creating trust erosion",
+      "product_implication": "Shared visibility dashboard with non-judgmental framing; optional 'personal discretionary' categories that are private by design"
+    },
+    {
+      "signal": "No allocated personal spending budgets despite high income",
+      "product_implication": "Guided setup for individual 'guilt-free' spending allowances within joint finances; automatic allocation to personal accounts"
+    },
+    {
+      "signal": "Couple lacks shared financial vision and concrete goals",
+      "product_implication": "Joint goal-setting feature with visual progress tracking; ability to attach photos/meaning to savings goals (e.g., hotel for anniversary, specific bag)"
+    },
+    {
+      "signal": "High earner feels they can't afford basic self-care",
+      "product_implication": "Spending analysis showing where money actually goes; 'you can afford this' nudges based on actual cash flow"
+    },
+    {
+      "signal": "Lifestyle expenses consume income with no visibility into trade-offs",
+      "product_implication": "Trade-off calculator showing 'if you reduced X, you could afford Y'; visual breakdown of fixed vs discretionary spending"
+    },
+    {
+      "signal": "Wealth denial despite objectively high income",
+      "product_implication": "Contextual benchmarking showing income percentile; 'reality check' features comparing their finances to median household"
+    },
+    {
+      "signal": "Children learning financial secrecy patterns",
+      "product_implication": "Family financial transparency tools; kid-friendly spending visibility features; educational content on modeling healthy money behavior"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_14_I_hide_my_spending_from_my_husband.txt",
+    "input_tokens": 10829,
+    "output_tokens": 2483,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "episode_title": "Her socks have holes but she's too cheap to buy new ones",
+  "people": {
+    "names": [
+      "Matt",
+      "Eliza",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Matt (34) and Eliza (32), combined income ~$170k, net worth ~$854k with $536k in investments. Expecting their first child in about a month. Both identify as 'cheap' and struggle to spend money despite strong financial position. Matt was unemployed for a few months prior. They went through IVF which depleted savings."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Decision paralysis through circular discussion",
+      "description": "The couple discusses the same decisions repeatedly over months without reaching conclusions, only deciding when forced by external deadlines",
+      "evidence": "We discuss things probably ad nauseam. We probably go back and forth, back and forth, and we'll say, 'We don't know what we're going to do.' Three days later, we'll repeat the same conversation.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Micro-deprivation as identity reinforcement",
+      "description": "Denying themselves small pleasures (soda, Netflix) as a way to feel virtuous and in control, despite these savings being immaterial to their financial goals",
+      "evidence": "I did it last week. I wanted a can of soda at the restaurant and I decided not to do it.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Goal-justified hoarding",
+      "description": "Using distant, undefined future goals (horse, house expansion) to justify extreme present frugality on all spending",
+      "evidence": "I'm constantly thinking, oh, how am I going to get there? If I cut a little bit here and I cut a little bit there, I'm one step closer to that horse one day.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Confrontation avoidance through question chains",
+      "description": "Matt asks multiple open-ended questions instead of stating his preferences directly, avoiding potential conflict",
+      "evidence": "Would that alleviate the things that you find annoying? I feel like the things that you find irksome are not once a month things.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Lifestyle lag despite income growth",
+      "description": "Maintaining the same frugal spending patterns from when they earned half their current income, failing to adjust lifestyle with financial progress",
+      "evidence": "When we got married, Eliza was in school. She got a stipend, and I had a much lower paying job. We probably made about half of what we did now, maybe even less, and I don't think we've changed anything.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Pivoting to future concerns to avoid present decisions",
+      "description": "When close to making a spending decision, deflecting to future financial obligations as an escape route",
+      "evidence": "Maybe right now we should be focusing on building up towards the savings goals and one of the savings goals down the line.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Eliza continues paying $583/month for whole life insurance because she fears 'losing' what she's already paid in, despite it being a poor financial product",
+      "evidence": "But now I feel like if I stop paying the premiums, I'm going to lose what I put in."
+    },
+    {
+      "bias": "Mental accounting error",
+      "manifestation": "Treating all expenses as equivalent regardless of magnitude - obsessing over $3 soda while ignoring $583/month insurance policy inefficiency",
+      "evidence": "How can you be worrying about 3-dollar expenses and not look at the fees on this larded up whole life insurance policy?"
+    },
+    {
+      "bias": "False equivalence in savings",
+      "manifestation": "Believing that cutting $3 expenses will meaningfully contribute to a $25,000/year horse ownership goal",
+      "evidence": "All you need is 8,333 Sprites per year. Sounds reasonable."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Defaulting to no-action on decisions (Netflix, EV, childcare) because any change feels risky",
+      "evidence": "We're hoping that those who told us that we can have the baby around and need minimal care and minimal help will be right."
+    },
+    {
+      "bias": "Scarcity mindset despite abundance",
+      "manifestation": "Feeling like they 'can't afford' things despite $536k investments and $170k income",
+      "evidence": "I guess it doesn't always feel like we have the money."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Pride in deprivation",
+      "description": "Both partners derive emotional satisfaction and identity reinforcement from denying themselves purchases",
+      "trigger": "Any discretionary spending opportunity, especially when they successfully resist it"
+    },
+    {
+      "dynamic": "Displaced frustration",
+      "description": "Matt expresses frustration about their frugality but uses Eliza as a shield/excuse for his own cheap tendencies",
+      "trigger": "When confronted about why he doesn't spend on things he wants"
+    },
+    {
+      "dynamic": "Anxiety-driven perfectionism in decisions",
+      "description": "The need to feel they've made the 'right' decision leads to endless analysis instead of action",
+      "trigger": "Any financial decision, especially those with multiple options or uncertainty"
+    },
+    {
+      "dynamic": "Comfort in financial stress",
+      "description": "The couple has normalized stress around money decisions as 'doing it right'",
+      "trigger": "Ramit pointing out that their approach isn't actually necessary given their finances"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Maintaining whole life insurance at $583/month since age 18",
+      "root_cause": "Sunk cost fallacy combined with decision avoidance - easier to keep paying than to evaluate alternatives",
+      "evidence": "I've had it since I was 18. I look at it as another tax advantage savings vehicle."
+    },
+    {
+      "misstep": "Zero emergency savings despite upcoming baby",
+      "root_cause": "Prioritizing investments over liquidity, treating investment accounts as emergency funds",
+      "evidence": "It's very easy to move money in and out of a Charles Schwab account. So to me, if I think the Charles Schwab account is going to benefit me more than a savings account..."
+    },
+    {
+      "misstep": "Over-complicating budget tracking with excessive line items",
+      "root_cause": "Obsessive need for control over micro-expenses prevents seeing the big financial picture",
+      "evidence": "I'm literally down to line 29. You should not be in line 29 under your fixed costs."
+    },
+    {
+      "misstep": "Delaying childcare decisions until crisis point",
+      "root_cause": "Hope-based planning and avoidance of committing resources until absolutely forced",
+      "evidence": "Until he really needs to be in a childcare situation."
+    }
+  ],
+  "money_scripts": [
+    "A dollar saved is a dollar earned, regardless of how many dollars you already have",
+    "We can't afford that right now (despite significant assets)",
+    "Spending money is something to be endured, not enjoyed",
+    "If I deprive myself of small things, I'm being responsible",
+    "We need to earn more money before we can spend",
+    "Maybe we don't deserve this now",
+    "What do I need to spend in order to get by? (subsistence mindset)",
+    "We'll figure it out later (avoidance)",
+    "The longer we discuss a decision, the more correct it will be"
+  ],
+  "relationship_dynamics": [
+    "Matt uses Eliza as a scapegoat for his own cheapness ('she wouldn't go for it')",
+    "Mutual reinforcement of frugality - both being cheap creates a tightening feedback loop",
+    "Avoidance of direct proposals to prevent potential conflict",
+    "Dancing around each other's preferences instead of stating positions clearly",
+    "Cleanliness/housekeeping as a recurring source of friction",
+    "Implicit agreement that neither will push the other to spend"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognizing they treat money like subsistence farmers despite having significant wealth",
+    "Understanding that childcare can be viewed as guilt-free spending (investment in family) rather than a burden",
+    "Realizing that spending money can be joyful rather than something to endure",
+    "Matt acknowledging he uses Eliza as a crutch to avoid responsibility for his own cheap tendencies",
+    "Eliza recognizing the whole life insurance needs to be addressed",
+    "Understanding that a housekeeper could eliminate their main source of arguments"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Excessive budget line items creating overwhelm rather than clarity",
+      "product_implication": "Auto-categorization with smart grouping that prevents over-granularity; surface only material expense categories"
+    },
+    {
+      "signal": "No visibility into relative impact of different expense changes",
+      "product_implication": "Impact calculator showing how cutting different expenses affects long-term goals (e.g., 'Skipping $3 sodas = 8,333 years to reach your horse goal')"
+    },
+    {
+      "signal": "Difficulty distinguishing between fixed costs vs. discretionary lifestyle choices",
+      "product_implication": "Expense classification tool that helps users see childcare/housekeeping as 'Rich Life' investments rather than burdens"
+    },
+    {
+      "signal": "Recurring circular discussions about same financial decisions",
+      "product_implication": "Decision documentation feature that captures previous discussion points to prevent rehashing; deadline reminders for time-sensitive decisions"
+    },
+    {
+      "signal": "Gap between investment wealth and available cash/emergency fund",
+      "product_implication": "Balance scorecard showing ratio of investments to emergency fund with recommendations based on life stage (e.g., 'With baby arriving, consider 6-month emergency fund')"
+    },
+    {
+      "signal": "Hidden expensive recurring costs (whole life insurance) not examined",
+      "product_implication": "Subscription/recurring cost audit feature that flags high-cost items for periodic review with ROI comparison"
+    },
+    {
+      "signal": "Lifestyle spending not scaling with income growth",
+      "product_implication": "Income milestone prompts suggesting lifestyle adjustments when income increases significantly"
+    },
+    {
+      "signal": "Couple unable to make joint financial decisions efficiently",
+      "product_implication": "Shared decision workspace with proposal/counter-proposal structure and deadline setting for couples"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_195_Her_socks_have_holes_but_shes_too_cheap_to_buy_new_ones.txt",
+    "input_tokens": 26036,
+    "output_tokens": 2697,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "episode_title": "We spend 154% of what we make but I refuse to get a salary job (Part 2)",
+  "people": {
+    "names": [
+      "Trin",
+      "Lucas",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, both 35 years old, with children. Lucas runs a business with variable income ($8,000-15,000/month gross), Trin works as training coordinator ($44k/year) while finishing PhD. Currently spending 154% of income on fixed costs, down to 1-2 months of savings. Lucas has history of risky investments including losing 20+ properties. In couples counseling for 3+ years."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through complexity",
+      "description": "Lucas creates overly complex financial systems that even he struggles to explain, which prevents transparency and accountability",
+      "evidence": "I don't know how to answer that question. I'll give you an example. Let's say we paid rent with the credit card. If I paid rent with the credit card and I took the cash and paid the credit card off, how do I answer your question?",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Using ranges to obscure uncomfortable spending",
+      "description": "Consistently providing wide ranges instead of specific numbers when discussing spending, making accurate budgeting impossible",
+      "evidence": "Anywhere from 45 to a 100 bucks... About two to three times per week.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Mental accounting shutdown during stress",
+      "description": "Completely disengaging from financial tracking during high-stress periods, leading to spending spirals",
+      "evidence": "On this trip, I just turned it off, and it stayed off for another three to four weeks after we got back.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Lifestyle creep without income adjustment",
+      "description": "Maintaining or increasing expenses when income decreases rather than cutting back proportionally",
+      "evidence": "Did you cut your expenses when the business slowed down? Our personal expenses? No, it probably went up.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Optimistic projection as coping mechanism",
+      "description": "Focusing on future income possibilities rather than current financial reality to avoid making hard decisions",
+      "evidence": "So what if I told you that I already have the income coming in for this month?",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Sunk cost resistance",
+      "description": "Refusing to accept losses on bad decisions, preferring to continue losing money rather than cut ties",
+      "evidence": "I'm okay selling it. The part that I'm not okay on is losing the money that we put into it... I don't want to eat it.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Lucas consistently believes his business will perform better than historical evidence suggests, using this to justify maintaining unsustainable spending",
+      "evidence": "I wanted to be financially free when I was 35. I'm 35 now. I've moved that goal to 40."
+    },
+    {
+      "bias": "Planning fallacy",
+      "manifestation": "Consistently underestimating costs for moves, vacations, and purchases while overestimating ability to pay things off quickly",
+      "evidence": "So I thought the move was going to cost, let's say, eight or 10,000. It ended up costing 15."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Using monthly payment amounts to justify purchases rather than total cost and affordability",
+      "evidence": "Can we afford the monthly payment? Not can we afford this?"
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Refusing to sell the car at a loss despite inability to afford payments, viewing prior investment as reason to continue losing money",
+      "evidence": "We just bought it... aren't we going to lose money?"
+    },
+    {
+      "bias": "Availability heuristic",
+      "manifestation": "Using recent good months to project future income rather than looking at longer-term averages and trends",
+      "evidence": "If you looked at before those three months and did a three-month average, a six-month average, you'll see the numbers that I've seen."
+    },
+    {
+      "bias": "Omission bias",
+      "manifestation": "Trin withholds information about upcoming income increase, treating 'in progress' changes as not worth discussing",
+      "evidence": "Because it's in progress. I'm just not there yet."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame and inadequacy around provider role",
+      "description": "Lucas carries deep shame about not meeting his own financial goals and caring for family, leading to defensive behavior and withdrawal",
+      "trigger": "Reminders that he hasn't achieved goals set at 25, inability to save for daughter's college or help sick mother"
+    },
+    {
+      "dynamic": "Protective anger masking fear",
+      "description": "Lucas becomes defensive when financial reality is questioned, framing it as attacks on his competence or entrepreneurial ability",
+      "trigger": "Wife expressing skepticism about income projections, Ramit questioning sustainability of business income"
+    },
+    {
+      "dynamic": "Learned helplessness around finances",
+      "description": "Trin has disengaged from finances due to lack of transparency and feeling excluded, resulting in shock when discovering true situation",
+      "trigger": "Learning they were in deficit for months without her knowledge"
+    },
+    {
+      "dynamic": "Grief and loss around unmet aspirations",
+      "description": "Both partners experience sadness when confronting the gap between their rich life vision and current reality",
+      "trigger": "Seeing concrete numbers showing they can't afford desired lifestyle or provide for children as hoped"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Purchasing SUV with only one month of emergency savings",
+      "root_cause": "Decision based on monthly payment affordability and emotional desire (guilt about denying wife) rather than total financial picture",
+      "evidence": "We had Was it 15,000, 17,000 in the account?... That's one month."
+    },
+    {
+      "misstep": "Taking two expensive vacations within two months during unstable income period",
+      "root_cause": "Mental accounting shutdown during stress combined with lifestyle expectations disconnected from financial reality",
+      "evidence": "Two months after, yes. And I'm like, what do you mean we haven't had a vacation? She said, that was a bachelorette party."
+    },
+    {
+      "misstep": "Underbudgeting travel expenses by 50-100%",
+      "root_cause": "Failure to apply known rules about hotel costs and trip expenses despite awareness of the principle",
+      "evidence": "I look at the bill. I'm like, oh man. It was 50% more than what I had budgeted on."
+    },
+    {
+      "misstep": "Maintaining three vehicles while in financial distress",
+      "root_cause": "Inability to accept sunk costs and make hard decisions to cut losses",
+      "evidence": "You have three cars... Why is everybody smiling all of a sudden?"
+    },
+    {
+      "misstep": "Spending $2,000-2,500 monthly on eating out while broke",
+      "root_cause": "Convenience prioritization over financial necessity, lack of meal planning systems",
+      "evidence": "Over the last six months, we have been spending at least over 2,000, 2,500 on eating out."
+    }
+  ],
+  "money_scripts": [
+    "If I make more money, all problems will be solved",
+    "The next big opportunity is always around the corner",
+    "I should be able to handle money without my partner's help",
+    "Cutting losses means admitting failure",
+    "A man should provide for his family without asking for help",
+    "Complex financial strategies are signs of sophistication",
+    "Future income is as real as current income",
+    "Entrepreneurs shouldn't have to get 'regular' jobs",
+    "Lifestyle must match income at peak, not average",
+    "Financial struggles are temporary blips, not structural problems"
+  ],
+  "relationship_dynamics": [
+    "One partner (Lucas) controls all financial information while other (Trin) is kept in the dark",
+    "Historical goalpost-moving accusations create distrust about income projections",
+    "Communication patterns activate 'four horsemen' - criticism from Trin, defensiveness from Lucas",
+    "Both partners submitted separate applications expressing concern about divorce within 2 years",
+    "Lucas feels his entrepreneurial efforts are 'pooped on' when wife expresses skepticism",
+    "Trin took lower-paying job based on mutual agreement, creating implicit financial burden on Lucas",
+    "Counseling helps communication but hasn't translated to financial partnership"
+  ],
+  "breakthroughs_or_insights": [
+    "Lucas recognizes his communication style is 'complicated' and confusing to his partner",
+    "Both realize they've been 'living beyond their means' hidden in fixed expenses",
+    "Lucas connects that expenses must decrease when income decreases - 'I didn't look at things like that before'",
+    "Trin commits to learning about finances rather than delegating completely",
+    "Lucas acknowledges the journey to financial freedom matters more than hitting arbitrary age targets",
+    "Agreement to sell the SUV despite emotional resistance to taking the loss",
+    "Recognition that their finances are 'more complex than Ramit's' when they should be simpler",
+    "Trin reframes meal planning from 'daunting task' to 'privilege' - model for financial mindset shift"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Complex account structures obscure true financial position",
+      "product_implication": "Consolidated dashboard showing net worth, true monthly spending, and fixed cost percentage in simple terms regardless of account complexity"
+    },
+    {
+      "signal": "Ranges used instead of specific numbers prevent accurate budgeting",
+      "product_implication": "Automatic categorization and averaging of variable spending with prompts to verify ('You spent $87 average on takeout 3.5x/week - is this accurate?')"
+    },
+    {
+      "signal": "Mental accounting shutdown during stressful periods",
+      "product_implication": "Stress-triggered simplified interface that surfaces only critical alerts and one-tap expense logging during detected high-stress periods"
+    },
+    {
+      "signal": "Partner left in dark about true financial situation",
+      "product_implication": "Shared household financial dashboard with automatic weekly summary emails to both partners showing key metrics"
+    },
+    {
+      "signal": "Variable income makes budgeting feel impossible",
+      "product_implication": "Rolling 3-month income average calculator that automatically adjusts suggested spending limits based on actual deposits"
+    },
+    {
+      "signal": "Fixed costs creep without awareness",
+      "product_implication": "Fixed cost percentage tracker with alerts when approaching or exceeding 50-60% threshold, with breakdown of what's driving the increase"
+    },
+    {
+      "signal": "Underestimating true cost of travel and major purchases",
+      "product_implication": "Purchase planning calculator that automatically adds 50% to entered amounts for travel and flags when savings don't support planned purchases"
+    },
+    {
+      "signal": "Future income increases not factored into planning",
+      "product_implication": "Scenario planning tool allowing 'what if' projections for expected income changes (graduation, promotion) with timeline visualization"
+    },
+    {
+      "signal": "Difficulty having productive money conversations",
+      "product_implication": "Guided money date feature with pre-populated agenda, joint review prompts, and structured discussion questions based on actual spending data"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_129_We_spend_154_of_what_we_make_but_I_refuse_to_get_a_salary_job_Part_2.txt",
+    "input_tokens": 19061,
+    "output_tokens": 2938,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

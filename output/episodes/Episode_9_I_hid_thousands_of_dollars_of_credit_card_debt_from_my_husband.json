@@ -1,0 +1,182 @@
+{
+  "episode_title": "I hid thousands of dollars of credit card debt from my husband",
+  "people": {
+    "names": [
+      "Jordan",
+      "Dan",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, likely late 20s-early 30s. Dan earns $125,000/year, Jordan earns $60,000/year. Jordan has twice hidden significant credit card debt ($10,000+) from Dan, discovered both times by third parties (financial advisor, mortgage lender). They're trying to buy a house and considering starting a family."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial secret-keeping as learned behavior",
+      "description": "Jordan conceals debt and financial problems from her partner, only revealing them when forced by external circumstances (third parties discovering the information)",
+      "evidence": "\"They came out in other places, so not like me like finally coming to my knees or like coming to the ground to be like, hey, this is happening, this is hard. They came out in spaces involving other people.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Intergenerational financial secrecy modeling",
+      "description": "Jordan replicates her mother's pattern of strategically withholding financial information from her spouse to manage emotional reactions",
+      "evidence": "\"I've been in occasions or conversations with my mom, where we talk about like, is this something that we tell dad, do we not? Dan's been there, too, we're like, oh, do we tell him? Do we not tell him?\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Avoidance escalation spiral",
+      "description": "When debt accumulates, Jordan responds by avoiding the problem more rather than addressing it, using the size of the problem to justify continued avoidance",
+      "evidence": "\"I would look at my credit card statement, and I would say, well, I've already got this much, so I might as well just keep on going... there's nothing that I can do that's going to make this better, so why bother, or why bring somebody else in?\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Emotional labor as avoidance justification",
+      "description": "Jordan frames hiding debt as protecting Dan from negative emotions, using care for others as cover for avoidance",
+      "evidence": "\"I didn't want anybody to feel what I was feeling. I felt awful. To have somebody else feel that way didn't feel like an option.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "External rescue dependency",
+      "description": "Financial problems are resolved through external intervention (mother paying off debt) rather than personal action, preventing development of self-efficacy",
+      "evidence": "\"I don't have debt anymore.\" \"Why? What happened?\" \"Because my mom paid it off.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Matter-of-fact detachment in earning partner",
+      "description": "Dan responds to emotional financial betrayals with practical, solution-oriented approaches while suppressing emotional engagement",
+      "evidence": "\"The first time, I was just more like surprised than anything, and I saw it as more of like a teachable moment.\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Sunk cost escalation",
+      "manifestation": "Jordan uses existing debt as justification for accumulating more debt rather than stopping",
+      "evidence": "\"I've already got this much, so I might as well just keep on going.\""
+    },
+    {
+      "bias": "Learned helplessness",
+      "manifestation": "Jordan believes she is incapable of managing money due to being 'emotional,' using this as a self-fulfilling prophecy",
+      "evidence": "\"I think one of my invisible money scripts was, I can't do this, I can't do this, it's too overwhelming.\""
+    },
+    {
+      "bias": "Optimism bias / Planning fallacy",
+      "manifestation": "Jordan repeatedly believed she could fix the debt problem alone despite no concrete plan or track record of doing so",
+      "evidence": "\"I thought I could fix it for a long time. I had an idea in my head that I'd be able to do it on my own.\""
+    },
+    {
+      "bias": "Identity-based reasoning",
+      "manifestation": "Jordan sees herself as fundamentally 'emotional' and therefore not suited for financial management, treating it as an immutable trait",
+      "evidence": "\"I'm an emotional person, therefore I'm not good with money.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around financial disclosure",
+      "description": "Jordan experiences overwhelming shame and guilt about debt that prevents her from disclosing it, which creates more debt and more shame",
+      "trigger": "Looking at credit card statements, contemplating disclosure to Dan"
+    },
+    {
+      "dynamic": "Fear-based avoidance of partner reactions",
+      "description": "Jordan spends significant mental energy anticipating and fearing Dan's reaction, which paradoxically prevents her from addressing the problem",
+      "trigger": "Any moment where financial disclosure would be required"
+    },
+    {
+      "dynamic": "Trust violation and feeling of betrayal",
+      "description": "Dan experiences repeated discoveries of hidden debt as violations of marital trust, not just financial problems",
+      "trigger": "Learning about hidden debt from third parties"
+    },
+    {
+      "dynamic": "Emotional relief through external rescue",
+      "description": "Jordan's mother paying off debt provides temporary emotional relief without addressing underlying patterns",
+      "trigger": "Debt accumulation reaching crisis point"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Accumulating $10,000+ in credit card debt for wedding expenses without partner knowledge",
+      "root_cause": "Inability to communicate about money combined with desire to appear financially competent; modeling after mother's financial secrecy",
+      "evidence": "\"A lot of the debt was from our wedding... I never wanted to go in debt for a wedding. Like I just thought that was outrageous.\""
+    },
+    {
+      "misstep": "Re-accumulating credit card debt after paying it down, discovered during mortgage application",
+      "root_cause": "Failure to address underlying behavioral patterns; treating first incident as isolated rather than symptomatic",
+      "evidence": "\"Putting thousands of dollars again back into the credit card, which is the worst debt that you can have, and not sharing about it when we're putting massive documents out there to get approved for lending.\""
+    },
+    {
+      "misstep": "Using down payment gift money to pay off credit card debt instead of home equity",
+      "root_cause": "Hidden debt forced reallocation of resources meant for appreciating asset to debt payoff",
+      "evidence": "\"Her parents were going to give us the money for a down payment... we put towards the credit card to get rid of all of that rather than putting it in towards a home that would probably appreciate.\""
+    },
+    {
+      "misstep": "No joint savings or investment accounts despite dual income",
+      "root_cause": "Secrecy around debt prevented financial integration; no shared vision to save toward",
+      "evidence": "\"Do you guys save together?\" \"No.\" \"Do you invest together?\" \"No, we haven't gotten there.\""
+    }
+  ],
+  "money_scripts": [
+    "Money problems should be hidden to protect others from negative emotions",
+    "Being emotional means you can't be good with money",
+    "I should be able to fix financial problems alone without help",
+    "Talking about money creates conflict and hurt feelings",
+    "The breadwinner has the real authority over money decisions",
+    "Financial competence is tied to self-worth and relationship value",
+    "Once you're in debt, you might as well keep spending",
+    "Money conversations require strategic filtering of information"
+  ],
+  "relationship_dynamics": [
+    "One partner (Jordan) hides financial reality while other (Dan) assumes transparency",
+    "Earning disparity creates implicit power imbalance echoing Jordan's parents' dynamic",
+    "Dan takes solution-oriented approach while Jordan processes emotionally, creating disconnect",
+    "Pattern of 'I can forgive once, twice, but not again' creating ultimatum dynamic",
+    "Dan feels 'violated' by secrecy despite not being directly financially harmed",
+    "Jordan's family of origin modeled strategic information withholding between spouses",
+    "No shared financial infrastructure (accounts, savings, investments) despite marriage"
+  ],
+  "breakthroughs_or_insights": [
+    "Jordan recognizes she's replicating her mother's pattern of hiding money matters from her partner",
+    "Jordan connects her father's emotional relationship with money to her own patterns",
+    "Recognition that admitting a problem is only the first step - partner needs to see change, not just hear words",
+    "Shift from viewing money as 'black, death, heavy' to feeling 'capable and competent' to learn",
+    "Understanding that vague goals (travel, a kid) don't motivate saving - specific visions do",
+    "Dan articulating that this 'can't happen anymore' if they want to build a family together"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User hides debt from partner due to shame and fear of reaction",
+      "product_implication": "Gradual disclosure features - allow users to share financial summaries with partners at comfortable detail levels; 'relationship transparency score' that encourages openness without forcing full visibility"
+    },
+    {
+      "signal": "Credit card debt discovered by third parties (financial advisor, mortgage lender) not by couple themselves",
+      "product_implication": "Pre-application financial health checks that surface issues privately before formal applications; 'mortgage readiness' dashboard showing both partners' credit and debt status"
+    },
+    {
+      "signal": "No joint savings or investment accounts despite being married",
+      "product_implication": "Guided joint account setup flows with clear use cases; 'shared goals' savings buckets that both partners contribute to and can track"
+    },
+    {
+      "signal": "Vague financial goals (travel, house, kid) don't motivate action",
+      "product_implication": "Rich goal visualization tools - attach images, itineraries, specific costs to savings goals; 'dream builder' that turns vague aspirations into concrete, costed plans"
+    },
+    {
+      "signal": "User feels incapable of understanding money due to emotional relationship with it",
+      "product_implication": "Emotional money type assessments that validate different approaches; educational content framed for 'emotional' money types showing this can be a strength"
+    },
+    {
+      "signal": "Avoidance spiral - larger debt leads to more avoidance, not less",
+      "product_implication": "Debt payoff progress visualization emphasizing momentum over total; celebration of small wins; 'debt-free date' countdown that feels achievable"
+    },
+    {
+      "signal": "Partner earns more and feels they're contributing 100% to major purchases",
+      "product_implication": "Contribution tracking that shows non-monetary contributions to household; proportional contribution calculators for shared goals"
+    },
+    {
+      "signal": "Intergenerational patterns of financial secrecy",
+      "product_implication": "Family money history reflection prompts during onboarding; 'money story' features that help users identify inherited beliefs and consciously choose new patterns"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_9_I_hid_thousands_of_dollars_of_credit_card_debt_from_my_husband.txt",
+    "input_tokens": 11672,
+    "output_tokens": 2807,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

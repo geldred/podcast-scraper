@@ -1,0 +1,201 @@
+{
+  "episode_title": "We're worth over $1 million but we're so cheap our friends don't want to see us anymore",
+  "people": {
+    "names": [
+      "Ashley",
+      "Greg",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, 5.5 years together, combined household income ~$270K, net worth over $1 million (including ~$1M in real estate equity and ~$500K in savings). Both identify as cheap but deflect onto each other. Friends and family actively avoid them due to cheapness. Planning to retire at 52."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Defensive deflection when confronted about cheapness",
+      "description": "When asked if they're cheap, both immediately deflect by either blaming the other person or citing extreme examples of expensive items they refuse to buy",
+      "evidence": "Ashley: 'There are some things that I'm willing to spend money on, but not Greg. He's a cheapskate.' Greg: 'I don't need to buy a 1,000-dollar jacket, which is stupid, when there is much more affordable option.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Optimization theater over trivial amounts",
+      "description": "Spending significant time and energy to save small amounts of money despite high income",
+      "evidence": "Ashley: 'It's annoying. How much money do you make an hour and how much time are you spending trying to save two dollars? Doesn't make sense.'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Pre-emptive self-censorship to avoid conflict",
+      "description": "Ashley stops asking for things she wants because she anticipates Greg's negative reaction about money",
+      "evidence": "Ashley: 'I don't even want to ask him, because he's going to make comments, so I just rather not.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Verbal cost commentary as compulsion",
+      "description": "Greg vocalizes price comparisons at restaurants even when it serves no practical purpose and annoys his partner",
+      "evidence": "Ashley: 'It's annoying when we go out for dinner, you're like, I want this thing, but I'm going to get this thing, because it's $5 different. At 150-dollar bill, who cares?'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Gift rejection as spending control",
+      "description": "Greg returns gifts Ashley buys him, which she interprets as him not wanting her to spend money",
+      "evidence": "Ashley: 'Why do you return all my gifts that I buy you, because you don't want me to spend money?' Greg: 'I don't like the gifts.'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Selective spending justification",
+      "description": "Spend lavishly on categories they value (food, travel) while agonizing over small amounts in other areas",
+      "evidence": "Greg: 'Like you can't say I'm cheap when I spend $20,000 on vacations a year or that I spend $24,000 on groceries.'",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring to childhood financial circumstances",
+      "manifestation": "Both anchor their current spending expectations to their childhood poverty experiences, despite massive income increases",
+      "evidence": "Greg: 'My going out would be on the drive camping, we've stop at KFC once a year, whereas now that the needs of my partner are to go out multiple times a month, which is very different than my whole upbringing.'"
+    },
+    {
+      "bias": "Social comparison (inverted)",
+      "manifestation": "Comparing spending to others specifically to justify spending less, rather than keeping up with peers",
+      "evidence": "Greg: 'I think you hear people like spending 4 to $600 on groceries a month, and we're like, we're at 2,000, and we question how we're at 2,000 when families of four spend like 1,000.'"
+    },
+    {
+      "bias": "Extreme example fallacy",
+      "manifestation": "Using absurdly expensive items as strawmen to justify not spending anything",
+      "evidence": "Greg: 'Like we don't have 1,000-dollar like recliner chairs... we don't just go spend $1,800 in a rug and $1,200 on a coffee table.'"
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "The pain of spending any money outweighs the pleasure of experiences or items purchased",
+      "evidence": "Ashley: 'Because I feel bad spending so much money on food. I come from like a scarcity mindset.'"
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Refusing to update spending habits despite dramatically changed financial circumstances",
+      "evidence": "Ramit: 'There's no nobility in continuing to act like you're poor. It's actually offensive.'"
+    },
+    {
+      "bias": "Moral licensing through frugality",
+      "manifestation": "Using their savings as proof of superiority over friends who spend differently",
+      "evidence": "Ashley: 'But like they say it, and they're like, oh, we wish we had as much money saved and had such a good financial position like you... I'm different from them... Smarter with my money.'"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Resentment buildup from financial restriction",
+      "description": "Ashley feels controlled and restricted by Greg's reactions to spending, leading to accumulated resentment",
+      "trigger": "Greg's verbal and nonverbal reactions to spending, including comments about costs and returning gifts"
+    },
+    {
+      "dynamic": "Emotional withdrawal and checking out",
+      "description": "Ashley has stopped putting effort into gifts and experiences because she anticipates rejection",
+      "trigger": "Repeated rejection of gifts and negative responses to spending suggestions"
+    },
+    {
+      "dynamic": "Guilt spiral around necessary spending",
+      "description": "Both feel guilty about spending on things they've decided are important to them (quality food)",
+      "trigger": "Any spending, even on agreed-upon priorities like organic food"
+    },
+    {
+      "dynamic": "Shame about being called cheap combined with defensiveness",
+      "description": "They acknowledge friends and family call them cheap but immediately justify it rather than reflecting",
+      "trigger": "Direct confrontation about cheapness from Ramit or reference to others' opinions"
+    },
+    {
+      "dynamic": "Connection through shared experiences blocked by money anxiety",
+      "description": "Ashley craves connection through shared experiences like brunch, but Greg's money anxiety prevents these moments",
+      "trigger": "Ashley: 'That we get to connect on a deeper level, and day to day just tucked in the kitchen won't make me feel closer to you.'"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Social isolation due to cheapness - friends stopped inviting them out",
+      "root_cause": "Prioritizing saving small amounts of money over relationships and social connection",
+      "evidence": "Ashley: 'There's one couple that she always picked very expensive restaurants, and I've always had to ask her not to, so now, she just doesn't make plans with us anymore.'"
+    },
+    {
+      "misstep": "Creating artificial scarcity through rigid annual budgets",
+      "root_cause": "Using budgets as prisons rather than guides, creating unnecessary conflict",
+      "evidence": "Greg: 'We're in these boxes out of the gate that we feel like we need to stay within that box and stick to that spending that we've set out for ourselves.'"
+    },
+    {
+      "misstep": "Planning for retirement they don't actually want",
+      "root_cause": "Using retirement as abstract justification for current deprivation without examining if they'll actually retire",
+      "evidence": "Ashley: 'All he talks about is retiring, but then I'm like, you're not going to walk away from that income once you get there.'"
+    },
+    {
+      "misstep": "Time-cost fallacy - spending hours to save dollars",
+      "root_cause": "Viewing money saved as equally valuable regardless of time investment",
+      "evidence": "Ashley: 'How much money do you make an hour and how much time are you spending trying to save two dollars?'"
+    }
+  ],
+  "money_scripts": [
+    "Money is scarce and must be hoarded regardless of actual income",
+    "If my mother could live on very little, I should too",
+    "Being cheap equals being smart with money",
+    "Spending money means losing control",
+    "There's nobility in deprivation",
+    "One special experience per year should be enough joy",
+    "Buying nice things is frivolous and for other people",
+    "Future security always trumps present enjoyment",
+    "If I save aggressively now, I'll magically become comfortable spending later",
+    "Unexpected expenses are emergencies even when you have $500K saved"
+  ],
+  "relationship_dynamics": [
+    "One partner (Greg) sets the spending culture, other partner (Ashley) adapts by self-censoring",
+    "Both call each other cheap while denying their own cheapness",
+    "Ashley has emotionally checked out on gift-giving due to repeated rejection",
+    "Financial disagreements mask deeper needs for connection and appreciation",
+    "The 'environment' Ashley describes has become toxic - she doesn't bring things up anymore",
+    "Greg's childhood scarcity story dominates the household financial culture",
+    "Ashley feels she needs 'permission' to spend on shared experiences"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognition that being cheap and having high net worth are not correlated",
+    "Ashley connecting her scarcity mindset to her mother's financial struggles",
+    "Greg acknowledging that his behavior causes Ashley discontent and threatens their future together",
+    "Realization that the KFC memory was about family connection, not the $5 meal",
+    "Understanding that $5-10K annual savings from cheapness is not worth the relationship cost",
+    "Recognition that 'tomorrow is done' - they've already secured their financial future",
+    "Greg verbalizing that they can 'afford more now' and allocate funds to mental health and marriage",
+    "Ashley identifying that she's stopped putting effort into gifts - a sign of emotional withdrawal"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Rigid annual budgets create artificial scarcity and marital conflict",
+      "product_implication": "Flexible budget categories with 'overflow' funds that automatically reallocate unused money to discretionary spending rather than pure savings"
+    },
+    {
+      "signal": "Lack of 'slush fund' for unexpected expenses despite high savings",
+      "product_implication": "Automatic 'unexpected expense' fund that grows with income, with prompts to use it guilt-free"
+    },
+    {
+      "signal": "Time spent optimizing trivial purchases not visible",
+      "product_implication": "Feature showing 'time spent saving X dollars' vs hourly wage to highlight when optimization isn't worth it"
+    },
+    {
+      "signal": "No visibility into long-term projection vs current lifestyle",
+      "product_implication": "'Future you' simulator showing retirement outcomes with different spending levels to reduce anxiety about current spending"
+    },
+    {
+      "signal": "Both partners have different spending comfort levels with no shared framework",
+      "product_implication": "Joint 'money values' assessment with shared visibility and regular check-in prompts"
+    },
+    {
+      "signal": "Guilt about spending even on agreed priorities (food)",
+      "product_implication": "'Guilt-free' spending category labels that reinforce values-based spending decisions with positive messaging"
+    },
+    {
+      "signal": "No tracking of relationship costs of financial decisions",
+      "product_implication": "Optional 'relationship health' module tracking declined social invitations, shared experiences, and gifts"
+    },
+    {
+      "signal": "Childhood money stories driving current behavior invisibly",
+      "product_implication": "Onboarding 'money story' assessment that surfaces invisible scripts and provides personalized coaching"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_2_Were_worth_over_1_million_but_were_so_cheap_our_friends_dont_want_to_see_us_anymore.txt",
+    "input_tokens": 16302,
+    "output_tokens": 3014,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

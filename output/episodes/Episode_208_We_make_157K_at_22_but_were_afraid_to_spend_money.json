@@ -1,0 +1,184 @@
+{
+  "episode_title": "We make $157K at 22 but we're afraid to spend money",
+  "people": {
+    "names": [
+      "Javier",
+      "Marco",
+      "Ramit Sethi"
+    ],
+    "context": "Same-sex couple, both 22 years old, living together in Brooklyn with roommates. Combined income of $157,000 (Javier earns significantly more with potential $45K commission). Together 2 years, not yet married but planning wedding in ~8 years. Both from California, planning to move back eventually. Exceptionally low fixed costs (32%) and strong savings/investment habits."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Decision paralysis through circular conversations",
+      "description": "The couple repeatedly discusses the same financial decisions (Spotify, rent splitting, credit card fees) without ever reaching a conclusion, then revisits the same topics weeks later",
+      "evidence": "We've probably talked about it between, I'd say, 7 and 10 times.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Question-asking as decision avoidance",
+      "description": "Marco defaults to asking questions rather than making statements about money, deferring decision-making authority to Javier",
+      "evidence": "Marco, each time you talk about money, your first instinct is to ask a question. Have you noticed that?",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Micro-optimization as anxiety displacement",
+      "description": "Obsessing over trivial amounts ($8 Spotify, $15 credit card fee) while sitting on $68K investments and $157K income",
+      "evidence": "A couple who makes almost $160,000, should they be talking about Spotify every week? Probably not.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Slippery slope catastrophizing",
+      "description": "Javier avoids small purchases out of fear that one subscription will lead to uncontrolled spending",
+      "evidence": "If I got Spotify, I'd get Max. I'd get Netflix. I'd get every subscription on the book... I would just feel like I can get anything and then end up spending $700,000 on subscriptions.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Savings without purpose",
+      "description": "Aggressively saving and investing without clear allocation to specific goals or understanding of target amounts",
+      "evidence": "I think we're doing fine, but I know I come from a competitive background... So for me, I'm like, 'Okay, I'm really behind.' So that I think motivates me.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Ritualized financial friction as bonding",
+      "description": "Monthly debates about rent payment methods have become a predictable, almost enjoyable routine",
+      "evidence": "It could be that you fundamentally see money differently... But I can see a lot of smiles, a lot of teasing. There's a lot of affection... maybe it's become a ritual.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Javier refuses free-to-paid transition on Spotify despite combined $157K income because current state involves $0 cost",
+      "evidence": "So he's just a freeloader. So I pay for my own plan... he didn't want to because he's on this plan where he doesn't have to pay for it right now."
+    },
+    {
+      "bias": "Social comparison bias",
+      "manifestation": "Javier benchmarks against high-earning peers rather than his own financial health, creating perpetual feeling of inadequacy",
+      "evidence": "I know people from my high school that are senior software engineers at Meta at 19 or Google and making $300,000 a year. So for me, I'm like, 'Okay, I'm really behind.'"
+    },
+    {
+      "bias": "Projection bias (future self)",
+      "manifestation": "Both struggle to emotionally connect with future projections despite understanding the math",
+      "evidence": "It doesn't sound real, to be honest... I can't even fathom that."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Marco anchors his financial self-worth to when he started saving rather than his current strong position",
+      "evidence": "In my mind, I started saving my money late. And so I'm always thinking I could be putting this away to make up for the times when I like didn't even know that I was supposed to have a savings."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Javier clings to current free arrangements even when paid alternatives would strengthen the relationship",
+      "evidence": "He didn't want to because he's on this plan where he doesn't have to pay for it right now."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Chronic insufficiency despite objective success",
+      "description": "Both partners feel perpetually behind despite having $116K net worth at age 22 with zero debt",
+      "trigger": "Comparison to peers, arbitrary internal benchmarks, or any conversation about future goals"
+    },
+    {
+      "dynamic": "Pride-based resistance to income-proportional splitting",
+      "description": "Marco refuses to accept paying less despite earning less, framing it as inadequate contribution",
+      "trigger": "Discussions about rent splitting or shared expenses where income gap becomes visible"
+    },
+    {
+      "dynamic": "Competitiveness masking anxiety",
+      "description": "Javier frames financial behavior as competitive drive but underlying emotion is fear and worry",
+      "trigger": "Any discussion of whether current savings/investments are sufficient"
+    },
+    {
+      "dynamic": "Frustration from powerlessness in money decisions",
+      "description": "Marco feels unable to assert preferences on financial matters despite being decisive in other areas",
+      "trigger": "Any financial decision where he perceives Javier's higher income as conferring authority"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "No dedicated savings for stated major goals (wedding, property)",
+      "root_cause": "Generic accumulation mindset without goal-specific allocation; treating savings as a junk drawer",
+      "evidence": "Do you all have money set aside for a wedding? No, not specifically."
+    },
+    {
+      "misstep": "Excessive emergency fund sitting in cash",
+      "root_cause": "Fear of not having enough combined with lack of clear investment allocation framework",
+      "evidence": "You currently have $47,000 in a savings account. That's a couple of years of your fixed cost expenses."
+    },
+    {
+      "misstep": "Not tracking actual guilt-free spending",
+      "root_cause": "Discomfort with discretionary spending leads to avoidance of tracking it accurately",
+      "evidence": "We're not necessarily tracking certain things like that closely."
+    }
+  ],
+  "money_scripts": [
+    "Investing is gambling (inherited from Javier's parents)",
+    "He who earns more money calls the shots",
+    "You can't always get what you want",
+    "One small indulgence leads to total financial collapse",
+    "I'm behind / not enough",
+    "We can't afford that / it's too expensive (Marco's childhood)",
+    "Money conversations are private and shouldn't be discussed (Marco's family)",
+    "Working hard is the path to financial security",
+    "More money saved = safety",
+    "Being frugal is virtuous; spending is suspect"
+  ],
+  "relationship_dynamics": [
+    "Knowledge/expertise imbalance: Javier taught Marco about money, creating subtle mentor-student dynamic",
+    "Income gap creates perceived power imbalance despite neither wanting hierarchy",
+    "Decisive partner (Marco) becomes passive specifically around money",
+    "Circular discussions serve as safe bonding ritual avoiding actual decisions",
+    "Pride prevents acceptance of proportional contribution model",
+    "Individual mindset persists despite cohabitation and shared goals"
+  ],
+  "breakthroughs_or_insights": [
+    "Marco recognizing he has unconscious belief that higher earner should call the shots",
+    "Javier admitting his Spotify resistance was fear of slippery slope, not rational calculation",
+    "Both realizing their $12M+ retirement projection means current micro-debates are absurd",
+    "Understanding that feeling 'behind' has nothing to do with age or actual numbers",
+    "Marco committing to developing independent financial knowledge rather than just deferring to Javier",
+    "Successfully completing the Spotify decision exercise as proof they can reach conclusions",
+    "Javier recognizing he doesn't know what 'enough' is and that worrying won't stop at retirement"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple cannot track or agree on actual discretionary spending amounts",
+      "product_implication": "Joint spending dashboard with automatic categorization and household-level views, not just individual accounts"
+    },
+    {
+      "signal": "Large emergency fund but no goal-specific savings allocation",
+      "product_implication": "Visual savings buckets with named goals, target amounts, and auto-calculated monthly contribution needed based on timeline"
+    },
+    {
+      "signal": "Repeated identical conversations about minor recurring expenses without resolution",
+      "product_implication": "Decision logging feature: record financial decisions with rationale so couples don't revisit solved issues"
+    },
+    {
+      "signal": "Cannot emotionally connect with long-term projections",
+      "product_implication": "Retirement/wealth projections that translate abstract numbers into concrete lifestyle examples (e.g., 'This equals $X/month, which could cover...')"
+    },
+    {
+      "signal": "Income disparity creates friction around fair splitting",
+      "product_implication": "Built-in proportional split calculator for shared expenses based on income ratio, with clear visualization of each person's contribution"
+    },
+    {
+      "signal": "Wedding savings not happening despite stated 8-year timeline",
+      "product_implication": "Goal-based savings planner that reverse-engineers monthly contribution from target amount and date, with automated transfers"
+    },
+    {
+      "signal": "One partner significantly more financially literate than other",
+      "product_implication": "In-app financial education modules that both partners can complete together or separately to build shared knowledge base"
+    },
+    {
+      "signal": "Social comparison driving feelings of inadequacy despite strong numbers",
+      "product_implication": "Benchmarking against anonymized peers in similar situations (age, location, income) to provide reality check on actual standing"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_208_We_make_157K_at_22_but_were_afraid_to_spend_money.txt",
+    "input_tokens": 25893,
+    "output_tokens": 2612,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

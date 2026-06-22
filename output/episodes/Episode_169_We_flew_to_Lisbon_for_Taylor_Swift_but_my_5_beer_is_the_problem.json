@@ -1,0 +1,205 @@
+{
+  "episode_title": "We flew to Lisbon for Taylor Swift but my $5 beer is the problem",
+  "people": {
+    "names": [
+      "Annie",
+      "Emery",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple together 18 years with two young children. Annie (39) is an accountant earning ~$187k/year; Emery (43) runs a video production business earning ~$36k/year. Combined income ~$223k. They own two rental properties and have been fighting about them for 5 years. Annie is the primary breadwinner and feels resentment about the income disparity."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Over-optimization leading to paralysis and guilt",
+      "description": "Annie obsessively optimizes every financial decision (credit cards, hotels, investments) but this creates complexity that causes downstream stress and prevents enjoyment",
+      "evidence": "\"I'm an optimizer too, but I'm a reformed optimizer... at a certain point it actually becomes dysfunctional because you spend more time talking about the future, planning about the future, worrying about what can go wrong than actually saying, hey, I built this amazing thing.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Setting unrealistic budgets then feeling guilty for exceeding them",
+      "description": "Couple sets artificially low budget ($2,000 for 10 days in Europe) with no savings plan, then experiences guilt when they inevitably exceed it",
+      "evidence": "\"We actually generally don't even pick a number. We don't really save for our vacation. That's part of the problem. We usually spend as we go.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Micro-criticizing small expenses while ignoring macro picture",
+      "description": "Fixating on $5 beer purchases while being unaware of thousands of dollars in untracked monthly spending",
+      "evidence": "\"We'd order a meal, which you get a table full of fresh seafood for $60 in Lisbon. It's amazing. And then I'd order a 5-dollar beer, and the 5-dollar beer was the thing that would later be mentioned.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Using stocks as savings account",
+      "description": "Treating volatile investment accounts as liquid savings, creating false sense of financial stability while having only $2,500 in actual savings",
+      "evidence": "\"To me, the stock amount is savings for me because I can just cash it out whenever I need it.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Holding onto assets despite negative quality-of-life impact",
+      "description": "Keeping rental properties that break even financially but consume massive time and energy, creating relationship strain",
+      "evidence": "\"For me, that's our biggest point of tension. I want it gone so bad.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Nagging as proxy for deeper anxiety",
+      "description": "Using repeated suggestions and jabs about income/jobs as an outlet for inability to control partner's earnings",
+      "evidence": "\"By asking him to get a job. Doing like, you're good at contractor work. Why don't you just be a contractor? They make a ton of money right now. Or you like beer? Why don't you work at a brewery?\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Annie refuses to sell properties despite break-even returns and massive quality-of-life costs because she fears losing potential future gains",
+      "evidence": "\"I've always thought that the more assets you have, the better, and if you have assets, keep them and let it grow.\""
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Emery believed properties were making $40k/year based on an old assumption and never updated this despite managing them daily",
+      "evidence": "\"I didn't know it broke even, no... I thought we were earning 40,000 a year.\""
+    },
+    {
+      "bias": "Present bias / Hyperbolic discounting",
+      "manifestation": "After family illness experiences, Annie discounts future retirement savings and prioritizes present spending, but inconsistently still worries about small purchases",
+      "evidence": "\"Honestly, I don't find, I guess, future retirement as important.\""
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Continuing to invest time and money in deteriorating rental property because of past investments rather than future value",
+      "evidence": "\"I think even if you put in 50 to 100 grand into that property, it will work much better.\""
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Five years of disagreement about properties with no action taken; keeping complex credit card system despite acknowledged stress",
+      "evidence": "\"How long have you two been disagreeing about these properties?\" \"Five years.\""
+    },
+    {
+      "bias": "Illusion of control",
+      "manifestation": "Annie believes that by optimizing every financial detail she can control outcomes, compensating for inability to control husband's income",
+      "evidence": "\"I can't control how much he makes. I just have to let him do his thing... I hate the fact that I can't do anything about it.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Resentment over income disparity",
+      "description": "Annie harbors long-standing frustration about being the sole financial provider, which manifests as criticism of small purchases",
+      "trigger": "Any spending by Emery, especially discretionary items like drinks or equipment"
+    },
+    {
+      "dynamic": "Shame and diminished self-worth from lower earning",
+      "description": "Emery feels he's not contributing adequately and this affects his confidence and the relationship dynamic",
+      "trigger": "Discussions about money, budget conversations, Annie's nagging about jobs"
+    },
+    {
+      "dynamic": "Anxiety-driven control seeking",
+      "description": "Annie's fear of financial instability (influenced by family illness) drives obsessive optimization and attempts to control what she can",
+      "trigger": "Family health crises, any financial uncertainty, Emery's inconsistent income"
+    },
+    {
+      "dynamic": "Unpredictable criticism creating walking-on-eggshells dynamic",
+      "description": "Emery doesn't know when spending will be criticized, creating anxiety around normal purchases",
+      "trigger": "Any purchase, especially when Annie is already stressed"
+    },
+    {
+      "dynamic": "Grief and mortality awareness affecting financial decisions",
+      "description": "Annie's father's Alzheimer's and sister-in-law's cancer diagnosis have created conflicting impulses around saving vs. spending",
+      "trigger": "Health events in family, discussions about retirement planning"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Keeping rental properties that produce no net income while consuming massive time",
+      "root_cause": "Belief that 'more assets = better' without calculating true total cost including opportunity cost of Emery's time",
+      "evidence": "\"Honestly, we break-even... It's a lot of maintenance. So it doesn't feel like we're making a lot of money.\""
+    },
+    {
+      "misstep": "No dedicated savings account - only $2,500 in savings with $223k income",
+      "root_cause": "Over-optimization mindset treating stocks as savings, prioritizing 'returns' over liquidity and psychological safety",
+      "evidence": "\"Why do you only have $2,500 in your savings?\" \"To me, the stock amount is savings for me.\""
+    },
+    {
+      "misstep": "No individual guilt-free spending accounts causing resentment",
+      "root_cause": "Never established clear financial boundaries or systems for personal discretionary spending",
+      "evidence": "\"We just never got around to it.\""
+    },
+    {
+      "misstep": "Over-complicated credit card system with 10+ cards",
+      "root_cause": "Points optimization taken to dysfunctional extreme, creating complexity and stress",
+      "evidence": "\"How many cards do you have?\" \"Too many. I don't even know.\" \"At least 10.\""
+    },
+    {
+      "misstep": "Not saving specifically for vacations, then feeling guilty about spending",
+      "root_cause": "No systematic planning for discretionary spending, combined with frugality mindset that prevents enjoying planned expenses",
+      "evidence": "\"We actually generally don't even pick a number. We don't really save for our vacation.\""
+    }
+  ],
+  "money_scripts": [
+    "The more assets you have, the better - never sell",
+    "Money is the primary measure of contribution in a relationship",
+    "If I optimize hard enough, I can control financial outcomes",
+    "Men should be financial providers / it's more acceptable for women to earn less",
+    "Free money (credit card points) is worth any amount of complexity",
+    "Retirement savings may be pointless because illness can strike anytime",
+    "I don't deserve to spend freely until my partner earns more",
+    "Dreaming without a concrete plan is irresponsible",
+    "Having money in a checking account is wasteful - it should always be working"
+  ],
+  "relationship_dynamics": [
+    "Higher earner polices lower earner's spending on small items",
+    "One partner manages finances and doesn't share key information (break-even vs $40k)",
+    "Nagging/pushing replaces constructive conversation about goals",
+    "One dreamer, one planner - neither can meet in the middle",
+    "Both avoid difficult conversations - 5 years of property disagreement with no resolution",
+    "Gender role expectations creating additional pressure (Annie uncomfortable being breadwinner)",
+    "Work-related stress bleeds into relationship (Airbnb management on vacation)"
+  ],
+  "breakthroughs_or_insights": [
+    "Annie realized her optimization is causing dysfunction, not helping",
+    "Recognition that they're 'playing small' despite being on track for $10M",
+    "Annie connected her control-seeking behavior to inability to control Emery's income",
+    "Annie acknowledged her criticism won't automatically stop when Emery earns more",
+    "Both realized they've never asked each other 'what do you want?'",
+    "Annie saw that her feelings about money are uncorrelated to actual financial position",
+    "Emery learned the properties actually break even, not $40k profit",
+    "Both agreed to sell at least one property - first time aligning after 5 years"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Partner doesn't know actual return on shared investment (thought $40k, was $0)",
+      "product_implication": "Real-time investment property dashboard showing true ROI including all costs, time investment tracking, and opportunity cost calculator"
+    },
+    {
+      "signal": "No individual guilt-free spending accounts despite wanting them",
+      "product_implication": "Easy one-click setup for separate 'fun money' accounts with automatic funding from joint income"
+    },
+    {
+      "signal": "Using brokerage account as de facto savings with only $2,500 actual savings",
+      "product_implication": "Smart savings detection that alerts when liquid savings is dangerously low relative to income, with automated savings rules"
+    },
+    {
+      "signal": "Set unrealistic vacation budget with no savings plan, then felt guilty",
+      "product_implication": "Goal-based savings buckets with realistic target calculator based on actual spending history, countdown to fully-funded"
+    },
+    {
+      "signal": "10+ credit cards creating complexity and stress",
+      "product_implication": "Credit card consolidation advisor showing actual points value earned vs. time/complexity cost, with simplification recommendations"
+    },
+    {
+      "signal": "Can't dream about Rich Life because immediately goes to 'how will we pay for it'",
+      "product_implication": "Rich Life vision board feature that shows projected wealth trajectory first, then links dreams to specific funding plans"
+    },
+    {
+      "signal": "Thousands of dollars monthly unaccounted for in 'guilt-free spending'",
+      "product_implication": "Automatic categorization with monthly 'where did it go?' summary highlighting spending patterns vs. stated values"
+    },
+    {
+      "signal": "Conflict over small purchases stems from lack of visibility into overall financial health",
+      "product_implication": "Couple's financial health score with real-time 'can we afford this?' context for any purchase"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_169_We_flew_to_Lisbon_for_Taylor_Swift_but_my_5_beer_is_the_problem.txt",
+    "input_tokens": 18984,
+    "output_tokens": 3118,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

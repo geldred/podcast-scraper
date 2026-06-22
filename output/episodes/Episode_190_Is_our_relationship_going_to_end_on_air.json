@@ -1,0 +1,195 @@
+{
+  "episode_title": "Is our relationship going to end on air?",
+  "people": {
+    "names": [
+      "Justin",
+      "Maggie",
+      "Ramit Sethi"
+    ],
+    "context": "Unmarried couple, dating for a couple of years, living together with Maggie's best friend (who has a brain tumor) and her two children. Justin is 38, Maggie is 34. Combined income approximately $256,000/year. Maggie has $45k net worth, Justin has -$63k net worth. Both are freelancers/content creators with a joint YouTube channel about motorcycles."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Justin outsources financial management to avoid dealing with money himself, then becomes overwhelmed when that system fails",
+      "evidence": "When I started making money, instead of me taking on the responsibility of my own money, I was like, I'm just going to hire an accountant. And I just didn't deal with the problem myself.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Spreadsheet substitution for emotional conversation",
+      "description": "Using financial tools and documents as a proxy for having vulnerable conversations about money",
+      "evidence": "Do you realize my question was how did you talk about money? And your answer was, I created a spreadsheet.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Set it and forget it debt accumulation",
+      "description": "Putting shared expenses on credit cards without tracking or communicating, leading to invisible debt buildup",
+      "evidence": "I just threw it on the credit card and stacked up a bunch of bills... Honestly, it was just a set it and forget it and I screwed myself honestly.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Humor deflection from financial discomfort",
+      "description": "Using jokes to avoid substantive discussions about uncomfortable financial realities",
+      "evidence": "You're not saying that. You're not being honest. Why are you not being honest about this? We're actually having an honest discussion and you're constantly trying to pivot to another topic using humor.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Parallel financial planning without partner inclusion",
+      "description": "Making major life and financial plans (property, retirement) independently rather than jointly",
+      "evidence": "I just really didn't feel like there was a we or us, or I was part of the conversation, and I brought it up. I was like, 'Where do I fit in on this?' And she's like, 'Well, you don't.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Episodic windfall thinking",
+      "description": "Treating each income event as a separate episode rather than building consistent financial habits",
+      "evidence": "What we've been good at is it's like, cool, we want to do something, we can make money up here like that. And then all of a sudden it's gone and we're right back where we were before we started.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Optimism bias / Dreamer mentality",
+      "manifestation": "Justin consistently believes the next big deal will solve his financial problems rather than building consistent habits",
+      "evidence": "I do believe in those lottery tickets... sometimes if you take a big enough risk, a calculated risk, that the reward can be huge."
+    },
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Co-mingling business and personal expenses making it impossible to understand true financial picture",
+      "evidence": "There's something fishy about these numbers. I wonder if there's some mixing of business in here."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite knowing the current financial system isn't working, both continue operating independently rather than combining resources",
+      "evidence": "You could go like this for years... None of this is combined... and there's no intention of combining it, correct?"
+    },
+    {
+      "bias": "Anchoring to past generosity",
+      "manifestation": "Justin anchors to his past financial support of Maggie, expecting reciprocity even though circumstances have changed",
+      "evidence": "There was a time though, in the beginning of our relationship where it was very flipped. I was paying all the bills and some, and I helped out considerably when it came to finances."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing immediate purchases (sunglasses, experiences) over debt repayment despite knowing it's problematic",
+      "evidence": "I shouldn't have been buying 200-dollar sunglasses... Absolutely not."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Resentment loop from unacknowledged financial support",
+      "description": "Justin feels hurt that his past financial support isn't reciprocated; Maggie feels that support is being 'held over her head'",
+      "trigger": "Discussions about helping each other financially or reminders of past support"
+    },
+    {
+      "dynamic": "Trust erosion through financial opacity",
+      "description": "Maggie's trust in Justin deteriorates because she can't see evidence of responsible financial behavior",
+      "trigger": "Visible spending (sunglasses) without visible debt management or savings"
+    },
+    {
+      "dynamic": "Fear of being the 'nag'",
+      "description": "Maggie avoids direct financial conversations because she doesn't want to police Justin's spending",
+      "trigger": "Noticing Justin's discretionary purchases while knowing he has debt"
+    },
+    {
+      "dynamic": "Hurt from exclusion in future planning",
+      "description": "Justin feels emotionally wounded when Maggie makes life plans that don't include him",
+      "trigger": "Maggie discussing her Utah farm plan without space for Justin"
+    },
+    {
+      "dynamic": "Protective independence as relationship barrier",
+      "description": "Both partners use extreme independence as emotional protection, which prevents deeper connection",
+      "trigger": "Any discussion of combining finances or building shared plans"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Accumulated $92,000 in debt including credit cards, business loan, and motorcycle loan",
+      "root_cause": "Lack of financial awareness combined with 'money comes, money goes' mentality from wealthy upbringing",
+      "evidence": "I have a funny relationship with money. I don't think I value it the same as most people... money comes, money flows through Justin... There's not a lot of thought given to it."
+    },
+    {
+      "misstep": "Not collecting back pay for utilities from roommates for months",
+      "root_cause": "Avoidance of financial conversations and tracking, combined with poor expense management systems",
+      "evidence": "I've been paying for the bills the whole time and it's been going on my credit card and it's stacked up a couple thousand dollars' worth of bills at this point."
+    },
+    {
+      "misstep": "Paying for other people's phone bills while carrying credit card debt",
+      "root_cause": "Over-generosity without considering personal financial health; avoiding boundary-setting",
+      "evidence": "I pay for my daughter's phone. I pay for her phone. I pay for my former employee's phone... You're a very generous guy, but you have $20,000 in credit card debt."
+    },
+    {
+      "misstep": "Minimal retirement savings despite high income ($256k combined)",
+      "root_cause": "Prioritizing experiences and present consumption over long-term planning; lack of automation",
+      "evidence": "Investments are at 3% total. That's 6% for Maggie and 1% for Justin. Justin, you're putting away $90 a month for investments."
+    }
+  ],
+  "money_scripts": [
+    "Money is abundant and will always come (Justin - from wealthy upbringing)",
+    "Success is always one deal away (Dreamer mentality)",
+    "I need to be financially independent before I can be in a partnership",
+    "Asking for help with money means I'm a burden",
+    "Money shouldn't be something we rely on",
+    "Experiences and living life matter more than financial security",
+    "If I help someone financially, they should reciprocate",
+    "I don't want to be the nag about money",
+    "My financial past doesn't affect my present relationship value"
+  ],
+  "relationship_dynamics": [
+    "Responsible vs. irresponsible partner dynamic with Maggie as the 'financial adult'",
+    "Extreme independence preventing true partnership formation",
+    "Past financial support creating ongoing power imbalance and resentment",
+    "One partner (Maggie) further along on financial journey, creating frustration with partner's pace",
+    "Competing priorities: Maggie's friend/chosen family vs. romantic partnership with Justin",
+    "Financial trust deficit preventing deeper commitment",
+    "Parallel lives with shared space but not shared vision"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognition that combined finances show strength: 'Together our finances look really good. We can be really successful.'",
+    "Justin acknowledging he needs to build financial management skills: 'This is exhausting... I relied on other people and I didn't have the skills.'",
+    "Maggie realizing she hasn't been direct about her needs: 'I haven't sat down and even thought about what I want for my partner.'",
+    "Understanding that avoiding money conversations creates more pain than having them",
+    "Justin recognizing that dreamer tendencies haven't served the relationship",
+    "Both realizing they're 'running against the wind' with current separate finance setup",
+    "Maggie agreeing to pay back utilities owed to Justin",
+    "Commitment to add money discussions to their existing 'board meeting' relationship practice"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Inability to separate business and personal expenses in tracking",
+      "product_implication": "Business/personal expense categorization toggle or separate views for freelancers and entrepreneurs"
+    },
+    {
+      "signal": "No visibility into partner's financial situation despite living together",
+      "product_implication": "Optional partner visibility feature allowing selective sharing of accounts, balances, or spending categories"
+    },
+    {
+      "signal": "Shared household expenses not tracked or split properly",
+      "product_implication": "Household expense splitting tool that tracks who paid what and calculates balances owed between roommates/partners"
+    },
+    {
+      "signal": "Freelancer income is inconsistent making fixed budgets difficult",
+      "product_implication": "Variable income planning mode that calculates averages and creates buffer recommendations for lean months"
+    },
+    {
+      "signal": "Debt accumulating invisibly on credit cards through auto-pay subscriptions",
+      "product_implication": "Subscription audit feature that surfaces recurring charges and their cumulative impact on debt"
+    },
+    {
+      "signal": "No system for regular financial check-ins as a couple",
+      "product_implication": "Scheduled 'money date' reminders with guided conversation prompts and shared dashboard review"
+    },
+    {
+      "signal": "Savings and investing not automated despite intention to save",
+      "product_implication": "One-click automation setup for savings/investment transfers with progress tracking"
+    },
+    {
+      "signal": "Unable to project debt payoff timeline or see progress",
+      "product_implication": "Debt payoff calculator showing timeline under different payment scenarios with progress visualization"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_190_Is_our_relationship_going_to_end_on_air.txt",
+    "input_tokens": 27208,
+    "output_tokens": 2839,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

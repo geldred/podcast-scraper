@@ -1,0 +1,216 @@
+{
+  "episode_title": "We have 2 kids and 0 invested but refuse to get 9-5 jobs",
+  "people": {
+    "names": [
+      "Callie",
+      "Travis",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Callie (36) and Travis (39), with two children (11-year-old son, 2-year-old daughter), living in southern Texas. Both are entrepreneurs who intentionally chose self-employment over corporate careers. Combined gross income ~$132,000, zero investments, ~$4,500 savings, $175,000 debt. Low cost of living with mortgage on house bought for $116,000."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Savings offset spending",
+      "description": "When money is saved or freed up, it immediately gets spent on something else, negating the benefit",
+      "evidence": "Callie put $4,000 down to lower truck payment by $300/month. Within two months, Travis bought a rack and awning for $300/month: 'So I took that as a personal hit because at the time when I spent that $4,000, I viewed it as our money.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial compartmentalization",
+      "description": "Keeping personal finances completely separate from partner while claiming to be a team, preventing unified financial strategy",
+      "evidence": "Callie: 'Until this year, I've viewed my money journey as separate from his.' And 'Travis and I pay our car payments separate... We do love to travel... we still split down the middle.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Buy now pay later rationalization",
+      "description": "Using payment plans to justify purchases that wouldn't be made with cash, often with thin financial justification",
+      "evidence": "Travis on the rack purchase: 'It was through Affirm... it was a 12-month, 0% interest.' And his truck: 'I tried to justify it because I didn't have an office for my business.'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Short-term income thinking",
+      "description": "Viewing finances purely month-to-month rather than strategically planning annual or multi-year goals",
+      "evidence": "Travis: 'I only think about making enough to live and to take care of what we need in the short term. So correct, I do not think about long term.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Episodic windfall dependency",
+      "description": "Relying on random extra jobs or windfalls rather than systematic income planning",
+      "evidence": "Travis on Alaska trip funding: 'I have an extra job next month that'll pay for about half of that.' Ramit: 'We planned out how much it's going to cost... What I heard was, Travis is going like, this episodic, arbitrary thing.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Hustle without strategy",
+      "description": "Working hard and saying yes to everything without a coherent plan, leading to burnout without financial progress",
+      "evidence": "Callie: 'I did my yearly review. I increased my revenue by 54%, and I didn't even realize I did it because I just kept saying yes until I burnt myself out.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Shutdown response to money conversations",
+      "description": "One partner mentally checking out when finances are discussed, avoiding engagement",
+      "evidence": "Callie: 'When I talk about money or something that makes him uncomfortable, his eyes just glaze over and he looks at me in this stonewall. He is gone to another dimension.'",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias",
+      "manifestation": "Travis consistently prioritizes current comfort and flexibility over future security, despite knowing his mother struggles financially in retirement",
+      "evidence": "Travis: 'I value my time over my money. I'll put it that way.' And: 'I only think about making enough to live and to take care of what we need in the short term.'"
+    },
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Treating money in different accounts as fundamentally different, leading to poor optimization (e.g., 'extra' business money feels spendable while 'savings' is sacred)",
+      "evidence": "Travis on buying the rack: 'After I paid all the bills for the business and then put all of our income that we agree upon into our account, I felt like I had a few hundred extra bucks that could have gone to savings, but instead went to an accessory.'"
+    },
+    {
+      "bias": "Optimism bias in trip planning",
+      "manifestation": "Consistently underestimating travel costs by using minimum estimates, leading to credit card debt",
+      "evidence": "On lodging: 'I would say minimum 600.' Ramit: 'I never do minimum anything on a trip. Why are you doing that? Why are you setting yourself up to fail?'"
+    },
+    {
+      "bias": "Anchoring on parental behavior",
+      "manifestation": "Unconsciously replicating parents' financial patterns (payment plans, no retirement savings) despite seeing negative outcomes",
+      "evidence": "Travis: 'When I can see my parents get vehicles and make payments, I think we can do that too. It's only a few hundred bucks a month... That fits right in the budget.'"
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Maintaining separate finances and contribution amounts even when circumstances change and the system isn't working",
+      "evidence": "Callie: 'We decided what fills the family's cup, and then we don't know where to go beyond that.' They've kept the $2,500/month split static despite income changes."
+    },
+    {
+      "bias": "Survivorship bias around entrepreneurship",
+      "manifestation": "Believing entrepreneurship is inherently superior to employment, ignoring the reality of making minimum wage without benefits",
+      "evidence": "Callie: 'My stepdad... called people in monkey suits if they had a– yeah. It was demonized. My parents were more proud of me when I quit my job.'"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Identity wrapped in financial independence",
+      "description": "Callie's self-worth is tied to her ability to produce and be self-sufficient, making it emotionally difficult to accept help or slow down",
+      "trigger": "Any slow period in work or suggestion that she couldn't handle things alone"
+    },
+    {
+      "dynamic": "Disappointment-avoidance withdrawal",
+      "description": "Travis shuts down emotionally when money topics arise to avoid feeling like he's disappointing Callie or not measuring up",
+      "trigger": "Callie initiating conversations about finances, savings, or long-term planning"
+    },
+    {
+      "dynamic": "Guilt-driven sacrifice without communication",
+      "description": "Callie absorbs Travis's financial stress and makes sacrifices (like the $4,000 down payment) without explicit discussion, then feels resentful when not reciprocated",
+      "trigger": "Perceiving Travis's business struggles or stress"
+    },
+    {
+      "dynamic": "Excitement deflation cycle",
+      "description": "One partner shares excitement about a purchase, the other expresses disappointment, leading to 'taking the wind out of sails' and emotional withdrawal",
+      "trigger": "Unilateral financial decisions that contradict shared goals"
+    },
+    {
+      "dynamic": "Scarcity-driven hustle anxiety",
+      "description": "Callie spirals emotionally during slow business months, feeling her worth is threatened even when finances are stable",
+      "trigger": "Slow business months or reduced income"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Taking on a truck loan at 15% interest, then trading it for another at 9% with $700-800/month payments",
+      "root_cause": "Rationalization ('I don't have an office so I can afford a nicer truck') and normalizing debt from parental modeling",
+      "evidence": "Travis: 'I tried to justify it because I didn't have an office for my business.' Callie: 'The truck before was 15%.'"
+    },
+    {
+      "misstep": "Putting a $5,000 Barbados trip on a credit card without planning",
+      "root_cause": "Living in the moment without forward planning, underestimating true travel costs",
+      "evidence": "Callie: 'We put a trip to Barbados on a credit card... We maxed out a $5,000 credit card pretty easily.'"
+    },
+    {
+      "misstep": "Zero retirement investments despite being late 30s with two children",
+      "root_cause": "Month-to-month thinking, avoiding uncomfortable long-term conversations, prioritizing present flexibility",
+      "evidence": "Ramit: 'Your investments are? What's this number, Travis?' Travis: 'Zero.'"
+    },
+    {
+      "misstep": "Callie paying for family expenses (kids' clothes, son's counseling) from personal money rather than household account",
+      "root_cause": "Hyper-independence pattern from single motherhood, unclear household budgeting",
+      "evidence": "Ramit: 'You don't have any clothes for kids?' Callie: 'I pay for that out of my own money.' Ramit: 'Why?' Callie: 'I don't know. I just always have.'"
+    },
+    {
+      "misstep": "Running a business without a bookkeeper, unable to clearly state annual profit",
+      "root_cause": "Resistance to spending on business infrastructure, avoiding clarity on actual financial picture",
+      "evidence": "Ramit: 'Travis, you have a bookkeeper?' Travis: 'No.' Ramit: 'Uh-huh. I can tell.'"
+    }
+  ],
+  "money_scripts": [
+    "Working for yourself is success; having a 9-5 is failure",
+    "Time freedom is more valuable than financial security",
+    "If the bills are paid this month, everything is fine",
+    "I don't care about money (while wanting expensive experiences)",
+    "My worth is tied to my ability to produce",
+    "I can handle everything myself and don't need help",
+    "Money conversations are uncomfortable and should be avoided",
+    "Taking on payments is normal and how you get nice things",
+    "If I don't talk about money, there's no problem",
+    "Parents went into debt for their kids, so that's what you do",
+    "Grinding and hustling is the only way to succeed"
+  ],
+  "relationship_dynamics": [
+    "Financially parallel rather than unified: separate car payments, separate business accounts, equal fixed contributions regardless of income",
+    "One partner (Callie) initiates all money conversations while the other (Travis) withdraws",
+    "Conflict avoidance pattern: disagreements 'resolved' by acknowledging feelings then moving on without behavior change",
+    "Callie absorbs Travis's stress and makes unilateral sacrifices; Travis makes unilateral purchases",
+    "Callie has been more financially active/aware; Travis has been passive, deferring to her energy",
+    "Mutual respect but misaligned financial visions: Travis wants day-to-day flexibility, Callie wants long-term security",
+    "Protective bragging: Callie advocates for Travis's achievements (valedictorian) that he won't mention himself"
+  ],
+  "breakthroughs_or_insights": [
+    "Travis connecting his parents' payment-plan behavior to his own: 'I know where it's coming from. Back home, growing up with our parents.'",
+    "Travis realizing he's on track to become his mother: 'At this point, I could just be 65... they're going to look over one day and not going to tell them how poor I am.'",
+    "Callie recognizing her chip-on-shoulder independence is holding her back: 'I think I'm ready to get rid of that shell. It's actually holding me back.'",
+    "Callie articulating 'busy does not equal a strategic plan' in follow-up",
+    "Both recognizing they're 'playing small' and thinking gig-to-gig rather than strategically",
+    "Travis admitting 'I do want all those things, and they do require money' when confronted about claiming not to care about money",
+    "The Alaska trip planning exercise as a concrete demonstration of how to plan ahead rather than react"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple doesn't know combined household income or partner's individual income",
+      "product_implication": "Household income dashboard that aggregates both partners' income sources with visibility controls, showing combined picture"
+    },
+    {
+      "signal": "Variable/freelance income makes monthly budgeting feel impossible",
+      "product_implication": "Income smoothing feature that tracks variable income over time and suggests conservative monthly 'salary' to transfer to household account"
+    },
+    {
+      "signal": "Travel consistently goes over budget and onto credit cards",
+      "product_implication": "Trip planning calculator that builds in buffers automatically (meals, tips, excursions, miscellaneous) and creates automated savings plan with countdown"
+    },
+    {
+      "signal": "No visibility into long-term investment trajectory and its real-world implications",
+      "product_implication": "Retirement projection tool showing 'if you invest X/month, you'll have Y, which means Z/year to live on' with comparison to current spending"
+    },
+    {
+      "signal": "Business owners can't separate business and personal finances clearly",
+      "product_implication": "Small business owner mode that helps categorize business vs. personal expenses and suggests 'owner's draw' amounts based on profit"
+    },
+    {
+      "signal": "Extra money in account gets absorbed rather than directed to goals",
+      "product_implication": "Auto-sweep feature that automatically moves money above a threshold into savings/investment accounts before it can be spent"
+    },
+    {
+      "signal": "Couple avoids money conversations due to emotional discomfort",
+      "product_implication": "Guided money date feature with structured prompts, conversation starters, and shared visibility into numbers to reduce friction"
+    },
+    {
+      "signal": "No awareness of how daily spending decisions impact long-term goals",
+      "product_implication": "Real-time spending feedback showing 'this $300/month purchase over 30 years = $X less in retirement' opportunity cost calculator"
+    },
+    {
+      "signal": "Parents' financial situations serve as cautionary tales but don't translate to action",
+      "product_implication": "Goal visualization tool showing 'life at 65' scenarios based on current trajectory vs. adjusted behavior"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_148_We_have_2_kids_and_0_invested_but_refuse_to_get_9-5_jobs.txt",
+    "input_tokens": 24950,
+    "output_tokens": 3662,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

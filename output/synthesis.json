@@ -1,0 +1,1515 @@
+{
+  "meta": {
+    "episodes_analyzed": 208,
+    "analysis_date": "2026-01-30"
+  },
+  "behavioral_themes": [
+    {
+      "theme": "Financial Avoidance Through Delegation or Disengagement",
+      "prevalence": "appeared in approximately 165 of 208 episodes",
+      "description": "One partner completely abdicates financial responsibility to the other, using trust, claimed incompetence, or discomfort as justification. The avoiding partner often doesn't know basic household financial information (income, debt totals, account balances, login credentials) and frames their disengagement as appropriate rather than problematic. This creates an unhealthy parent-child dynamic where the managing partner feels burdened and alone while the avoiding partner remains insulated from consequences. The avoider often uses delegation as a shield against accountability while simultaneously resenting the control imbalance it creates.",
+      "sub_patterns": [
+        "Using 'I don't know' or 'I'm not good with numbers' as deflection techniques",
+        "Not knowing household income despite being married for years",
+        "Asking permission for purchases rather than checking shared budget",
+        "Strategic incompetence to avoid financial tasks",
+        "Never logging into shared accounts or viewing statements",
+        "Handing over entire paycheck without engagement in allocation",
+        "Mentally 'checking out' during money conversations",
+        "Using self-deprecation as justification for disengagement"
+      ],
+      "example_episodes": [
+        "He's so afraid of money he can't log into his own bank account (Part 1)",
+        "I feel like the parent in our marriage. And I hate it.",
+        "She manages the money, I ignore it. What's the problem?",
+        "My husband is my 4th child - Will he ever help?",
+        "We have $500k in debt. Can I retire early? (Part 1)",
+        "We make $226K but our kids think we're broke"
+      ],
+      "representative_quotes": [
+        "She's more in tune with our finances than I am. She pays more attention. She does the day-to-day stuff. Whatever bills come in, she's already working all the different accounts. So I full-heartedly just go with what she says.",
+        "I've been using the 'I'm not good with math and money' to remove myself from the responsibilities of saving and spending money for both of us.",
+        "Kate does the finances. She takes care of it, and I never understand how our finances work.",
+        "I have no idea what I'm doing and I get overwhelmed at it and just avoid it."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Childhood Money Trauma Driving Adult Behavior Without Awareness",
+      "prevalence": "appeared in approximately 140 of 208 episodes",
+      "description": "Adults unconsciously replicate their parents' money patterns or over-correct against them, without recognizing the connection. Scarcity mindsets from childhood persist despite current abundance. Single childhood incidents (seeing parents fight, experiencing deprivation, parentification) create lifelong money scripts that govern behavior decades later. Those who grew up poor may hoard excessively or overspend to compensate. Those who witnessed parents fighting about money avoid financial conversations entirely.",
+      "sub_patterns": [
+        "Replicating parents' financial controller/avoider dynamic",
+        "Over-spending on children to compensate for own childhood deprivation",
+        "Hoarding/saving compulsively due to parents' financial instability",
+        "Inability to spend despite wealth due to inherited scarcity beliefs",
+        "Automatic self-deprivation mirroring observed parental behavior",
+        "Parentification - children who managed parents' finances becoming hypervigilant adults",
+        "Anchoring to childhood price points decades later",
+        "Recreating earner/non-earner power dynamics from family of origin"
+      ],
+      "example_episodes": [
+        "We achieved FIRE with $4.3M. Why can't we enjoy it?",
+        "I live in constant fear that our $425k income isn't enough",
+        "We want to break the cycle of generational poverty but we don't know how (Part 1)",
+        "What if we divorce and I end up homeless like my mom?",
+        "The world is going to end. So why bother investing?"
+      ],
+      "representative_quotes": [
+        "I am a grandchild of the Depression, and you did not waste anything back then because you didn't have anything.",
+        "I didn't realize maybe like how much trauma I carried from the way I was raised and the way my parents dealt with money around the household.",
+        "Four kids, four cars, 450,000-dollar income, 425,000-dollar income... It's almost like looking at yourself in the mirror.",
+        "I very vividly remember when Reese's Peanut butter cups went from 55 cents to 75 cents when we were growing up. We didn't have much money, and I remember thinking like, I'm not going to ask for that again."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Inability to Have Productive Money Conversations",
+      "prevalence": "appeared in approximately 150 of 208 episodes",
+      "description": "Couples talk about money but never reach conclusions. Conversations go in circles, get abandoned when uncomfortable, or only happen during conflict (often after drinking or late at night when exhausted). Neither partner knows how to structure a money conversation, make a joint decision, or follow up on agreed actions. Money discussions substitute for having actual money discussions. The same argument has happened hundreds of times without resolution.",
+      "sub_patterns": [
+        "Conversations that 'land with a thud' without resolution",
+        "Money discussions only during arguments or after alcohol",
+        "Talking around issues for years without directly addressing them",
+        "One partner pursuing conversation while other withdraws",
+        "Cyclical conversations every few months with no action",
+        "Bickering that provides emotional release without progress",
+        "Arguments at wrong times (late night, when one is exhausted)",
+        "Using 'honesty' as cover for hurtful criticism"
+      ],
+      "example_episodes": [
+        "My boyfriend doesn't care about money. Will I ever feel secure?",
+        "We make $113,500. Why do we feel poor?",
+        "We're worth $5.5M but I feel like it doesn't belong to me",
+        "My wife won't admit her business is failing and we constantly argue about it",
+        "If we want to retire, we'd have to live on $36k"
+      ],
+      "representative_quotes": [
+        "We've been in this cycle of conversation. We do it every few months. We have this cyclical conversation. We've got to change. We've got to figure out our budget.",
+        "I think this is the crux of a lot of what happens between the two of us, is that we talk about it. We talk around it. We just put a pin in it, and then it just never gets picked back up.",
+        "Probably a thousand. - Olivia on how many times they've had the same argument.",
+        "We always talk about it when we're in the heat of the moment, and that's not a good conversation to rely on."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Reflexive 'No' or Hypervigilant Control Response",
+      "prevalence": "appeared in approximately 100 of 208 episodes",
+      "description": "The partner who manages money develops automatic rejection responses to any spending request, regardless of whether it fits the budget. This creates a parent-child dynamic where the other partner must 'ask permission' for routine purchases. The controlling partner experiences any spending as a threat, often driven by childhood scarcity or trauma, and cannot distinguish between harmful and harmless expenditures. They monitor every transaction and question purchases.",
+      "sub_patterns": [
+        "Automatic 'no' before hearing details of request",
+        "Requiring partner to 'game plan' or strategize before any money conversation",
+        "Micromanaging small purchases ($15 gym membership, $20 McDonald's) while ignoring structural problems",
+        "Physical anxiety symptoms when partner spends money",
+        "Catastrophizing ordinary expenses",
+        "Interrogating partner about every transaction",
+        "Creating elaborate tracking systems only they understand"
+      ],
+      "example_episodes": [
+        "We're worth $1.25M so why is he afraid to get a $15 gym membership",
+        "I shouldn't have to ask for $20 to get McDonald's for the kids",
+        "My husband gives me an allowance. I feel like a child.",
+        "We make $245K. Why do I have to ask my wife for dinner money?",
+        "I don't trust him with spending: Do we have a future?"
+      ],
+      "representative_quotes": [
+        "Can I take the kids to McDonald's? And he'll just send $20 or something... And he can say yes or no. Sometimes he'll say no.",
+        "If it comes to spending money, it's going to be a problem. It as if from heaven on down, it is a problem because I'm going to have to blank, blank, blank.",
+        "I feel like every time I ask for anything, no matter if it's more face lotion, I have to over explain why I need it for him to say yes.",
+        "I swipe $2, 2.50 pacifier for the baby. I'd get a text, 'What is this 2.50 for?'"
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Cyclical Debt Accumulation Despite Payoffs or Bailouts",
+      "prevalence": "appeared in approximately 85 of 208 episodes",
+      "description": "Couples repeatedly pay off debt (often through windfalls, partner bailouts, consolidation loans, or aggressive focus) only to re-accumulate the same or greater debt within months. The payoff is treated as an endpoint rather than a behavior change opportunity. The underlying spending patterns remain completely unchanged. Consolidation provides temporary psychological relief that removes urgency to change.",
+      "sub_patterns": [
+        "Credit cards paid off then re-maxed within 3-6 months",
+        "Using partner's money to pay off debt then hiding new accumulation",
+        "Consolidation loans followed by new credit card debt",
+        "Bonus-based payoff followed by immediate re-spending",
+        "No post-payoff systems or behavior changes implemented",
+        "Using HELOC to pay consumer debt, converting unsecured to secured",
+        "Celebrating loan approval as a win rather than recognizing new debt"
+      ],
+      "example_episodes": [
+        "She has 7k in cc debt just 3 months after I paid it off for her - Part 1",
+        "We took a loan to pay off our credit cards and maxed them out again",
+        "We're in credit card debt again. Will this ever stop?",
+        "We've fought about money for 29 years. Is it time for divorce?",
+        "We make $300k but spend like we make $1M"
+      ],
+      "representative_quotes": [
+        "You paid off $130,000 of credit card debt six months ago, and now you have $50,000 of credit card debt just six months later?",
+        "We agreed we would do a consolidation loan and pay off the rest... But you saw the statements. There's credit card. So now we basically doubled it.",
+        "We did a debt consolidation loan, paid off our credit cards, and then maxed out our credit cards again, I mean, every single one of them– over $100,000.",
+        "Taking out a personal loan is not paying off debt. It's actually just taking out more debt... You should actually be dreading that."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Fixed Costs Consuming Unsustainable Percentage of Income",
+      "prevalence": "appeared in approximately 110 of 208 episodes",
+      "description": "Households have fixed costs (housing, cars, debt payments, insurance) consuming 70-150%+ of income, leaving nothing for savings, investments, or guilt-free spending. Couples are unaware of this ratio until it's calculated for them. They focus on small discretionary spending decisions while the structural problem goes unaddressed. High earners feel broke because all income is absorbed before they have any choices.",
+      "sub_patterns": [
+        "Fixed costs at 75-98% of income with zero awareness",
+        "Arguing about small purchases while housing costs 50%+ of income",
+        "Unable to articulate why they 'feel broke' despite decent income",
+        "Lifestyle locked in by car payments, housing, and debt service",
+        "No discretionary budget mathematically possible",
+        "Subscription creep without regular audit"
+      ],
+      "example_episodes": [
+        "Episode 100: Celebration - Top 5 Can't-Miss Moments",
+        "We make $113,500. Why do we feel poor?",
+        "We spend 154% of what we make but I refuse to get a salary job (Part 2)",
+        "We spend 113% of what we make but can't do anything to fix it",
+        "We saved for retirement but have no money to spend NOW (Part 1)"
+      ],
+      "representative_quotes": [
+        "Generally, I prefer to see 50 to 60%... you two are not in that rare of a situation. So with 98, what is the implication?",
+        "Your fixed costs as a percentage of take-home? 94%.",
+        "We stopped dreaming. You can't dream at 113%. You just can't."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Secret Spending and Financial Infidelity",
+      "prevalence": "appeared in approximately 90 of 208 episodes",
+      "description": "Partners hide spending, debt, or financial information from each other to avoid conflict, shame, or judgment. This ranges from minor purchases (fast food, online shopping) to major financial catastrophes ($520k in hidden debt, wage garnishment, secret loans). The hiding creates information asymmetry that prevents joint problem-solving and erodes trust. The secrecy often escalates over time as shame compounds.",
+      "sub_patterns": [
+        "Hiding small 'guilt' purchases from partner",
+        "Concealing the true extent of debt",
+        "Not disclosing wage garnishment or collections",
+        "Using separate accounts to avoid visibility",
+        "Underselling costs when discussing purchases",
+        "Opening separate credit cards partner doesn't know about",
+        "Planning to 'pay it off before they notice'"
+      ],
+      "example_episodes": [
+        "We make 6 figures. Why am I hiding fast food purchases?",
+        "We're $520k in debt and he hid it from me",
+        "He hid $77k in CC debt from me but can't tell me what he bought",
+        "I just learned he took out a secret $100,000 loan two years ago",
+        "I hid thousands of dollars of credit card debt from my husband"
+      ],
+      "representative_quotes": [
+        "I'll often get absolutely ravenous when I'm out doing jobs... I will drive into a drive through and buy a huge meal and eat it all on the way home. But I, I dunno, I think I get a bit of a weird thrill out of hiding little small things from it.",
+        "I have a hard time being honest with how much things cost because I don't want to get in an argument about it.",
+        "I kept thinking, where's $77,000? I don't see what we got for that. And he was unable to tell me how it was spent.",
+        "This is tough to admit, but let's be honest. I hide purchases from her, and it's for the sole purpose that I don't really have to discuss the purchase with her."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Spending Based on Anticipated Rather Than Actual Income",
+      "prevalence": "appeared in approximately 75 of 208 episodes",
+      "description": "People spend money they expect to receive before it arrives, treating future income as already available. This applies to expected paychecks, bonuses, client payments, and especially anticipated income increases (physician completing residency, expected raises). Credit cards are used as 'bridge financing' for imaginary future money. Optimism about future income justifies current overspending.",
+      "sub_patterns": [
+        "Spending on credit expecting a check that doesn't arrive",
+        "Lifestyle inflation before income actually increases",
+        "Medical residents spending like attendings years early",
+        "Variable income earners spending at peak rather than average",
+        "Treating business gross as personal spending power",
+        "Believing future events will solve current problems without behavior change"
+      ],
+      "example_episodes": [
+        "I'm about to make 300k but we might have to live in our car",
+        "We spend 168% of what we make. What are we missing?",
+        "We make $170k but spend like we make $450k",
+        "My husband has been promising that we'll buy a house in a few months for five years"
+      ],
+      "representative_quotes": [
+        "I'm stealing from my future self because I have this contract that I signed, and I'm going to start summer that will increase my salary three or four times.",
+        "I spent money before I had it. So I just put on the credit card because I was like, oh, I'm going to get that check in September. And then that didn't come through.",
+        "The way you're spending is like you make $450,000 a year.",
+        "Don't worry. The next raise is around the corner. Don't worry. I've got a bonus coming."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Perpetual Scarcity Mindset Despite Objective Wealth",
+      "prevalence": "appeared in approximately 95 of 208 episodes",
+      "description": "Feeling financially anxious, restricted, or 'broke' regardless of actual net worth or income. People with millions in assets comparison shop for strawberries; high earners feel they 'can't afford' basic conveniences. The feeling of scarcity is disconnected from financial reality and persists even as wealth grows, suggesting the problem is psychological rather than mathematical. No amount of saving will ever feel like 'enough.'",
+      "sub_patterns": [
+        "Moving goalposts on 'enough' numbers",
+        "Feeling broke with $1M+ net worth",
+        "Unable to spend guilt-free even on budgeted items",
+        "Compulsive price comparison despite high income",
+        "Hoarding behavior masquerading as prudent saving",
+        "Anxiety that doesn't decrease as wealth increases",
+        "Physical discomfort or panic when asked to plan spending"
+      ],
+      "example_episodes": [
+        "We achieved FIRE with $4.3M. Why can't we enjoy it?",
+        "We're worth $8 million but I comparison shop for strawberries",
+        "I have a $1 million trust fund and I'm scared to spend money on food",
+        "We're worth $5 million but my wife nearly canceled our trip to save $200",
+        "My wife is going to divorce me unless I can stop being so cheap"
+      ],
+      "representative_quotes": [
+        "I felt panicky. I really felt in my chest. Not so much my head, in my chest, like I'm having a hard time breathing. This is really difficult to talk about spending lot of money.",
+        "There's just not enough. There's just never going to be enough. And as soon as you have some, something's going to happen. And then it's all going to be gone again.",
+        "You're netting 80,000 a month and you're questioning my Audible $12 subscription every day?",
+        "Panic. When he showed me the rate for the Saturday night, it was 397, I was like, forget it, it's not worth going, I can't do it."
+      ],
+      "severity": "medium"
+    },
+    {
+      "theme": "Emotional Spending as Self-Regulation",
+      "prevalence": "appeared in approximately 80 of 208 episodes",
+      "description": "Using spending to manage difficult emotions - loneliness, sadness, stress, boredom, or feelings of inadequacy. The spending provides temporary relief but creates financial problems and shame that worsen the underlying emotional state, creating a vicious cycle. Often co-occurs with shame about the behavior and attempts to hide purchases from partners. Common triggers include late-night feeding sessions, isolation, work stress, and major life transitions.",
+      "sub_patterns": [
+        "Amazon/online shopping as emotional comfort",
+        "Dissociative shopping states ('I feel like I'm in a casino')",
+        "Spending sprees after periods of deprivation",
+        "Buying things for others to feel loved/valued",
+        "Grief-driven spending after loss or mortality awareness",
+        "Shopping replacing other forms of emotional regulation",
+        "YOLO purchasing when stressed"
+      ],
+      "example_episodes": [
+        "Shopping at Target is like visiting a casino to me",
+        "We only have $2k in savings but she can't stop going to the mall",
+        "My love language is spending money I don't have",
+        "We make 6 figures. Why am I hiding fast food purchases?",
+        "MLMs, crypto, real estate—I can't stop falling for get-rich-quick schemes (Part 2)"
+      ],
+      "representative_quotes": [
+        "I feel like when I'm down, I usually just go on Amazon and buy a bunch of stuff because it makes me feel better... Is this it?",
+        "It's probably the one thing or one thing that, I don't know, makes me feel good at the moment.",
+        "I feel like I'm in a casino. Like I'm in a casino. I have no idea of what time is around me.",
+        "All of the trinkets and all the silly things that we spend our money on, eating out all the time, entertaining ourselves, distracting ourselves from what our life really is."
+      ],
+      "severity": "medium"
+    },
+    {
+      "theme": "Parent-Child Financial Dynamics in Marriages",
+      "prevalence": "appeared in approximately 100 of 208 episodes",
+      "description": "One partner assumes a parental role (managing finances, granting permission, lecturing about spending) while the other adopts a child role (asking permission, hiding purchases, feeling scolded). This dynamic erodes romantic partnership, creates resentment on both sides, and models unhealthy money patterns for children. Often the 'parent' earns more but not always.",
+      "sub_patterns": [
+        "One partner gives the other an 'allowance'",
+        "Monitoring every transaction and questioning purchases",
+        "Partner must justify or explain all spending",
+        "Lower-earning partner feels they need 'permission' to spend",
+        "Hiding spending to avoid 'getting in trouble'",
+        "Lectures replacing collaborative conversations",
+        "Children triangulated into financial secrecy"
+      ],
+      "example_episodes": [
+        "I feel like the parent in our marriage. And I hate it.",
+        "My husband gives me an allowance. I feel like a child.",
+        "We're married. Why do I have to ask him for money?",
+        "I hide my spending from my husband",
+        "We make $170k but spend like we make $450k"
+      ],
+      "representative_quotes": [
+        "It's like parent-child. I hate it... I don't think that's a healthy relationship for partners. It puts me in a position to have to feel like I'm the boss.",
+        "Honestly, that's actually probably when we're in the shower, that way I don't have to make eye contact.",
+        "My kids, they're like, can we buy this? But we're not going to tell Poppy, and I'm like, no, we shouldn't lie to him.",
+        "It feels like I'm a manager. And if you're a manager, then what is Josh? An employee. I don't want an employee. What do you want? A partner."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "No Shared Financial Vision or Rich Life Definition",
+      "prevalence": "appeared in approximately 130 of 208 episodes",
+      "description": "Couples have never articulated what they actually want their money to do for them. They save or spend reactively without a shared destination. When asked about their 'rich life,' they can't answer, give generic responses ('be comfortable,' 'not worry'), or immediately cite obstacles. Without a shared vision, every purchase becomes a potential battleground because there's no framework for saying yes or no.",
+      "sub_patterns": [
+        "Unable to answer 'what would you do with more money?'",
+        "Saving without any goal in mind",
+        "Dreaming about things but never connecting to financial plan",
+        "Different unspoken visions between partners",
+        "'One day' thinking without concrete timelines",
+        "Rich life vision defined only in negatives",
+        "One partner suppresses dreams to avoid other's rejection"
+      ],
+      "example_episodes": [
+        "Money is overwhelming so we find instant gratification elsewhere",
+        "My husband won't talk about money with me",
+        "I don't care about what he wants, I just want to win the argument",
+        "We achieved FIRE with $4.3M. Why can't we enjoy it?",
+        "Trust in the universe and it (or my partner) will provide"
+      ],
+      "representative_quotes": [
+        "I'm realizing now, that's what it was, like I had no goals or anything like that, nothing to shoot for.",
+        "I don't know, save it.",
+        "Without a shared vision, you know what happens? Couples bicker over 10-dollar purchases.",
+        "I noticed that the two of you love to jump to tactics and timelines really quickly. But as soon as you get there, then you both get unhappy with each other."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Income Disparity Creating Power Imbalances",
+      "prevalence": "appeared in approximately 85 of 208 episodes",
+      "description": "When one partner earns significantly more, it frequently creates unhealthy power dynamics. The higher earner may feel entitled to more control or spending flexibility, while the lower earner experiences shame, defensiveness, or compensatory behaviors. Stay-at-home parents are particularly vulnerable to feeling they have no claim to household money.",
+      "sub_patterns": [
+        "Higher earner using income as leverage in arguments",
+        "Lower earner feeling they don't deserve input on financial decisions",
+        "Lower earner hiding purchases or making defensive spending decisions",
+        "Stay-at-home parents feeling like they need 'permission' to spend",
+        "Lower earner making reckless decisions to prove their value",
+        "50/50 splitting despite income disparity causing strain"
+      ],
+      "example_episodes": [
+        "He makes 3x more but wants to split everything 50-50",
+        "My wife doesn't respect me because she earns 5x more",
+        "I make 10x my husband's income. Will we ever feel like equals?",
+        "We're worth $5.5M but I feel like it doesn't belong to me",
+        "I don't care about what he wants, I just want to win the argument"
+      ],
+      "representative_quotes": [
+        "I feel like any money he makes is not mine.",
+        "I have a little bit of a pride issue knowing that I am bringing in lesser income.",
+        "I have said that I'm the breadwinner and he's my housewife.",
+        "To me, that meant like, you make cuts, but I'll get a little more flexibility, because I make like $30,000 more or whatever, which is not a fair assumption."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Awareness-Action Gap",
+      "prevalence": "appeared in approximately 90 of 208 episodes",
+      "description": "Couples can articulate their financial problems with precision but continue the exact behaviors causing them. They say 'we know we need to stop' while continuing to spend. They have the information, they've read the books, they've had the conversations - but nothing changes. Knowledge without implementation becomes a form of sophisticated avoidance.",
+      "sub_patterns": [
+        "Owning financial books that remain unopened",
+        "Starting programs but never finishing them",
+        "Having the same conversation repeatedly without action",
+        "Saying 'we know we need to' as a substitute for doing",
+        "Sophisticated analysis without behavioral change",
+        "Elaborate spreadsheets that don't drive decisions"
+      ],
+      "example_episodes": [
+        "We spend 113% of what we make but can't do anything to fix it",
+        "He used to help me with debt—Now he's making it worse",
+        "I've filed for bankruptcy twice. Will I ever stop spending?",
+        "$0 savings, $0 investments - Is it too late for us?"
+      ],
+      "representative_quotes": [
+        "How do you both say it all the time and then you keep buying all this stuff on Amazon and Target? Great question. I don't have an answer for you.",
+        "We sure didn't [finish the program]... Fear, and we get scared. We don't want to look at the reality.",
+        "You've worried about it, but you haven't thought about it. That's a key difference."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Financial Enabling of Adult Children or Family Members",
+      "prevalence": "appeared in approximately 45 of 208 episodes",
+      "description": "Parents continue financially supporting adult children well into their 30s, or give extensively to extended family, despite it threatening their own financial security. The giving is driven by guilt, fear of abandonment, cultural expectations, or overcompensation for their own childhood. There are no boundaries, accountability, or consequences for money given.",
+      "sub_patterns": [
+        "Repeated loans to adult children that are never repaid",
+        "Bailing out adult children from consequences of poor decisions",
+        "Giving to extended family at expense of retirement",
+        "Fear that setting boundaries will end relationship",
+        "Cultural obligations overriding personal financial health",
+        "Complying with family requests against own judgment"
+      ],
+      "example_episodes": [
+        "If he doesn't stop supporting our 31-year-old son, we won't be able to retire",
+        "My parents keep expecting us to pay for them",
+        "We've fought about money for 29 years. Is it time for divorce?",
+        "We went bankrupt but I still have no boundaries with money"
+      ],
+      "representative_quotes": [
+        "Instead of saying, no, I don't have the money either, I put it on a credit card to bail him out because he needed a car to get around.",
+        "I've given away hundreds of thousands of dollars to his relatives to help them.",
+        "At any given time, someone can be like, give me $10,000 or give me $100, and that doesn't feel good.",
+        "I don't want to be in a position where I'm considered to be somebody that's a renegade, it's just me and Maria, and I've abandoned my previous family and my parents."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Lifestyle Inflation Without Awareness",
+      "prevalence": "appeared in approximately 85 of 208 episodes",
+      "description": "Spending increases proportionally with income without conscious decision-making, often leaving people feeling no better off despite significant raises. When income drops, spending fails to adjust downward, leading to debt accumulation. The lifestyle creep happens through accumulated small decisions rather than conscious upgrades.",
+      "sub_patterns": [
+        "Never adjusting spending when income drops",
+        "Subscription accumulation without review",
+        "Fixed costs creeping to 80-100%+ of income",
+        "Death by a thousand cuts on convenience spending",
+        "Treating wants as needs over time",
+        "Evaluating purchases based on monthly payment, not total cost"
+      ],
+      "example_episodes": [
+        "We bought our dream house. Now we're drowning.",
+        "He hid $77k in CC debt from me but can't tell me what he bought",
+        "We saved for retirement but have no money to spend NOW (Part 1)",
+        "I'm afraid he'll leave if I don't stop stressing about the budget (Part 1)"
+      ],
+      "representative_quotes": [
+        "When I started my new job, I kept living like I was still making the same income. I actually took a pay cut. But I didn't stop living like I was still making the same money.",
+        "We've always had this, like, oh, we're going to make more money, and then it's going to be better. And it's not.",
+        "And then as our income grew, I feel like we're like, 'It can fit. The monthly payment can fit.' And we just kept adding things on as we paid things off."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Children-Focused Overspending",
+      "prevalence": "appeared in approximately 70 of 208 episodes",
+      "description": "Parents spend beyond their means on children's wants, activities, and experiences because of guilt (divorce, working, own deprived childhood) or inability to tolerate their child's disappointment. The phrase 'I can't say no to my kids' appears repeatedly, with parents recognizing this is creating entitlement but feeling powerless to change.",
+      "sub_patterns": [
+        "Inability to tell children 'no' to purchases",
+        "Private school treated as non-negotiable despite debt",
+        "Kids' activities categorized as 'fixed costs'",
+        "Guilt-driven overspending to compensate for parental shortcomings",
+        "Fear of replicating own deprived childhood",
+        "Spoiling 'miracle babies'"
+      ],
+      "example_episodes": [
+        "Am I a bad mom if we can't do a 7k Disney trip",
+        "We have no savings but bought our kid a $500 toy for Christmas (Part 1)",
+        "We have $30k in CC debt but insist on sending our son to private school",
+        "We spend 113% of what we make but can't do anything to fix it"
+      ],
+      "representative_quotes": [
+        "If you were to say no to Disneyland now, describe who you would be as a mom. Not caring. A bad mom.",
+        "She's our miracle baby, so we like to spoil her. We like to give her everything she's asking for. That usually requires us borrowing against every little thing we can possibly borrow against.",
+        "He deserves everything we could possibly give him, and we want the best for him.",
+        "I never did the gymnastics. I never did the swimming lessons. The money was just not there... I wanted to be able to give them the chance to do that stuff."
+      ],
+      "severity": "medium"
+    },
+    {
+      "theme": "Identity-Based Spending on Assets",
+      "prevalence": "appeared in approximately 55 of 208 episodes",
+      "description": "Purchasing items (vehicles, equipment, property, collectibles) that represent identity or aspirational self rather than practical need. These purchases are fiercely defended even in financial crisis because selling them feels like losing part of oneself or admitting failure.",
+      "sub_patterns": [
+        "Vehicles as identity markers",
+        "Hobby equipment rarely used",
+        "Refusing to sell underwater assets",
+        "Luxury items proving 'I made it'",
+        "Collections representing life accomplishments",
+        "Provider identity expressed through things"
+      ],
+      "example_episodes": [
+        "Our gas is about to get shut off but I refuse to sell any of my 7 cars",
+        "We're drowning in debt but I drive a BMW",
+        "I want to change... but can I keep the truck?",
+        "I make 40k but I own 100 suits"
+      ],
+      "representative_quotes": [
+        "I've worked so hard to have what I got, and I don't want to lose it. I grew up not having anything, and it just beats me up getting this far.",
+        "I couldn't sell my vehicles. It's not fair... It would kill me.",
+        "Growing up, both of my parents were on social security. They had five kids, so there was no money for us. I didn't have the money to just dressed nice and look nice. So I think as I got older and I got access to this money... I want to embody that."
+      ],
+      "severity": "high"
+    },
+    {
+      "theme": "Complexity and Over-Engineering as Avoidance",
+      "prevalence": "appeared in approximately 50 of 208 episodes",
+      "description": "Creating unnecessarily complex financial systems (32-84 category budgets, 20 spreadsheet tabs, multiple obscure accounts) that provide an illusion of control but don't produce better outcomes. The complexity becomes a defense mechanism that excludes partners and prevents real engagement with the fundamental issues. Tracking serves anxiety management rather than financial management.",
+      "sub_patterns": [
+        "Tracking 32+ categories to the penny without behavior change",
+        "Creating systems only one partner can understand",
+        "Using complexity to avoid simple but uncomfortable truths",
+        "Elaborate spreadsheets with no actionable insights",
+        "Compulsive account checking for emotional reassurance",
+        "Answering simple questions with complex explanations"
+      ],
+      "example_episodes": [
+        "What's the point of tracking every penny? Ramit's 3 Lessons from Ep 104",
+        "We're worth $1.25M so why is he afraid to get a $15 gym membership",
+        "We bought our dream house. Now we're drowning.",
+        "We argue about money daily bc he can't stop talking about Ramit"
+      ],
+      "representative_quotes": [
+        "One Google spreadsheet, but it probably has 20 hidden tabs over the last 10 years... Thirty two [categories].",
+        "Because you told me to give you a simple answer, but in my head, it's not simple. It's complicated.",
+        "I do still track all of my expenditures... [Does it get you anything?] No.",
+        "I have a lot of spreadsheets and lots of categories. Too many, I am sure... I have 82."
+      ],
+      "severity": "medium"
+    },
+    {
+      "theme": "Income-Identity Lag (Still Acting Poor When Not)",
+      "prevalence": "appeared in approximately 55 of 208 episodes",
+      "description": "People whose income has increased significantly continue to behave as if they have their previous lower income. They deny themselves things they can easily afford, experience guilt about spending, and haven't updated their financial self-concept to match their actual circumstances. This persists for years after the income change.",
+      "sub_patterns": [
+        "Talking about money like you don't make much when you make $100k+",
+        "Still acting like a struggling student after getting stable career",
+        "Can't spend freely despite doubling or tripling income",
+        "Anchored to early-career financial constraints",
+        "Feeling 'broke' despite strong income and net worth",
+        "Maintaining identity as 'not rich' despite objective evidence"
+      ],
+      "example_episodes": [
+        "I feel like the parent in our marriage. And I hate it.",
+        "I make 24K a year but my truck costs 1600 a month Part 2",
+        "We're worth $1.25M so why is he afraid to get a $15 gym membership",
+        "I save while she spends on vacations: Is this fair?"
+      ],
+      "representative_quotes": [
+        "He still thinks that threshold for what we can spend was the same when we were in our early 20s.",
+        "You talk about money like you don't make that much money. Do you know that? I never realized it.",
+        "I still feel like how I felt when I was making 50,000."
+      ],
+      "severity": "medium"
+    },
+    {
+      "theme": "Fighting Over Small Amounts While Missing Big Picture",
+      "prevalence": "appeared in approximately 75 of 208 episodes",
+      "description": "Couples who earn $100K-$500K+ engage in intense, recurring conflicts over purchases of $10-$500 while ignoring structural financial issues worth thousands monthly. These arguments are never actually about the purchase itself - they're proxy wars for deeper issues like trust, control, shared vision, and feeling heard.",
+      "sub_patterns": [
+        "Interrogating partner about gas station snacks or coffee",
+        "Multiple arguments about a single discretionary purchase",
+        "Tracking partner's 'bad purchases' as ammunition",
+        "Spending mental energy optimizing purchases worth hours of salary",
+        "Agonizing over restaurant tips while ignoring housing costs"
+      ],
+      "example_episodes": [
+        "I don't care about what he wants, I just want to win the argument",
+        "We're worth $5.7 million but we're arguing over the price of chocolates for Valentine's Day",
+        "We're worth over $1 million but we're so cheap our friends don't want to see us anymore",
+        "What if we divorce and I end up homeless like my mom?"
+      ],
+      "representative_quotes": [
+        "You make $135,000 a year and you're interrogating each other about gas station snacks.",
+        "Five fights over a 600-dollar expenditure. You realize it's a decimal rounding error for your net worth?",
+        "You could spend the rest of your life agonizing over three, four, 5-dollar expenses and actually get nowhere."
+      ],
+      "severity": "medium"
+    }
+  ],
+  "cognitive_bias_inventory": [
+    {
+      "bias": "Present Bias / Hyperbolic Discounting",
+      "frequency": "appeared in 160+ episodes",
+      "typical_manifestation": "Prioritizing immediate gratification (purchases, experiences, comfort) over long-term financial security. Often justified through mortality awareness ('tomorrow isn't promised'), hard work ('I deserve it'), or fatalism ('I'll never get ahead anyway'). Manifests as spending to checking account balance, inability to save, and treating future self as a stranger.",
+      "example_episodes": [
+        "We have no savings but bought our kid a $500 toy for Christmas (Part 1)",
+        "I maxed out my credit cards on our 45k wedding",
+        "Shopping at Target is like visiting a casino to me",
+        "I'm almost 50 and have nothing to show for my life"
+      ],
+      "financial_impact": "Drives credit card debt accumulation, prevents emergency fund building, leads to retirement savings neglect, creates perpetual paycheck-to-paycheck existence"
+    },
+    {
+      "bias": "Anchoring Bias",
+      "frequency": "appeared in 130+ episodes",
+      "typical_manifestation": "Financial expectations and behaviors anchored to past circumstances - childhood scarcity, early-career income, parents' financial state, or arbitrary numbers. Struggling to update mental models when circumstances change dramatically.",
+      "example_episodes": [
+        "He earned $17k last month but it's not enough (Part 1)",
+        "We make $113,500. Why do we feel poor?",
+        "We're $350k in debt, have no savings. Will I have to work until we die?",
+        "I live in constant fear that our $425k income isn't enough"
+      ],
+      "financial_impact": "Spending calibrated to wrong reference points, inability to enjoy current abundance, failure to adjust lifestyle when income changes, persistent poverty mindset despite wealth"
+    },
+    {
+      "bias": "Status Quo Bias",
+      "frequency": "appeared in 130+ episodes",
+      "typical_manifestation": "Maintaining dysfunctional financial systems, relationships with money, or spending patterns simply because 'that's how we've always done it' - even when clearly not working. Change feels harder than continued suffering.",
+      "example_episodes": [
+        "She manages the money, I ignore it. What's the problem?",
+        "We've fought about money for 29 years. Is it time for divorce?",
+        "My wife is going to divorce me unless I can stop being so cheap",
+        "Was it a huge mistake to sell our house?"
+      ],
+      "financial_impact": "Years or decades of suboptimal financial arrangements, compounding losses from inaction, maintaining harmful patterns, perpetuates fee erosion from high-cost advisors"
+    },
+    {
+      "bias": "Optimism Bias / Planning Fallacy",
+      "frequency": "appeared in 120+ episodes",
+      "typical_manifestation": "Believing future income will solve current problems without behavior change. Consistently overestimating future income, family contributions, or ability to pay things off. Expecting best-case scenarios for budgets and projects. Using optimism to deflect concerns.",
+      "example_episodes": [
+        "We spend 154% of what we make but I refuse to get a salary job (Part 2)",
+        "We're $520k in debt and he hid it from me",
+        "We make $170k but spend like we make $450k",
+        "I work & watch my infant FT bc we can't afford childcare"
+      ],
+      "financial_impact": "Continued overspending based on imaginary future money, failure to make necessary changes, renovation budgets exceeded by 50-100%, deferred crises that compound"
+    },
+    {
+      "bias": "Loss Aversion",
+      "frequency": "appeared in 100+ episodes",
+      "typical_manifestation": "Fear of losing money or possessions overwhelms potential gains. Refusing to sell underwater assets, prioritizing debt elimination over investing even at low interest rates, treating spending as 'losing' money rather than value exchange. Physical symptoms when contemplating spending.",
+      "example_episodes": [
+        "We achieved FIRE with $4.3M. Why can't we enjoy it?",
+        "We're worth $5 million but my wife nearly canceled our trip to save $200",
+        "He's terrified of losing it all—so she's losing him",
+        "Our gas is about to get shut off but I refuse to sell any of my 7 cars"
+      ],
+      "financial_impact": "Over-paying mortgage instead of investing, holding depreciating assets, missing compound growth opportunities, inability to enjoy accumulated wealth, relationship damage from excessive frugality"
+    },
+    {
+      "bias": "Mental Accounting",
+      "frequency": "appeared in 90+ episodes",
+      "typical_manifestation": "Treating money differently based on arbitrary categories - 401k as 'monopoly money,' HELOC as 'not real debt,' business income as separate from personal, inheritance as 'play money,' investments as 'not real money.' Credit card rewards justify carrying balances.",
+      "example_episodes": [
+        "She inherited $171K but it's already gone",
+        "Why did we spend 40K on trips we can't afford?",
+        "Our couples therapist couldn't fix this. Please help.",
+        "I'm 8 months pregnant. He only wants to talk about how much the baby will cost"
+      ],
+      "financial_impact": "Suboptimal capital allocation, debt accumulation while having savings, missing fungibility of money, rapid depletion of windfalls, keeping debt while holding equivalent cash"
+    },
+    {
+      "bias": "Sunk Cost Fallacy",
+      "frequency": "appeared in 70+ episodes",
+      "typical_manifestation": "Continuing to invest in bad decisions because of prior investment - holding losing stocks, maintaining whole life insurance, keeping unused timeshares, continuing failing businesses, completing projects that should be abandoned.",
+      "example_episodes": [
+        "Our financial advisor almost cost us $800k. How do we fire them?",
+        "We have $30k of CC debt. Why did we buy a $10k timeshare? (Part 2)",
+        "I want to change... but can I keep the truck?",
+        "My wife won't admit her business is failing and we constantly argue about it"
+      ],
+      "financial_impact": "Throwing good money after bad, years of unnecessary fees, delayed recognition of mistakes, continued losses on depreciating assets"
+    },
+    {
+      "bias": "Social Comparison Bias",
+      "frequency": "appeared in 65+ episodes",
+      "typical_manifestation": "Calibrating spending and financial success to peer group rather than personal financial reality or goals. Feeling perpetually behind regardless of objective position. Keeping up with the Joneses. Wedding budgets set by friends' weddings.",
+      "example_episodes": [
+        "I don't trust him with spending: Do we have a future?",
+        "We make $113,500. Why do we feel poor?",
+        "I'm jealous when I see friends' vacations on Instagram",
+        "I maxed out my credit cards on our 45k wedding"
+      ],
+      "financial_impact": "Lifestyle inflation driven by social pressure, FOMO spending on travel, chronic dissatisfaction despite strong position, spending to project status"
+    },
+    {
+      "bias": "Authority Bias",
+      "frequency": "appeared in 50+ episodes",
+      "typical_manifestation": "Trusting financial 'experts' (financial advisors, realtors, insurance salespeople) without questioning their incentives. Maintaining bad advisors for decades. Dismissing partner's advice while immediately accepting identical advice from external 'expert.'",
+      "example_episodes": [
+        "Our financial advisor almost cost us $800k. How do we fire them?",
+        "He's terrified of losing it all—so she's losing him",
+        "We have $30k of CC debt. Why did we buy a $10k timeshare? (Part 2)",
+        "I'm 45 but my parents still control my money"
+      ],
+      "financial_impact": "Hundreds of thousands in unnecessary fees, unsuitable products purchased, poor advice followed without question, delays beneficial changes partner suggested"
+    },
+    {
+      "bias": "Learned Helplessness",
+      "frequency": "appeared in 55+ episodes",
+      "typical_manifestation": "Believing one cannot control financial outcomes, treating financial patterns as identity rather than changeable behavior. 'I've always been bad with money' or 'that's just how I am.' Treating 'bad with money' as fixed identity rather than learnable skill.",
+      "example_episodes": [
+        "He used to help me with debt—Now he's making it worse",
+        "I'm dumb with money and he's making me feel worse",
+        "She tells me that it's my fault we can't live the life we want to live",
+        "I hid thousands of dollars of credit card debt from my husband"
+      ],
+      "financial_impact": "Complete financial passivity, failure to attempt improvements, self-fulfilling prophecies of failure, career stagnation"
+    },
+    {
+      "bias": "Illusion of Control",
+      "frequency": "appeared in 50+ episodes",
+      "typical_manifestation": "Believing elaborate tracking systems, spreadsheets, or monitoring creates actual financial control when it provides only visibility. Users with the most elaborate tracking often have the worst outcomes because tracking has become a substitute for action.",
+      "example_episodes": [
+        "My husband is my 4th child - Will he ever help?",
+        "We bought our dream house. Now we're drowning.",
+        "We argue about money daily bc he can't stop talking about Ramit"
+      ],
+      "financial_impact": "Provides false sense of security while problems compound, substitutes tracking for necessary behavior change, enables continued dysfunction"
+    },
+    {
+      "bias": "Availability Heuristic",
+      "frequency": "appeared in 45+ episodes",
+      "typical_manifestation": "Financial decisions dominated by vivid memories of past trauma (foreclosure, market crash, parent's struggles) rather than systematic risk assessment. Over-weighting memorable negative events.",
+      "example_episodes": [
+        "We have a $2.3M net worth but we cut coupons",
+        "The world is going to end. So why bother investing?",
+        "What if we divorce and I end up homeless like my mom?"
+      ],
+      "financial_impact": "Under-investing due to crash memories, excessive emergency funds, inability to take appropriate risks"
+    }
+  ],
+  "emotional_trigger_map": [
+    {
+      "trigger": "Being asked to discuss or review finances",
+      "emotional_response": "Fear, overwhelm, shutdown, physical anxiety (chest tightness, difficulty breathing), shame",
+      "behavioral_result": "Avoidance, delegation to partner, stonewalling, giving one-word answers, leaving the room/conversation, tears, or angry deflection",
+      "prevalence": "extremely common - appeared in 130+ episodes"
+    },
+    {
+      "trigger": "Seeing account balances or debt totals",
+      "emotional_response": "Shame, guilt, panic, anger at self, disbelief",
+      "behavioral_result": "Stopping looking at accounts, removing automatic payments, increased hiding behavior, blaming partner, rationalization to dismiss",
+      "prevalence": "very common - appeared in 100+ episodes"
+    },
+    {
+      "trigger": "Partner questioning or tracking spending",
+      "emotional_response": "Shame, defensiveness, feeling controlled or infantilized, resentment, feeling judged or attacked",
+      "behavioral_result": "Secret spending increases, emotional withdrawal, defensive anger, giving up and becoming more passive, hiding purchases",
+      "prevalence": "very common - appeared in 100+ episodes"
+    },
+    {
+      "trigger": "Partner suggesting enjoyable experiences (dinner, trips, purchases)",
+      "emotional_response": "Automatic anxiety, 'we can't afford that' reflex, guilt",
+      "behavioral_result": "Reflexive 'no' response, filtering through financial lens before allowing enjoyment, dampening partner's enthusiasm",
+      "prevalence": "common - appeared in 75+ episodes"
+    },
+    {
+      "trigger": "Children or family members asking for money/things",
+      "emotional_response": "Guilt, desire to provide, fear of deprivation, memories of own childhood, cultural obligation",
+      "behavioral_result": "Inability to say no, overspending on children, enabling adult children, going into debt for family",
+      "prevalence": "common - appeared in 70+ episodes"
+    },
+    {
+      "trigger": "End of day exhaustion, boredom, loneliness, or stress",
+      "emotional_response": "Need for comfort, desire for control, temporary pleasure-seeking, feeling deserving of treats",
+      "behavioral_result": "Emotional/impulse spending (late-night online shopping, takeout, retail therapy), spending to self-soothe",
+      "prevalence": "common - appeared in 65+ episodes"
+    },
+    {
+      "trigger": "Comparing self to siblings, friends, or perceived peers",
+      "emotional_response": "Inadequacy, jealousy, shame, feeling 'behind', imposter syndrome",
+      "behavioral_result": "Lifestyle inflation to keep up, hiding financial struggles, not seeking help, resentment, spending to 'keep up'",
+      "prevalence": "common - appeared in 60+ episodes"
+    },
+    {
+      "trigger": "Receiving a windfall (bonus, tax refund, inheritance)",
+      "emotional_response": "Excitement, relief, 'reward' mentality, sense of 'fresh start'",
+      "behavioral_result": "Spending windfall on lifestyle rather than debt/savings, lifestyle inflation, treating as 'extra' or 'play' money, failure to change underlying behaviors",
+      "prevalence": "common - appeared in 55+ episodes"
+    },
+    {
+      "trigger": "Partner earning significantly more or less",
+      "emotional_response": "Shame, inadequacy, resentment, loss of identity, guilt, power imbalance anxiety",
+      "behavioral_result": "Withdrawal from financial decisions, overcompensating through control, hiding spending, feeling need to 'earn' spending rights",
+      "prevalence": "common - appeared in 60+ episodes"
+    },
+    {
+      "trigger": "Childhood financial memory surfacing",
+      "emotional_response": "Deep anxiety, sometimes physical symptoms (chest tightness, tears), fear",
+      "behavioral_result": "Reverting to childhood coping patterns (restriction, spending, avoidance) regardless of current circumstances",
+      "prevalence": "common - appeared in 60+ episodes"
+    },
+    {
+      "trigger": "Partner making unilateral financial decision",
+      "emotional_response": "Betrayal, resentment, loss of control, distrust, rage",
+      "behavioral_result": "Withdrawal from financial partnership, monitoring/surveillance behavior, increased secrecy, considering separation",
+      "prevalence": "common - appeared in 55+ episodes"
+    },
+    {
+      "trigger": "Contemplating retirement or long-term future",
+      "emotional_response": "Existential anxiety, overwhelm, disbelief in projections",
+      "behavioral_result": "Avoiding long-term planning, present-focused spending, treating future as 'not real'",
+      "prevalence": "common - appeared in 55+ episodes"
+    }
+  ],
+  "common_financial_missteps": [
+    {
+      "misstep": "Accumulating high-interest credit card debt while having cash/savings available",
+      "root_cause_pattern": "Mental accounting (treating savings as untouchable), emotional attachment to seeing money in savings, using credit as psychological buffer, lack of understanding of interest rate arbitrage",
+      "prevalence": "appeared in 75+ episodes",
+      "typical_profile": "People with scarcity mindset from childhood who feel safer seeing money in savings even while paying 25%+ interest on debt; savers who don't connect their various accounts"
+    },
+    {
+      "misstep": "Fixed costs creeping to 80-100%+ of income without awareness",
+      "root_cause_pattern": "Accumulated subscriptions, lifestyle upgrades, and 'necessary' expenses never reviewed in aggregate. Each decision seems small; total is crushing. Monthly payment reasoning.",
+      "prevalence": "appeared in 100+ episodes",
+      "typical_profile": "Often surprised when seeing the percentage. Includes people earning $150K-$300K+ feeling broke. Fixed costs locked in by car payments, housing, and debt service."
+    },
+    {
+      "misstep": "Debt consolidation without behavioral change",
+      "root_cause_pattern": "Treating symptoms (high balances) rather than causes (overspending behavior). Consolidation provides psychological relief that removes urgency to change. Fresh start mentality.",
+      "prevalence": "appeared in 65+ episodes",
+      "typical_profile": "Couple has consolidated debt before, often multiple times. Always believe 'this is the last time.' Resume spending on cleared cards immediately."
+    },
+    {
+      "misstep": "Buying house based on maximum approval rather than comfortable affordability",
+      "root_cause_pattern": "Social pressure ('that's what you're supposed to do'), authority bias (trusting lenders/realtors), optimism bias about future income, 'throwing money away on rent' logic",
+      "prevalence": "appeared in 55+ episodes",
+      "typical_profile": "First-time homebuyers in late 20s/early 30s, couples who rushed due to market FOMO, people following conventional wisdom without analysis, focus only on mortgage payment vs. rent"
+    },
+    {
+      "misstep": "Zero or near-zero emergency fund despite high income",
+      "root_cause_pattern": "Spending to balance combined with optimism bias; money spent before it can be saved; lifestyle inflation absorbing all income; treating credit cards as emergency fund",
+      "prevalence": "appeared in 85+ episodes",
+      "typical_profile": "Households earning $100K-$300K+ who live paycheck-to-paycheck through lifestyle inflation and present bias; no systematic 'pay yourself first' approach"
+    },
+    {
+      "misstep": "Not knowing combined household income or net worth",
+      "root_cause_pattern": "Financial avoidance/delegation, separate finances without shared visibility, only viewing money monthly rather than annually, one partner 'handles money'",
+      "prevalence": "appeared in 80+ episodes",
+      "typical_profile": "Couples where one partner manages everything, people who only look at checking account balance, those avoiding the big picture"
+    },
+    {
+      "misstep": "Purchasing vehicles worth 30-50% of annual income",
+      "root_cause_pattern": "Monthly payment affordability illusion combined with status seeking and dealer manipulation of loan terms; identity attachment to vehicles",
+      "prevalence": "appeared in 50+ episodes",
+      "typical_profile": "Income $80K-$150K, buys $35K-$55K vehicle, often with cascading costs (gas, insurance, maintenance) not factored in"
+    },
+    {
+      "misstep": "Never investing despite adequate income because of fear or paralysis",
+      "root_cause_pattern": "Fear that investing equals gambling (often from childhood messaging), analysis paralysis about which approach, complete avoidance of financial engagement",
+      "prevalence": "appeared in 65+ episodes",
+      "typical_profile": "Income $100K+, may have $50K-$200K sitting in savings accounts earning nothing, often late 30s to 50s when cost of delay compounds"
+    },
+    {
+      "misstep": "Paying AUM fees (1%+) to financial advisors without understanding cost",
+      "root_cause_pattern": "Authority bias, percentage framing minimizing absolute cost, not understanding compound effect of fees, family loyalty to inherited advisors",
+      "prevalence": "appeared in 35+ episodes",
+      "typical_profile": "High earners who delegated investment decisions, long-term relationship with advisor (10-25 years), paying $400K+ in lifetime costs without realizing"
+    },
+    {
+      "misstep": "Hiding debt from partner for extended periods",
+      "root_cause_pattern": "Initial shame compounds over time; waiting for 'right moment' that never comes; fear of partner's reaction; hoping to fix it alone",
+      "prevalence": "appeared in 45+ episodes",
+      "typical_profile": "Could be anyone; hidden amounts range from $10K to $450K; duration ranges from months to years"
+    }
+  ],
+  "money_script_archetypes": [
+    {
+      "archetype": "The Scarcity Survivor",
+      "core_beliefs": [
+        "Money can disappear at any moment regardless of how much I have",
+        "There is never enough - I must always be vigilant",
+        "Saving is the only path to safety",
+        "Spending is dangerous and irresponsible",
+        "I must prepare for the worst",
+        "No amount will ever be enough"
+      ],
+      "behavioral_signatures": [
+        "Compulsive saving even when inappropriate",
+        "Physical anxiety when spending (chest tightness, panic)",
+        "Unable to enjoy purchases or experiences",
+        "Constant tracking and monitoring",
+        "Moving goalposts on 'enough' numbers",
+        "Hoarding behavior extending to free items despite wealth"
+      ],
+      "prevalence": "appeared in approximately 85 of 208 episodes",
+      "typical_demographics": "People who experienced childhood poverty, parental job loss, or immigrant family struggles; grandchildren of Depression-era survivors; first-generation wealth builders; can persist regardless of current wealth level"
+    },
+    {
+      "archetype": "The Avoidant Delegator",
+      "core_beliefs": [
+        "I'm not good with money/numbers - it's just who I am",
+        "Someone else should handle finances",
+        "Money is too complicated/stressful for me",
+        "If I don't look at it, I don't have to deal with it",
+        "My partner is better at this than me"
+      ],
+      "behavioral_signatures": [
+        "Complete delegation of financial management to partner",
+        "Never looking at accounts despite having access",
+        "Not knowing basic facts (income, debt, net worth)",
+        "Using 'I'm not a numbers person' as identity",
+        "Shutdown when financial topics arise",
+        "Experiencing relief rather than anxiety from not knowing"
+      ],
+      "prevalence": "appeared in approximately 100 of 208 episodes",
+      "typical_demographics": "Often partnered with a Controller archetype; may have been shielded from money in childhood; sometimes tied to past financial trauma or shame; any gender though cultural expectations may play a role"
+    },
+    {
+      "archetype": "The Controller",
+      "core_beliefs": [
+        "I can't trust anyone else with money",
+        "If I don't manage every detail, things will fall apart",
+        "Tracking and monitoring equals being responsible",
+        "I need to protect my family from financial disaster",
+        "Worrying about money is how I show I care",
+        "If I'm not in control, things will fall apart"
+      ],
+      "behavioral_signatures": [
+        "Obsessive tracking and monitoring",
+        "Surveillance of partner's spending",
+        "Unable to delegate any financial tasks",
+        "Requiring permission/approval for partner's spending",
+        "Creating complex systems only they understand",
+        "Catastrophizing about financial scenarios"
+      ],
+      "prevalence": "appeared in approximately 75 of 208 episodes",
+      "typical_demographics": "Often from backgrounds of financial instability or where they witnessed chaos; partner often an Avoider; frequently exhausted and resentful; may have anxiety tendencies that attach to money"
+    },
+    {
+      "archetype": "The Compensatory Spender / Deprived Compensator",
+      "core_beliefs": [
+        "Nice things prove I've made it",
+        "I was denied things growing up, so I deserve them now",
+        "Spending now because I might not have it tomorrow",
+        "Money is meant to be enjoyed, not hoarded",
+        "If I have it, I should spend it",
+        "Saying no to myself/my kids recreates trauma"
+      ],
+      "behavioral_signatures": [
+        "Spending to checking account balance",
+        "Premium versions of everything",
+        "Rapid depletion of windfalls",
+        "Shopping as emotional regulation",
+        "Inability to save despite high income",
+        "Accumulating excessive quantities of items"
+      ],
+      "prevalence": "appeared in approximately 65 of 208 episodes",
+      "typical_demographics": "People who grew up poor and now earn well; those who experienced deprivation as children; survivors of difficult childhoods who use purchases as self-soothing"
+    },
+    {
+      "archetype": "The Eternal Optimist / Dreamer",
+      "core_beliefs": [
+        "The next opportunity will change everything",
+        "Things always work out for me",
+        "I can always earn more money",
+        "Hope is a financial strategy",
+        "Why plan when life is unpredictable?",
+        "Future income will solve current problems"
+      ],
+      "behavioral_signatures": [
+        "Spending based on anticipated future income",
+        "Serial entrepreneurship or get-rich-quick attempts",
+        "Using optimism to deflect concerns",
+        "Never creating concrete plans",
+        "Treating windfalls as normal income",
+        "Vague reassurance without knowledge"
+      ],
+      "prevalence": "appeared in approximately 55 of 208 episodes",
+      "typical_demographics": "Entrepreneurs, creatives, and salespeople with variable income who've had past successes; people who've survived previous financial crises"
+    },
+    {
+      "archetype": "The Guilty Provider",
+      "core_beliefs": [
+        "My worth as a partner/parent is tied to my ability to provide",
+        "I should be able to afford things for my family",
+        "Asking for help is weakness/failure",
+        "The man should handle money",
+        "Not being able to pay means I've failed as a person"
+      ],
+      "behavioral_signatures": [
+        "Paying for everything even when unsustainable",
+        "Taking secret loans rather than admitting inability",
+        "Refusing to let partner contribute despite strain",
+        "Tying self-worth to income level",
+        "Shame and withdrawal when financial position revealed",
+        "Overworking to compensate"
+      ],
+      "prevalence": "appeared in approximately 55 of 208 episodes",
+      "typical_demographics": "More common in men, particularly from traditional backgrounds; intensifies during career setbacks or when partner out-earns"
+    },
+    {
+      "archetype": "The Self-Denier",
+      "core_beliefs": [
+        "I don't deserve to spend on myself",
+        "Frugality is a virtue that defines my worth",
+        "Spending on wants is wasteful and irresponsible",
+        "Personal spending should come last",
+        "Other people's needs are more important than mine"
+      ],
+      "behavioral_signatures": [
+        "Freely spending on others but not self",
+        "Wearing worn-out items when able to replace",
+        "Guilt about any personal purchase",
+        "Unable to use allocated 'fun money'",
+        "Self-deprivation as control mechanism",
+        "Waiting until things are broken before replacing"
+      ],
+      "prevalence": "appeared in approximately 45 of 208 episodes",
+      "typical_demographics": "Mothers and caregivers primarily; those from backgrounds where self-sacrifice was modeled; people with low self-worth connecting spending to deserving"
+    },
+    {
+      "archetype": "The Wealth Denier",
+      "core_beliefs": [
+        "Rich people are bad/different from me",
+        "I'm not really wealthy - that's for other people",
+        "Acknowledging wealth makes me a bad person",
+        "I don't deserve this money",
+        "Real wealth means never worrying, and I still worry"
+      ],
+      "behavioral_signatures": [
+        "Unable to say 'I am rich' despite objective wealth",
+        "Continuing frugal behaviors that no longer make sense",
+        "Minimizing financial position in conversations",
+        "Refusing to upgrade lifestyle despite capacity",
+        "Maintaining identity tied to pre-wealth self"
+      ],
+      "prevalence": "appeared in approximately 40 of 208 episodes",
+      "typical_demographics": "First-generation wealth builders; those who accumulated gradually over decades; often from working-class or immigrant backgrounds"
+    },
+    {
+      "archetype": "The Dutiful Child / Guilty Giver",
+      "core_beliefs": [
+        "Children are obligated to financially support their parents",
+        "Saying no to family financial requests makes you a bad person",
+        "Family should always help family",
+        "Setting financial boundaries means abandoning family",
+        "I can't say no to people I love"
+      ],
+      "behavioral_signatures": [
+        "Complying with family requests while internally disagreeing",
+        "Expressing resentment after compliance rather than before",
+        "Prioritizing others' wants over own retirement",
+        "Difficulty articulating boundaries",
+        "Using money to maintain relationships"
+      ],
+      "prevalence": "appeared in approximately 35 of 208 episodes",
+      "typical_demographics": "First-generation immigrants or children of immigrants; cultures with strong filial piety; often the child who has 'made it' economically"
+    }
+  ],
+  "relationship_money_archetypes": [
+    {
+      "archetype": "The Controller and The Avoider",
+      "description": "One partner manages all finances with tight control (spreadsheets, monitoring, worry) while the other completely disengages. The Controller feels burdened and alone with financial responsibility. The Avoider feels judged, parented, and excluded. Each role reinforces the other - the more one controls, the more the other avoids.",
+      "prevalence": "most common pattern - appeared in approximately 120 of 208 episodes",
+      "conflict_points": [
+        "Controller feels alone and resentful of carrying full burden",
+        "Avoider feels excluded and treated like a child",
+        "Controller's standards can never be met",
+        "Avoider would be helpless if Controller died/left",
+        "Small purchases become control battlegrounds",
+        "Avoider's attempts to engage are dismissed as incompetent"
+      ],
+      "resolution_patterns": [
+        "Creating simplified dashboard for avoider partner to engage without overwhelm",
+        "Assigning specific financial domains to Avoider (just groceries, just one account)",
+        "Regular money meetings with structured agendas",
+        "Controller practicing letting go and accepting different approaches",
+        "Both acknowledging the dynamic explicitly"
+      ]
+    },
+    {
+      "archetype": "The Pursuer and The Withdrawer",
+      "description": "One partner initiates all money conversations out of anxiety while the other shuts down, retreats, deflects, or stonewalls. The more the pursuer pushes, the more the withdrawer retreats. Arguments escalate rather than resolve. Neither gets what they need - the pursuer wants partnership, the withdrawer wants peace.",
+      "prevalence": "very common - appeared in approximately 90 of 208 episodes",
+      "conflict_points": [
+        "Conversations about money always end in conflict or silence",
+        "Important decisions never get made",
+        "Pursuer labeled as 'nagging' or anxious",
+        "Withdrawer labeled as 'uncaring' or avoidant",
+        "Both feel unheard and frustrated",
+        "Pursuer follows withdrawer to continue conversation"
+      ],
+      "resolution_patterns": [
+        "Scheduled money dates removing surprise element",
+        "Time-limited conversations with agreed endpoints",
+        "Starting with dreams/vision rather than problems/numbers",
+        "Withdrawer committing to specific small actions",
+        "Pursuer giving space and celebrating small wins",
+        "Written communication for complex topics"
+      ]
+    },
+    {
+      "archetype": "The Spender and The Saver",
+      "description": "One partner naturally tends toward spending and enjoyment while the other naturally tends toward saving and security. Each views the other's approach as problematic - the Spender sees the Saver as restrictive and joyless, the Saver sees the Spender as irresponsible. Without resolution, the saver becomes increasingly restrictive and the spender becomes secretive.",
+      "prevalence": "common - appeared in approximately 70 of 208 episodes",
+      "conflict_points": [
+        "Every purchase becomes a negotiation or argument",
+        "Neither feels understood or validated",
+        "Separate 'secret' spending emerges",
+        "Different visions of what money is 'for'",
+        "Children get mixed messages about money",
+        "Saver becomes 'dream crusher'"
+      ],
+      "resolution_patterns": [
+        "Creating guilt-free spending categories for both",
+        "Agreeing on shared savings goals that provide security",
+        "Recognizing both approaches have value",
+        "Appreciating what the other provides (joy vs. security)",
+        "Explicit thresholds for when to discuss purchases",
+        "Building shared rich life vision"
+      ]
+    },
+    {
+      "archetype": "The Higher Earner and The Lower Earner / The Provider and The Recipient",
+      "description": "Significant income disparity creates spoken or unspoken power dynamics. The higher earner may feel entitled to more decision-making authority or resentful of carrying burden. The lower earner may feel guilty, inadequate, defensive, or like a dependent asking for handouts.",
+      "prevalence": "common - appeared in approximately 70 of 208 episodes",
+      "conflict_points": [
+        "Proportional vs. equal expense splitting debates",
+        "Higher earner's purchases scrutinized differently",
+        "Lower earner feels they can't spend freely or have equal voice",
+        "Resentment about who 'provides' more",
+        "Income used as leverage in arguments",
+        "Non-earning spouse feeling money isn't 'theirs'"
+      ],
+      "resolution_patterns": [
+        "Viewing household income as 'our money' not 'my/your money'",
+        "Proportional contributions based on income ratios",
+        "Equal access to guilt-free spending regardless of income",
+        "Explicitly valuing non-financial contributions",
+        "Joint decisions on major purchases regardless of who earns more"
+      ]
+    },
+    {
+      "archetype": "The Secret Keeper and The Discoverer",
+      "description": "One partner hides significant financial information (debt, accounts, loans, spending) from the other, who eventually discovers it through third parties. Discovery creates relationship trauma comparable to romantic infidelity. Trust is shattered and the relationship shifts to hypervigilance and defensiveness.",
+      "prevalence": "appeared in approximately 45 of 208 episodes",
+      "conflict_points": [
+        "Deep betrayal of trust when secret emerges",
+        "Discoverer becomes hypervigilant, monitoring closely",
+        "Secret Keeper feels constantly suspected even after disclosure",
+        "Every financial discussion colored by past deception",
+        "Pattern often repeats because underlying drivers aren't addressed",
+        "Major life milestones derailed by discovery"
+      ],
+      "resolution_patterns": [
+        "Full transparent disclosure of all financial information",
+        "Time-limited period of increased accountability/visibility",
+        "Understanding why secret-keeping happened (usually shame-driven)",
+        "Professional support to rebuild trust",
+        "Creating systems that make secrets unnecessary",
+        "Addressing shame and identity issues, not just practical budgeting"
+      ]
+    },
+    {
+      "archetype": "The Mutual Enablers / The Bickerers",
+      "description": "Both partners encourage each other's spending, creating a closed loop where neither provides accountability. One suggests, the other agrees. Post-purchase guilt is soothed by partner. Both use the other's spending to justify their own. Alternatively, both engage in repetitive, circular arguments that provide emotional release without resolution.",
+      "prevalence": "appeared in approximately 40 of 208 episodes",
+      "conflict_points": [
+        "Crisis arrives and both blame the other",
+        "Same argument has happened hundreds of times",
+        "Both can predict exactly how conversations will go",
+        "Underlying issues never addressed",
+        "Exhaustion and resignation set in",
+        "One partner tries to change, other continues enabling"
+      ],
+      "resolution_patterns": [
+        "Both acknowledging their part in the dynamic",
+        "Creating external accountability (automated systems, advisor)",
+        "Pausing before purchase: 'Is this in our plan?'",
+        "Celebrating restraint and savings rather than purchases",
+        "Shared rich life vision that makes spending conscious",
+        "Working with professional facilitator to break pattern"
+      ]
+    }
+  ],
+  "product_opportunity_areas": [
+    {
+      "opportunity": "Partner Financial Engagement Mode for Avoiders",
+      "behavioral_basis": "Financial avoidance through delegation pattern where one partner has access but never engages; Controller & Avoider dynamic",
+      "user_need": "When my partner shows me our finances, I want to understand the big picture quickly, so I can participate without feeling overwhelmed or stupid",
+      "episodes_supporting": [
+        "He's so afraid of money he can't log into his own bank account (Part 1)",
+        "She manages the money, I ignore it. What's the problem?",
+        "I feel like the parent in our marriage. And I hate it.",
+        "My husband is my 4th child - Will he ever help?",
+        "We have $500k in debt. Can I retire early? (Part 1)"
+      ],
+      "design_considerations": "Avoid overwhelming with data - show 3-5 key metrics maximum. Use plain language, not financial jargon. Celebrate small engagement wins. Make it feel like catching up with a friend, not studying for an exam. Consider push summaries that don't require logging in. Different views for different engagement levels (CFO view vs. summary view). Must not enable surveillance or recreate control dynamics."
+    },
+    {
+      "opportunity": "Fixed Cost Health Score with Automatic Alerts",
+      "behavioral_basis": "Fixed costs consuming 70-150% of income without awareness until crisis; lifestyle inflation without awareness",
+      "user_need": "When my fixed costs are getting dangerous, I want to know before I'm in crisis, so I can make adjustments while I still have options",
+      "episodes_supporting": [
+        "Episode 100: Celebration - Top 5 Can't-Miss Moments",
+        "We spend 154% of what we make but I refuse to get a salary job (Part 2)",
+        "We make $113,500. Why do we feel poor?",
+        "We spend 113% of what we make but can't do anything to fix it"
+      ],
+      "design_considerations": "Show percentage prominently with clear color-coding (green/yellow/red at 50-60%/60-70%/70%+ thresholds). Explain why 50-60% is the target. Break down where the money goes. Alert when approaching danger zone. Project future trajectory if rent increase or rate change is coming. Include subscription detection and aggregation. Show trend over time."
+    },
+    {
+      "opportunity": "Automated Guilt-Free Spending Budgets",
+      "behavioral_basis": "Permission-seeking behavior; guilt about spending despite budget room; wealth accumulation without enjoyment; Parent-Child dynamic",
+      "user_need": "When I want to buy something for myself, I want to know instantly if it's okay without asking my partner, so I can enjoy the purchase without guilt or conflict",
+      "episodes_supporting": [
+        "We achieved FIRE with $4.3M. Why can't we enjoy it?",
+        "We're worth $1.25M so why is he afraid to get a $15 gym membership",
+        "My husband gives me an allowance. I feel like a child.",
+        "Her socks have holes but she's too cheap to buy new ones"
+      ],
+      "design_considerations": "Must be truly automatic - not requiring manual tracking or partner approval. Show remaining balance prominently before purchase. Celebrate when it's used, not just when it's saved. Equal allocations regardless of income is crucial for relationship equity. Auto-funded from each paycheck. Roll-over options. Must feel like 'real' money, not an allowance. 'Permission slip' framing that says 'this is already decided - enjoy it.'"
+    },
+    {
+      "opportunity": "Debt Payoff Monitoring with Re-accumulation Detection",
+      "behavioral_basis": "Cyclical debt payoff and re-accumulation pattern; consolidation treated as solution",
+      "user_need": "After I pay off my debt, I want to be alerted if I start accumulating again, so I can catch the pattern before I'm back where I started",
+      "episodes_supporting": [
+        "She has 7k in cc debt just 3 months after I paid it off for her - Part 1",
+        "We took a loan to pay off our credit cards and maxed them out again",
+        "We're in credit card debt again. Will this ever stop?",
+        "We make $300k but spend like we make $1M"
+      ],
+      "design_considerations": "Celebrate payoff milestones meaningfully. Monitor credit utilization post-payoff. Alert within 30 days if balances start climbing. Show pattern visualization ('You've paid off and re-accumulated 3 times'). Suggest behavior changes, not just awareness. Prevent false fresh starts by keeping consolidated debt visually connected to original amounts. Show 'this purchase moved freedom day by X days.'"
+    },
+    {
+      "opportunity": "Guided Couples Money Meeting Facilitator",
+      "behavioral_basis": "Inability to have productive money conversations; chaser-avoider dynamic; same argument hundreds of times",
+      "user_need": "When we need to talk about money, I want a structured way to do it that doesn't end in fighting, so we can actually make progress and feel like partners",
+      "episodes_supporting": [
+        "My boyfriend doesn't care about money. Will I ever feel secure?",
+        "We make $226K but our kids think we're broke",
+        "My wife won't admit her business is failing and we constantly argue about it",
+        "He earned $17k last month but it's not enough (Part 1)"
+      ],
+      "design_considerations": "Pre-built agendas starting with appreciation/wins before problems. Pre-populated talking points based on that month's data. Timed sections to prevent spiraling. Decision logging to prevent rehashing. Reminder sent to both partners with preparation prompts. Prompt for positive closing statements. Calendar integration for scheduling. Monthly is enough - daily/weekly creates fatigue."
+    },
+    {
+      "opportunity": "True Cost of Ownership Calculator",
+      "behavioral_basis": "Monthly payment affordability illusion; phantom cost blindness; underestimating true costs of homes, cars, pets",
+      "user_need": "Before I commit to a major expense, I want to see the real all-in cost over time, so I can make a decision based on reality not estimates or monthly payments",
+      "episodes_supporting": [
+        "I want to change... but can I keep the truck?",
+        "Our housing expense unexpectedly went up $2K when we bought our first home",
+        "We make almost $300k per year but we can't afford our mortgage",
+        "We're drowning in debt but I drive a BMW"
+      ],
+      "design_considerations": "Include maintenance, insurance, gas, property taxes, HOA, repairs in projections. Show total cost over loan term, not just monthly payment. Trigger before/during shopping process, not after decision. Auto-detect cascading costs. Show impact on fixed costs percentage. Compare to income percentages and benchmarks. Frame as enabling better decisions, not blocking purchases."
+    },
+    {
+      "opportunity": "Net Worth in Context Visualization",
+      "behavioral_basis": "Wealth blindness; agonizing over purchases that are decimal rounding errors; inability to connect position to spending capacity",
+      "user_need": "When I'm considering a purchase or feeling anxious, I want to instantly understand how it relates to my actual financial picture, so I can make decisions appropriate to my circumstances",
+      "episodes_supporting": [
+        "We're worth $5 million but my wife nearly canceled our trip to save $200",
+        "What if we divorce and I end up homeless like my mom?",
+        "I paid off $50,000 of debt but I still feel guilty buying toothpaste",
+        "We're worth $5.7 million but we're arguing over the price of chocolates"
+      ],
+      "design_considerations": "Show purchases as percentage of net worth or monthly income. Frame in terms of 'months of expenses' this represents. Include passive income/investment returns comparison ('Your portfolio earned more than this purchase today'). Show net worth relative to retirement needs and age-based benchmarks. Contextualize against peers (percentile). Tone must be empowering, not judgmental."
+    },
+    {
+      "opportunity": "Windfall Allocation Wizard",
+      "behavioral_basis": "Windfalls spent reactively; mental accounting treating windfall as 'extra' money; rapid depletion of inheritances and bonuses",
+      "user_need": "When I receive a bonus or windfall, I want a pre-made allocation plan, so I'm intentional rather than watching it disappear",
+      "episodes_supporting": [
+        "She inherited $171K but it's already gone",
+        "We're in credit card debt again. Will this ever stop?",
+        "We have $100k in debt. Will we ever enjoy life? (Part 1)"
+      ],
+      "design_considerations": "Prompt allocation BEFORE money is available for spending. Allow pre-commitment before windfall arrives. Pre-set allocation rules users create when calm (e.g., '50% to debt, 30% to investments, 20% to guilt-free'). Show compound impact of investing portion vs. spending. Small celebration of windfall before directing to allocation. Automatically route money to designated buckets."
+    },
+    {
+      "opportunity": "Rich Life Vision Builder",
+      "behavioral_basis": "No shared financial vision; saving without purpose; fighting over purchases because no framework for decisions",
+      "user_need": "As a couple, we want to define what our ideal life looks like, so we have a shared vision that helps us know when to spend and when to save",
+      "episodes_supporting": [
+        "Money is overwhelming so we find instant gratification elsewhere",
+        "I don't care about what he wants, I just want to win the argument",
+        "We achieved FIRE with $4.3M. Why can't we enjoy it?",
+        "Trust in the universe and it (or my partner) will provide"
+      ],
+      "design_considerations": "Start with dreams before numbers. Allow individual input before sharing/comparing. Connect vision to specific savings goals and timelines. Make it visual and emotionally resonant, not just a spreadsheet. Revisit periodically. Celebrate milestones along the way. Connect daily spending choices to goal progress."
+    },
+    {
+      "opportunity": "Emergency Fund Runway Calculator",
+      "behavioral_basis": "Zero emergency fund despite high income; no visibility into how long savings would last; treating credit cards as emergency fund",
+      "user_need": "When I worry about what-if scenarios, I want to know exactly how many months my family could survive, so I can either feel secure or prioritize building that cushion",
+      "episodes_supporting": [
+        "We make $170k but spend like we make $450k",
+        "We bought our dream house. Then he lost his job.",
+        "My fiancé has no savings at 43 — Should we get married?",
+        "My wife is spending too much money"
+      ],
+      "design_considerations": "Calculate months of coverage based on actual fixed costs, not arbitrary multipliers. Factor in number of dependents, income sources, and job stability. Show in concrete terms ('2 weeks' vs '6 months'). Alert when below recommended threshold. Separate from other savings buckets with distinct purpose. Show 'If partner lost job, you have X months.' Visual indicator showing danger/caution/healthy zones."
+    },
+    {
+      "opportunity": "Fee and Interest Cost Visualizer",
+      "behavioral_basis": "Not understanding true cost of financial products (AUM fees, credit card interest); authority bias toward advisors",
+      "user_need": "When I have ongoing fees or interest charges, I want to see what they will cost me over my lifetime, so I can decide if they're worth it",
+      "episodes_supporting": [
+        "Our financial advisor almost cost us $800k. How do we fire them?",
+        "We're $520k in debt and he hid it from me",
+        "I'm 45 but my parents still control my money"
+      ],
+      "design_considerations": "Show fees in absolute dollars, not just percentages. Project compound impact over 10, 20, 30 years. Compare to low-cost alternatives. Include all fees (not just management - also expense ratios). Make the alternative action easy. Don't be preachy - show facts and let user decide."
+    },
+    {
+      "opportunity": "Income Change Adaptation Assistant",
+      "behavioral_basis": "Lifestyle inflation when income rises; failure to adjust when income drops; income-identity lag",
+      "user_need": "When my income changes significantly, I want guidance on adjusting my spending and saving, so I don't accidentally inflate lifestyle or fail to cut back",
+      "episodes_supporting": [
+        "He hid $77k in CC debt from me but can't tell me what he bought",
+        "I carry the baby, the bills, and the stress",
+        "I save while she spends on vacations: Is this fair?"
+      ],
+      "design_considerations": "Automatic detection of significant income changes. For raises: suggest allocation rules (50% to savings, 30% to lifestyle, 20% to fun). For drops: model impact and suggest specific cuts by category. Track adjustment period to ensure changes stick. Variable income mode with income smoothing recommendations. Show 'if nothing changes' projection."
+    }
+  ],
+  "jobs_to_be_done": [
+    {
+      "job": "When I feel anxious about money, I want to see a simple summary that tells me if I'm actually okay, so I can either relax or take appropriate action",
+      "frequency": "extremely common - drives daily behavior for many users",
+      "current_workarounds": "Checking bank apps multiple times daily, creating elaborate spreadsheets, asking partner for reassurance, avoiding looking entirely",
+      "emotional_dimension": "Anxiety seeking relief, need for control, desire for peace of mind; checking provides temporary relief but doesn't resolve underlying fear"
+    },
+    {
+      "job": "When my partner and I need to make a financial decision together, I want a structured way to have the conversation, so we can actually reach agreement without fighting",
+      "frequency": "should be weekly/monthly but often only happens during crisis",
+      "current_workarounds": "Avoiding conversations entirely, one partner making unilateral decisions, same argument happening repeatedly, bringing in third party",
+      "emotional_dimension": "Frustration, loneliness, resentment at partner, desire for teamwork and partnership"
+    },
+    {
+      "job": "When I want to buy something for myself, I want to know it's already been accounted for in our plan, so I can enjoy it without guilt or needing to justify it to my partner",
+      "frequency": "multiple times per week for most users",
+      "current_workarounds": "Asking partner permission for every purchase, using separate 'fun money' accounts, buying and hiding it, not buying anything discretionary",
+      "emotional_dimension": "Guilt, desire for autonomy, fear of judgment, need for independence and trust"
+    },
+    {
+      "job": "When I'm in debt, I want to see a clear path to being debt-free with a specific date, so I can believe it's possible and stay motivated",
+      "frequency": "persistent concern for those with debt",
+      "current_workarounds": "Paying minimum payments without timeline, ignoring the total, magical thinking about windfalls, consolidation without behavior change",
+      "emotional_dimension": "Hopelessness, shame, feeling trapped; desire for light at end of tunnel and proof that effort matters"
+    },
+    {
+      "job": "When I earn significantly more or less than my partner, I want us to split expenses in a way that feels fair to both, so neither of us feels resentful or strained",
+      "frequency": "ongoing for couples with income disparity",
+      "current_workarounds": "Defaulting to 50-50 regardless of income, one partner covering everything, accumulating hidden resentment",
+      "emotional_dimension": "Resentment, inadequacy, desire for equity, power dynamics affecting entire relationship"
+    },
+    {
+      "job": "When I receive unexpected money (bonus, gift, tax refund), I want us to decide together what to do with it before it disappears, so it actually makes an impact",
+      "frequency": "several times per year",
+      "current_workarounds": "Money absorbs into general spending, arguments about allocation, one partner deciding unilaterally, it sits untouched",
+      "emotional_dimension": "Excitement mixed with anxiety, opportunity for partnership, fear of conflict or wasting opportunity"
+    },
+    {
+      "job": "When I'm worried about retirement, I want to see if I'm actually on track and what 'on track' even means for my goals, so I can either relax or know exactly what to change",
+      "frequency": "persistent concern, especially for savers and those approaching retirement",
+      "current_workarounds": "Reading financial blogs, asking advisors, using arbitrary benchmarks, continuing to save more regardless of progress",
+      "emotional_dimension": "Existential anxiety, fear of future, desire for certainty, difficulty trusting projections"
+    },
+    {
+      "job": "When I don't understand our finances, I want to learn without feeling stupid or judged, so I can participate as an equal partner",
+      "frequency": "ongoing need for avoider partners",
+      "current_workarounds": "Continuing to delegate to partner, reading books that feel overwhelming, asking partner to explain (can feel condescending)",
+      "emotional_dimension": "Shame, inadequacy, desire for competence, fear of looking stupid"
+    },
+    {
+      "job": "When I've accumulated debt I'm ashamed of, I want a way to address it without destroying trust in my relationship, so I can fix the problem and move forward",
+      "frequency": "appeared in 45+ episodes",
+      "current_workarounds": "Hiding and hoping to pay it off secretly, confessing only when discovered, having parents pay it off",
+      "emotional_dimension": "Overwhelming shame, fear of partner's reaction, desire to be seen as competent, hope it will resolve itself"
+    },
+    {
+      "job": "When my family expects financial support I don't want to give, I want language and frameworks for setting boundaries, so I can honor my values without being seen as abandoning them",
+      "frequency": "recurring for those with cultural obligations",
+      "current_workarounds": "Complying against own judgment, avoiding family, letting spouse take blame, building resentment in silence",
+      "emotional_dimension": "Cultural shame, fear of judgment, desire to be generous on own terms, conflict between family loyalty and financial security"
+    }
+  ],
+  "key_quotes": [
+    {
+      "quote": "She's more in tune with our finances than I am. She pays more attention. She does the day-to-day stuff. Whatever bills come in, she's already working all the different accounts. So I full-heartedly just go with what she says.",
+      "episode": "He's so afraid of money he can't log into his own bank account (Part 1)",
+      "context": "Ron explaining why he doesn't engage with finances, demonstrating complete delegation to partner",
+      "theme": "Financial Avoidance Through Delegation"
+    },
+    {
+      "quote": "I've been using the 'I'm not good with math and money' to remove myself from the responsibilities of saving and spending money for both of us.",
+      "episode": "If he doesn't stop supporting our 31-year-old son, we won't be able to retire",
+      "context": "Janis admitting how she's used self-deprecation to justify complete financial avoidance for decades",
+      "theme": "Financial Avoidance Through Delegation"
+    },
+    {
+      "quote": "Can I take the kids to McDonald's? And he'll just send $20 or something... And he can say yes or no. Sometimes he'll say no.",
+      "episode": "I shouldn't have to ask for $20 to get McDonald's for the kids",
+      "context": "Doni describing the permission-seeking dynamic around routine household purchases",
+      "theme": "Parent-Child Financial Dynamic"
+    },
+    {
+      "quote": "You paid off $130,000 of credit card debt six months ago, and now you have $50,000 of credit card debt just six months later?",
+      "episode": "Episode 100: Celebration - Top 5 Can't-Miss Moments",
+      "context": "Ramit's disbelief at the speed of debt re-accumulation after payoff",
+      "theme": "Cyclical Debt Accumulation"
+    },
+    {
+      "quote": "Generally, I prefer to see 50 to 60%... you two are not in that rare of a situation. So with 98, what is the implication?",
+      "episode": "Episode 100: Celebration - Top 5 Can't-Miss Moments",
+      "context": "Ramit revealing that a couple's fixed costs are consuming nearly all their income",
+      "theme": "Fixed Costs Consuming Unsustainable Percentage"
+    },
+    {
+      "quote": "I felt panicky. I really felt in my chest. Not so much my head, in my chest, like I'm having a hard time breathing. This is really difficult to talk about spending lot of money.",
+      "episode": "We achieved FIRE with $4.3M. Why can't we enjoy it?",
+      "context": "Carl describing physical anxiety symptoms when contemplating spending despite $4.3M net worth",
+      "theme": "Wealth Accumulation Without Enjoyment"
+    },
+    {
+      "quote": "I am a grandchild of the Depression, and you did not waste anything back then because you didn't have anything.",
+      "episode": "We achieved FIRE with $4.3M. Why can't we enjoy it?",
+      "context": "Carl connecting his current extreme frugality to intergenerational money trauma",
+      "theme": "Childhood Money Trauma"
+    },
+    {
+      "quote": "We've been in this cycle of conversation. We do it every few months. We have this cyclical conversation. We've got to change. We've got to figure out our budget.",
+      "episode": "We make $113,500. Why do we feel poor?",
+      "context": "Bebe describing years of talking about change without actually changing",
+      "theme": "Inability to Have Productive Money Conversations"
+    },
+    {
+      "quote": "How do you both say it all the time and then you keep buying all this stuff on Amazon and Target? Great question. I don't have an answer for you.",
+      "episode": "We spend 113% of what we make but can't do anything to fix it",
+      "context": "Couple acknowledging awareness-action gap - they know the problem but can't change behavior",
+      "theme": "Awareness-Action Gap"
+    },
+    {
+      "quote": "There's just not enough. There's just never going to be enough. And as soon as you have some, something's going to happen. And then it's all going to be gone again.",
+      "episode": "I'm afraid he'll leave if I don't stop stressing about the budget (Part 1)",
+      "context": "Sandra describing her fundamental belief about money despite having over $1M in assets",
+      "theme": "Perpetual Scarcity Mindset"
+    },
+    {
+      "quote": "It's like parent-child. I hate it... I don't think that's a healthy relationship for partners. It puts me in a position to have to feel like I'm the boss.",
+      "episode": "I feel like the parent in our marriage. And I hate it.",
+      "context": "Nicole describing the dynamic where she manages everything while Matt avoids money entirely",
+      "theme": "Parent-Child Financial Dynamic"
+    },
+    {
+      "quote": "You make $135,000 a year and you're interrogating each other about gas station snacks.",
+      "episode": "I don't care about what he wants, I just want to win the argument",
+      "context": "Ramit highlighting the absurdity of couples fighting over trivial amounts",
+      "theme": "Fighting Over Small Amounts"
+    },
+    {
+      "quote": "Without a shared vision, you know what happens? Couples bicker over 10-dollar purchases.",
+      "episode": "I don't care about what he wants, I just want to win the argument",
+      "context": "Ramit explaining why couples fight over small amounts",
+      "theme": "No Shared Financial Vision"
+    },
+    {
+      "quote": "I feel like I'm in a casino. Like I'm in a casino. I have no idea of what time is around me.",
+      "episode": "Shopping at Target is like visiting a casino to me",
+      "context": "Lindsey describing her dissociative state while shopping at Target",
+      "theme": "Emotional Spending"
+    },
+    {
+      "quote": "I've worked so hard to have what I got, and I don't want to lose it. I grew up not having anything, and it just beats me up getting this far.",
+      "episode": "Our gas is about to get shut off but I refuse to sell any of my 7 cars",
+      "context": "Peter explaining why he won't sell vehicles despite utilities being shut off",
+      "theme": "Identity-Based Spending"
+    },
+    {
+      "quote": "This is tough to admit, but let's be honest. I hide purchases from her, and it's for the sole purpose that I don't really have to discuss the purchase with her.",
+      "episode": "He hides purchases from me...and I let him",
+      "context": "Jeff admitting to opening secret credit lines to avoid financial conversations",
+      "theme": "Secret Spending and Financial Infidelity"
+    },
+    {
+      "quote": "Taking out a personal loan is not paying off debt. It's actually just taking out more debt... You should actually be dreading that.",
+      "episode": "We're in credit card debt again. Will this ever stop?",
+      "context": "Ramit reframing debt consolidation from 'fresh start' to new debt",
+      "theme": "Debt Consolidation Trap"
+    },
+    {
+      "quote": "You're netting 80,000 a month and you're questioning my Audible $12 subscription every day?",
+      "episode": "Episode 100: Celebration - Top 5 Can't-Miss Moments",
+      "context": "Michelle's frustration at Charles's extreme frugality despite massive income",
+      "theme": "Scarcity Mindset Despite Abundance"
+    },
+    {
+      "quote": "Probably a thousand.",
+      "episode": "My wife won't admit her business is failing and we constantly argue about it",
+      "context": "Olivia estimating how many times they've had the same argument",
+      "theme": "Destructive Communication Patterns"
+    },
+    {
+      "quote": "I would look at my credit card statement, and I would say, well, I've already got this much, so I might as well just keep on going... there's nothing that I can do that's going to make this better, so why bother.",
+      "episode": "I hid thousands of dollars of credit card debt from my husband",
+      "context": "Jordan describing the avoidance spiral that led to accumulated debt",
+      "theme": "Avoidance Escalation Spiral"
+    },
+    {
+      "quote": "At any given time, someone can be like, give me $10,000 or give me $100, and that doesn't feel good.",
+      "episode": "My parents keep expecting us to pay for them",
+      "context": "Barry describing the stress of reactive family financial requests with no predetermined boundaries",
+      "theme": "Financial Enabling of Family"
+    },
+    {
+      "quote": "Do you two know that you're rich? No. No.",
+      "episode": "We make $500k. Why are we carrying a balance on our credit cards?",
+      "context": "Couple earning $500K+ with substantial assets unable to acknowledge their wealth",
+      "theme": "Wealth Blindness"
+    },
+    {
+      "quote": "We stopped dreaming. You can't dream at 113%. You just can't.",
+      "episode": "We saved for retirement but have no money to spend NOW (Part 1)",
+      "context": "Michelle describing how high fixed costs have eliminated their ability to envision a rich life",
+      "theme": "Fixed Costs Eliminating Dreams"
+    },
+    {
+      "quote": "I've tried different hammers on the same nail, and I wasn't getting through... I tried this version of Google spreadsheet, then you tried Microsoft Excel, and then some investment chart. Nothing has worked.",
+      "episode": "My wife is spending too much money",
+      "context": "Andres recognizing that his data-driven approach to changing Natalia's behavior has consistently failed",
+      "theme": "Data Bombardment as Failed Persuasion"
+    }
+  ]
+}

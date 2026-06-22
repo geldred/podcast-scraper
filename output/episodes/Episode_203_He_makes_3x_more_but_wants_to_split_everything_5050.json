@@ -1,0 +1,192 @@
+{
+  "episode_title": "He makes 3x more but wants to split everything 50-50",
+  "people": {
+    "names": [
+      "Katie",
+      "Robin",
+      "Ramit Sethi"
+    ],
+    "context": "Engaged couple living together for 10 months in NYC. Katie is 28, a nurse making $75k/year. Robin is 35-36, works in finance making $250k/year. Combined income ~$325-386k. Planning wedding in 6 months. Katie has history of credit card debt; Robin has accumulated significant assets (~$700k net worth). Katie planning to attend CRNA program (3 years, no income) which would eventually triple her salary."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Katie defers to Robin on financial decisions, shrinking back in conversations and letting him 'take over' rather than asserting her perspective",
+      "evidence": "I don't know how to speak up for myself. I think I just shrink back. And so I give the power to him, and I want him to say it. I want him to be the one to suggest I'll take this because I can afford it.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Spend-then-confess cycle",
+      "description": "Katie makes purchases she can't afford, hides them, then eventually confesses when stress becomes overwhelming",
+      "evidence": "I booked this trip and I spent $3,000 that I did not have immediately. And I had a plan... I was planning on having it completely paid off before he ever knew about it.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Interrogation-style financial oversight",
+      "description": "Robin questions Katie's spending decisions and requires justification for purchases, creating a parent-child dynamic",
+      "evidence": "If we come to some compromise and say it's 1,000 a month... tell me how exactly that will alleviate finance for you. Where does that extra money go to then?",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Over-optimization at expense of relationship",
+      "description": "Robin prioritizes investment returns over quality of life and partner's wellbeing, calculating opportunity cost of small purchases",
+      "evidence": "I talk about with her that $200 for the facial could have been $1,000 if invested.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Reactive spending as autonomy assertion",
+      "description": "When feeling controlled, Katie makes purchases secretly as a way to reclaim autonomy",
+      "evidence": "I went ahead and booked the appointment and I went and I got the facial and it was $200... I feel like I have to justify what I do with my money constantly.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "People-pleasing financial overextension",
+      "description": "Katie overspends on gifts and experiences for others beyond her means to please them",
+      "evidence": "I knew that was what he wanted to do for his birthday, and so the only way I knew how to make it happen was to take on that stress.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Robin struggles to shift from individual to joint financial thinking despite recognizing the need, citing 20 years of habits",
+      "evidence": "It's just from 16 to 36, doing things one way is so hard to unravel that."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Couple anchored to 50-50 split from early dating despite massive income disparity making it completely inequitable",
+      "evidence": "Starting out with just being 50-50 on everything and then as we have grown together, we haven't really changed our financial dynamic all that much."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Robin fears potential divorce loss more than he values current relationship investment",
+      "evidence": "If things for some reason grew sour, that's a biggie for me... I'd be devastated about it, a, that I'm getting a divorce, and b, that my money's going away."
+    },
+    {
+      "bias": "Optimism bias / Planning fallacy",
+      "manifestation": "Katie believed she could work extra shifts to pay off vacation debt before Robin found out, underestimating risk of disruption",
+      "evidence": "I knew exactly how many shifts I needed to work to pay it off... And then I got sick and I didn't get to work all those shifts."
+    },
+    {
+      "bias": "Fundamental attribution error",
+      "manifestation": "Robin attributes Katie's financial struggles to her behavior rather than systemic inequity in their split",
+      "evidence": "Every time I have brought it up... it's always, how can you spend your money different? Or what can you cut back on? Instead of what can we do together."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around spending",
+      "description": "Katie feels guilty about any personal spending, leading to secrecy, which creates more shame when discovered",
+      "trigger": "Any discretionary purchase that Robin might question or disapprove of"
+    },
+    {
+      "dynamic": "Protective silence to avoid conflict",
+      "description": "Katie withholds her true feelings to protect Robin's feelings, which prevents authentic communication",
+      "trigger": "Any situation where expressing her needs might make Robin feel criticized or guilty"
+    },
+    {
+      "dynamic": "Financial anxiety despite high income",
+      "description": "Katie experiences paycheck-to-paycheck stress despite household income of $325k+ due to inequitable split",
+      "trigger": "Monthly bills, any unexpected expense, or desire to make discretionary purchases"
+    },
+    {
+      "dynamic": "Guilt-driven generosity resistance",
+      "description": "Robin feels guilty when confronted about inequity but struggles to translate guilt into action",
+      "trigger": "Direct confrontation about the unfairness of their financial arrangement"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Booking $3,000+ ski trip without having the money",
+      "root_cause": "People-pleasing behavior combined with magical thinking about ability to earn it back through extra shifts",
+      "evidence": "I booked this trip and I spent $3,000 that I did not have immediately... And then I got sick and I didn't get to work all those shifts and I carried a balance on my credit card."
+    },
+    {
+      "misstep": "Maintaining 50-50 expense split with 4:1 income ratio",
+      "root_cause": "Status quo bias, avoidance of difficult conversations, and Robin's unconscious selfishness",
+      "evidence": "Her fixed costs are 118%... she's literally spending more than she makes every single month just on fixed costs."
+    },
+    {
+      "misstep": "Secret spending followed by lying",
+      "root_cause": "Lack of guilt-free spending allocation and feeling need to justify every purchase",
+      "evidence": "He texted me while I was in the middle of the facial... And I was like, 'Just running errands, that's all.'"
+    },
+    {
+      "misstep": "Over-investing at expense of current quality of life",
+      "root_cause": "Robin's optimization mindset and fear-driven approach to future security",
+      "evidence": "Robin invests $8,044/month post-tax while Katie invests $200, and Katie has 95% fixed costs"
+    }
+  ],
+  "money_scripts": [
+    "I don't deserve to spend money on myself",
+    "I have to justify every purchase",
+    "Money should be optimized, not enjoyed",
+    "My financial worth determines my relationship worth",
+    "Asking for help is a burden on others",
+    "Every dollar not invested is a dollar wasted",
+    "Men should be financially dominant",
+    "Every little girl dreams of a big wedding (gendered spending beliefs)",
+    "Being frugal is virtuous even when it causes suffering",
+    "I need to protect my partner from my financial reality"
+  ],
+  "relationship_dynamics": [
+    "Parent-child dynamic where higher earner interrogates lower earner's spending",
+    "Secret spending as a form of rebellion against financial control",
+    "One partner controls financial decisions while other avoids engagement",
+    "Protective silence - withholding true feelings to avoid hurting partner",
+    "Mutual love coexisting with dysfunctional money communication",
+    "Income disparity creating power imbalance in the relationship",
+    "Location tracking creating surveillance dynamic around spending",
+    "Micro-jabs disguised as jokes undermining partner's spending choices"
+  ],
+  "breakthroughs_or_insights": [
+    "Katie recognizing she gives away power through her language and positioning",
+    "Robin acknowledging his narrow-mindedness and lack of generosity explicitly",
+    "Both realizing that $386k income means they shouldn't be stressed about small expenses",
+    "Robin seeing the $17M projection and realizing $200 facials are meaningless in context",
+    "Katie understanding that being a financial partner isn't about earning equal money",
+    "Robin recognizing his 'I vs we' mindset needs fundamental change",
+    "Both agreeing that asking permission for every purchase is unsustainable",
+    "Katie connecting her people-pleasing to financial overextension"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No visibility into proportional contribution when incomes differ significantly",
+      "product_implication": "Calculator showing each partner's contribution as percentage of their income, not absolute dollars"
+    },
+    {
+      "signal": "No allocated guilt-free spending that doesn't require permission",
+      "product_implication": "Automatic monthly transfer to individual 'no questions asked' spending accounts with clear boundaries"
+    },
+    {
+      "signal": "Fixed costs percentage not visible, leading to underwater situations going unnoticed",
+      "product_implication": "Dashboard showing each partner's fixed costs as percentage of their take-home, with alerts when exceeding thresholds"
+    },
+    {
+      "signal": "Confusion about actual spending categories (wedding savings counted as monthly expense)",
+      "product_implication": "Clear separation of one-time savings goals vs recurring monthly expenses in budgeting interface"
+    },
+    {
+      "signal": "No shared visibility into long-term investment trajectory as a couple",
+      "product_implication": "Joint retirement/investment projection tool showing combined future wealth and impact of different scenarios"
+    },
+    {
+      "signal": "Secret spending due to fear of judgment",
+      "product_implication": "Individual spending privacy controls within joint accounts - some purchases visible, some private within agreed limits"
+    },
+    {
+      "signal": "No framework for discussing proportional splits when income differs",
+      "product_implication": "Guided setup wizard for couples that calculates fair proportional splits based on income ratios"
+    },
+    {
+      "signal": "Difficulty having productive money conversations",
+      "product_implication": "Structured money meeting templates with prompts and pre-populated numbers to discuss"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_203_He_makes_3x_more_but_wants_to_split_everything_5050.txt",
+    "input_tokens": 23638,
+    "output_tokens": 2742,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

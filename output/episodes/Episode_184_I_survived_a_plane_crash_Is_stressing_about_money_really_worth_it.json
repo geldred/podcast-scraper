@@ -1,0 +1,196 @@
+{
+  "episode_title": "I survived a plane crash. Is stressing about money really worth it?",
+  "people": {
+    "names": [
+      "Ryan",
+      "Chloe",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, together 12 years, two children (5-year-old and a baby). Ryan is 38, Air Force pilot approaching military retirement. Chloe is 33, economist working in actuarial department. Combined income ~$379,000/year, net worth ~$2 million with $1.8M in investments. Ryan survived a plane crash two years ago. Core issue: Ryan's inability to spend money despite significant wealth, causing relationship strain."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Compulsive financial monitoring as anxiety management",
+      "description": "Daily checking of investment accounts and questioning every purchase, framed as 'making sure the card wasn't stolen' but actually driven by financial anxiety",
+      "evidence": "\"Every day.\" [on how often he logs into accounts] and \"$200 at Walmart? What'd you get?\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Phantom guilt-free spending",
+      "description": "Allocating money for guilt-free spending on paper but not actually spending it, then sweeping excess into investments at year-end",
+      "evidence": "\"At the end of the year, usually what we do is the savings has grown over a certain amount... it goes and gets invested, which ends up usually being about another 30 to 40,000 a year.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Needs-vs-wants gatekeeping",
+      "description": "Reflexively questioning purchases by framing everything beyond basic survival as unnecessary wants",
+      "evidence": "\"A need is the basic needs– food, water, shelter. And anything past that is an expanse want.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Using personal account as spending defense mechanism",
+      "description": "Wife routes discretionary purchases through 'no-questions-asked' account specifically to avoid interrogation, not for personal enjoyment",
+      "evidence": "\"I use my no-questions-asked money as a way of getting out of a conversation about needs versus wants. I use it all the time.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Post-trauma spending surge followed by regression",
+      "description": "After surviving plane crash, briefly embraced spending (wanted fancy car, Disneyland) but reverted to restrictive patterns within 1-2 months",
+      "evidence": "\"He was gung-ho for a period of probably a month, maybe two months. And then I think slowly over time that part of Ryan fell back away, and he defaulted back to his old method.\"",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Catastrophic contingency planning",
+      "description": "Mentally preparing for multiple worst-case scenarios despite strong financial position",
+      "evidence": "\"What if you don't get promoted again? What if you lose your job? What if I can't find a career? What if my pension doesn't cover what we need it to cover?\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Intergenerational transmission of money anxiety",
+      "description": "Five-year-old son has learned to question mother's purchases by observing father's behavior",
+      "evidence": "\"He literally sends our 5-year-old to say, 'Mom, what did you order?'\" and \"He's very well learned that from me.\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Despite $2M net worth and strong income, Ryan focuses obsessively on potential future income loss from military retirement rather than current abundance",
+      "evidence": "\"If I don't get a career that makes the same income level where we're at, then we can't live at the same style.\""
+    },
+    {
+      "bias": "Anchoring to childhood scarcity",
+      "manifestation": "Ryan's financial decisions anchored to grandparents' poverty (no running water until age 7) despite being upper-middle class and now wealthy",
+      "evidence": "\"Your mom grew up poor. She became upper middle class... but she retained some of the same mentalities as not having running water. Passed that on to you.\""
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Ryan interprets in-laws' normal real estate leverage maneuver as evidence of financial irresponsibility, even after learning the facts",
+      "evidence": "\"Is that going to change the way that you think, Ryan, about this family history?\" \"No.\" \"The facts have changed, but my feelings have not.\""
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "After life-changing plane crash and explicit desire to change, defaulted back to previous restrictive spending patterns",
+      "evidence": "\"After the crash, he somewhat abandoned, if you will, the hobby of general aviation, and I think has replaced it with pool maintenance and investment maintenance.\""
+    },
+    {
+      "bias": "Present bias (inverted)",
+      "manifestation": "Extreme future orientation that sacrifices present enjoyment - the opposite of typical present bias, creating its own dysfunction",
+      "evidence": "\"I don't want to be 65 years old and we're sitting on $15 million. At that time I'm not going to spend, because I'm going to be the same exact way.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Guilt-driven spending paralysis",
+      "description": "Religious upbringing created association between material wants and moral failure, making spending feel like sin",
+      "trigger": "Any purchase beyond basic needs, especially items bought for personal enjoyment"
+    },
+    {
+      "dynamic": "Defensive spending justification",
+      "description": "Wife immediately enters defense mode when questioned about purchases, creating adversarial dynamic around money",
+      "trigger": "Ryan asking about any purchase, packages arriving at home"
+    },
+    {
+      "dynamic": "Fear-based financial identity",
+      "description": "Ryan identifies as the 'realistic' one who prevents disaster, making worry central to his self-concept as provider",
+      "trigger": "Any discussion of spending, life transitions, or uncertainty"
+    },
+    {
+      "dynamic": "Grief over glimpsed potential",
+      "description": "Chloe experienced hope when Ryan temporarily embraced spending post-crash, then mourned its loss",
+      "trigger": "\"I saw glimpses of who Ryan could be when it came to finances, and then it was slowly getting stripped away.\""
+    },
+    {
+      "dynamic": "Shame around not providing 'enough'",
+      "description": "Early in relationship, Ryan felt inadequate comparing his military income to Chloe's wealthy family lifestyle",
+      "trigger": "Visiting in-laws' home: \"I don't think I can make this happen.\""
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Under-investing in relationship maintenance despite having ample resources",
+      "root_cause": "Framing all non-essential spending as waste, inability to see date nights and self-care as investments in marriage",
+      "evidence": "\"I don't remember the last time we went out on a date night.\" despite $4,000/month allocated for guilt-free spending"
+    },
+    {
+      "misstep": "Hiring cheap childcare instead of trusted care, preventing time together",
+      "root_cause": "Frugality override on emotionally important decisions",
+      "evidence": "\"We tended to be frugal with hiring young high school, college girls, and I think we just need to be willing to really hire a professional.\""
+    },
+    {
+      "misstep": "Wife not spending any guilt-free money on herself",
+      "root_cause": "Internalized message that personal wants are selfish, exacerbated by partner's questioning culture",
+      "evidence": "\"I don't spend my no-questions-asked money usually on anything for myself. It's usually things for the kids.\""
+    }
+  ],
+  "money_scripts": [
+    "Wants are morally inferior to needs",
+    "Saving money is virtuous; spending is wasteful",
+    "Financial security requires constant vigilance and worry",
+    "If you want something nice, you have to work for it yourself",
+    "Material purchases won't make you happy anyway",
+    "You can never have enough saved to feel truly safe",
+    "I need to earn the right to spend through suffering",
+    "Spending on yourself is selfish when you could be saving",
+    "Quality time can't be bought (contradicted by actions showing it can)"
+  ],
+  "relationship_dynamics": [
+    "Husband as financial gatekeeper, wife as 'dreamer' who needs reining in",
+    "Purchase interrogation creating need for wife to hide or justify spending",
+    "Equal earners but unequal spending authority in practice",
+    "Wife uses separate account as shield against judgment rather than for personal enjoyment",
+    "Gendered framing: husband is 'logical/realistic,' wife is 'emotional/dreamy'",
+    "Child being socialized into father's anxiety patterns",
+    "Wife acts as validator for husband's financial decisions (amplifying good news about investments)"
+  ],
+  "breakthroughs_or_insights": [
+    "Ryan acknowledging 'it has nothing to do with numbers' - understanding his issue is psychological not financial",
+    "Ryan explicitly stating he doesn't want to end up like his parents with $10M+ and no joy",
+    "Recognition that 5-year-old is learning unhealthy money interrogation patterns",
+    "Chloe realizing they've been 'cheap' not 'frugal' on childcare - a category error",
+    "Ryan connecting his behavior to mother's poverty despite his upper-middle-class upbringing",
+    "Reframe of spending as 'buying quality time' giving Ryan permission framework",
+    "Understanding that $4,318 guilt-free allocation being only 25% spent explains relationship neglect",
+    "Chloe's insight: 'We absolutely have not been investing in ourselves'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Users allocate guilt-free spending but don't actually spend it, creating false picture of financial behavior",
+      "product_implication": "Track actual spending vs. budgeted in 'fun money' categories with gentle nudges when consistently underspending"
+    },
+    {
+      "signal": "One partner monitors accounts obsessively, creating interrogation dynamic",
+      "product_implication": "Shared visibility dashboard that shows both partners the same view, reducing need for one to 'check up' on other"
+    },
+    {
+      "signal": "Couples need framework to discuss and align on what spending is 'worth it'",
+      "product_implication": "Rich Life vision-setting tool that helps couples define and track spending in personally meaningful categories"
+    },
+    {
+      "signal": "High earners lack spending skills - they know how to save but not how to spend meaningfully",
+      "product_implication": "Spending suggestions based on stated values and goals, not just budget limits"
+    },
+    {
+      "signal": "Users want to buy experiences and time-saving services but don't know where to start",
+      "product_implication": "Curated marketplace or suggestions for time-saving services (house cleaners, childcare) based on income level and life stage"
+    },
+    {
+      "signal": "Retirement transition creates anxiety spike even for financially secure users",
+      "product_implication": "Career transition planning tools showing multiple income scenarios and their impact on lifestyle"
+    },
+    {
+      "signal": "Money swept to investments at year-end should have been spent on Rich Life",
+      "product_implication": "End-of-period prompts: 'You have $X unspent in guilt-free budget. Here are ideas that match your Rich Life goals.'"
+    },
+    {
+      "signal": "Users need help distinguishing between cheap and frugal decisions",
+      "product_implication": "Decision support that flags when frugality in certain categories (childcare, relationship maintenance) may be counterproductive"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_184_I_survived_a_plane_crash_Is_stressing_about_money_really_worth_it.txt",
+    "input_tokens": 24129,
+    "output_tokens": 3031,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

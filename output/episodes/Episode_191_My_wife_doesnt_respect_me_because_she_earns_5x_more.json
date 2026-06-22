@@ -1,0 +1,183 @@
+{
+  "episode_title": "My wife doesn't respect me because she earns 5x more",
+  "people": {
+    "names": [
+      "Dillon",
+      "Carrie",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Dillon (30) is a PhD student earning $40K stipend, Carrie (29) works in tech earning ~$197K. Combined household income $237K, net worth $426K. Core tension: income disparity causing respect issues and Carrie's anxiety preventing them from enjoying their wealth."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Compulsive financial monitoring as anxiety management",
+      "description": "Daily checking of financial accounts as a ritual to manage underlying anxiety, creating illusion of control",
+      "evidence": "I'm definitely the check the Monarch app, see what's what every day. I manage it more, setting up like our bill payment, credit card payments, making sure that there's enough money where it needs to be.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Moving goalposts on financial targets",
+      "description": "Continuously raising the bar for what constitutes 'enough' money, ensuring the target is never reached",
+      "evidence": "I think something like 5 million in retirement, but I've also definitely done those retirement calculators and been like, hmm, now I can only feel comfortable if it's seven.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-deprivation as virtue signaling",
+      "description": "Denying oneself pleasurable spending as a way to feel morally superior or responsible",
+      "evidence": "It was $48 for a 45-minute class. I'm like, 'Well, that's ridiculous.' But at the same time, I know that could be possible and could be comfortable from a financial standpoint if I chose that.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Belittling partner to externalize financial anxiety",
+      "description": "Using put-downs related to earning power to deflect personal anxiety about being the primary earner",
+      "evidence": "I have said that I'm the breadwinner and he's my housewife.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Decision paralysis through catastrophizing",
+      "description": "Citing worst-case scenarios to avoid making spending decisions, even for planned purchases",
+      "evidence": "When we talk about doing something that is relatively affordable, given how much money we have, like going to Japan, it's like yes and then no and then yes and then no because she's constantly worrying about the future.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Disengagement from finances by lower earner",
+      "description": "Partner who earns less withdraws from financial management, citing feeling relaxed but actually avoiding conflict",
+      "evidence": "I don't like thinking about money, but I feel confident that I know how to think about money.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring on checking account balance",
+      "manifestation": "Entire emotional relationship with money determined by a single, fluctuating number rather than full financial picture",
+      "evidence": "At the end of the day in my bank account is like, I don't know, $6,500 a month. So to me, I make $6,500 a month."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Fear of potential future losses (job loss, car breakdown) overrides enjoyment of current abundance",
+      "evidence": "She's like, 'I could lose my job, so we need essentially this gigantic emergency fund.'"
+    },
+    {
+      "bias": "Present bias (inverted)",
+      "manifestation": "Over-weighting future financial security at the expense of present quality of life and relationship health",
+      "evidence": "How do I choose Japan over fully doing my 401K?"
+    },
+    {
+      "bias": "Scarcity mindset despite abundance",
+      "manifestation": "Perceiving financial constraints that don't exist, operating as if income is $50K when it's $237K",
+      "evidence": "The way that you're talking about money, it's like the two of you make 50k a year combined."
+    },
+    {
+      "bias": "Availability heuristic",
+      "manifestation": "Childhood experiences with financial stress remain more mentally accessible than current financial reality",
+      "evidence": "As a kid, there were a few times that she borrowed money from me to be able to pay some bills. I definitely think I learned from that."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame transfer through income disparity",
+      "description": "Higher earner's anxiety about carrying financial burden manifests as shaming lower-earning partner",
+      "trigger": "Discussions about household expenses or shared goals when Carrie feels pressure as primary earner"
+    },
+    {
+      "dynamic": "Pre-emptive guilt about future motherhood",
+      "description": "Feeling guilty about spending on self because money could theoretically go toward unborn child",
+      "trigger": "Any personal spending consideration, like Pilates classes"
+    },
+    {
+      "dynamic": "Identity fusion with financial vigilance",
+      "description": "Worrying about money has become core identity - feeling unprepared or irresponsible without constant worry",
+      "trigger": "Any suggestion to relax about finances"
+    },
+    {
+      "dynamic": "Burden and resentment cycle",
+      "description": "Dillon feels like a burden for doing PhD; Carrie feels unsupported; both build resentment",
+      "trigger": "Financial planning conversations or discussions about contributions"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Four years of planning a trip to Japan without booking it",
+      "root_cause": "Anxiety-driven decision paralysis and inability to feel 'ready' to spend on experiences",
+      "evidence": "We've had this goal for probably four years now... it's like yes and then no and then yes and then no."
+    },
+    {
+      "misstep": "Over-investing at 28% while guilt-free spending only 11%",
+      "root_cause": "Treating investment maximization as the only valid financial goal, ignoring present quality of life",
+      "evidence": "If I go to Pilates, that's $100 a month. I can invest that now... have seven times that when I retire."
+    },
+    {
+      "misstep": "Inadequate emergency fund relative to aggressive investing",
+      "root_cause": "Prioritizing long-term compound growth over liquidity, despite claiming to worry about emergencies",
+      "evidence": "Your fixed cost being $5,000 a month, you have roughly four months of an emergency fund."
+    }
+  ],
+  "money_scripts": [
+    "More money invested is always better, there's no upper limit",
+    "Spending on myself means I'm being a bad future parent",
+    "I could lose everything at any moment",
+    "The person who earns more has more say and respect",
+    "Worrying about money equals being responsible",
+    "I don't deserve nice things until I've saved 'enough'",
+    "If you earn less, you should compensate with housework",
+    "Having a lot of money is greedy and selfish"
+  ],
+  "relationship_dynamics": [
+    "Higher earner uses income disparity as weapon during conflicts",
+    "Lower earner internalizes blame for partner's anxiety",
+    "50-50 split mentality persists despite vastly different incomes",
+    "Financial decisions made unilaterally rather than collaboratively",
+    "Partner's career choice (PhD) treated as burden rather than joint investment",
+    "Lack of expressed gratitude for financial contributions",
+    "Kids as conditional milestone requiring 'fixing' relationship first"
+  ],
+  "breakthroughs_or_insights": [
+    "Carrie connecting her behavior to her father's child support battles - recognizing she's repeating patterns",
+    "Realizing that calling Dillon 'housewife' would be unacceptable if genders were reversed",
+    "Carrie admitting she wouldn't know what feeling relaxed about money looks like",
+    "Seeing compound interest calculator show $7.7M-$14.1M made 'enough' concept concrete",
+    "Recognition that they'll have more money than they can psychologically spend if habits don't change",
+    "Carrie stating 'That's too much. That's more than we need' when seeing projections",
+    "Understanding that Japan trip is microcosm of larger inability to enjoy wealth"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User anchors emotional state to checking account balance only",
+      "product_implication": "Dashboard that prominently shows total financial picture (net worth, investment growth trajectory) not just checking balance"
+    },
+    {
+      "signal": "Compulsive daily account checking as anxiety ritual",
+      "product_implication": "Configurable check-in frequency with 'financial health summary' that reduces need for constant monitoring"
+    },
+    {
+      "signal": "No visibility into whether they're on track for retirement goals",
+      "product_implication": "Retirement projection calculator that shows 'you're already on track' status clearly, with what-if scenarios for reduced contributions"
+    },
+    {
+      "signal": "Difficulty transitioning from 50-50 to proportional expense splitting",
+      "product_implication": "Household expense splitting calculator that suggests fair proportional splits based on income ratios"
+    },
+    {
+      "signal": "Savings goals exist but feel disconnected from actual experiences",
+      "product_implication": "Goal visualization that shows progress toward specific experiences (Japan trip) with countdown and booking prompts"
+    },
+    {
+      "signal": "Over-investing relative to guilt-free spending with no awareness",
+      "product_implication": "Balance indicator showing spending-to-investing ratio with nudges when guilt-free spending falls below healthy threshold"
+    },
+    {
+      "signal": "No shared vision for what money is for beyond accumulation",
+      "product_implication": "Rich Life vision builder - guided exercise for couples to define and prioritize what they want money to enable"
+    },
+    {
+      "signal": "Emergency fund anxiety despite having investments",
+      "product_implication": "Emergency fund adequacy indicator that factors in total liquid and semi-liquid assets, not just savings account"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_191_My_wife_doesnt_respect_me_because_she_earns_5x_more.txt",
+    "input_tokens": 25681,
+    "output_tokens": 2588,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

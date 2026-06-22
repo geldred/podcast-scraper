@@ -1,0 +1,214 @@
+{
+  "episode_title": "Our gas is about to get shut off but I refuse to sell any of my 7 cars",
+  "people": {
+    "names": [
+      "Peter",
+      "Megan",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, ages 36-37, together 20 years (10 dating, 10 married), no children. Combined income ~$113k but in severe financial distress with shut-off notices, wage garnishment, and $40k credit card debt. Peter works union job ($83k) plus side hustle mechanic shop; Megan works retail at Petco for 17 years ($31k)."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Megan has never managed money independently, relying first on her father then on Peter to handle all financial matters",
+      "evidence": "When did you manage your own money, Megan? 'I don't think I ever did. Not that I can recall.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Dissociation through distraction",
+      "description": "Using games, hobbies, and purchases as escape mechanisms to avoid confronting financial reality",
+      "evidence": "I felt like Megan was more focused on the games on her phone than the actual numbers... 'The games are my outlet on life, and it helps me calm down, relax.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Hustle as sole financial strategy",
+      "description": "Peter relies exclusively on working harder/longer rather than strategic financial decisions to solve money problems",
+      "evidence": "None of that would ever happen. I refuse to let that happen. And it's just me hustling and putting in more hours and doing everything possible to change things around.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Selective hearing and shutdown response",
+      "description": "When financial conversations become repetitive or stressful, Megan mentally disengages and blocks out information",
+      "evidence": "I listen, but I don't listen at the same time, where it's become a repetitive conversation... I guess I just block it out, like, hey, if I don't hear it, it doesn't exist.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Identity-based asset protection",
+      "description": "Peter refuses to consider selling vehicles because they represent his identity, accomplishments, and escape from poverty",
+      "evidence": "I've worked so hard to have what I got, and I don't want to lose it. I grew up not having anything, and it just beats me up getting this far.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Magical thinking about financial luck",
+      "description": "Couple relies on unexpected windfalls or 'luck' rather than planning to solve financial problems",
+      "evidence": "We've been pretty lucky with stuff... Every time something goes wrong, all of a sudden something works out for us.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Comfort zone paralysis",
+      "description": "Both partners prioritize maintaining comfort over making necessary changes despite dire circumstances",
+      "evidence": "I don't want to change. I'm stuck in my ways... It's unfortunate, but I am.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Megan refuses to leave her $31k/year job after 17 years despite financial crisis because change feels too risky",
+      "evidence": "I'm afraid of going someplace new and having to start over again, possibly have a lower pay than what I have now because of minimum wage. It scares me to go to another job."
+    },
+    {
+      "bias": "Endowment effect",
+      "manifestation": "Peter dramatically overvalues his vehicles because he owns them, unable to consider selling despite their cost to his marriage and health",
+      "evidence": "I couldn't sell my vehicles. It's not fair... It would kill me."
+    },
+    {
+      "bias": "Optimism bias / Magical thinking",
+      "manifestation": "Both believe things will 'hopefully work out' without concrete plans or actions",
+      "evidence": "And hopefully it all works out... I just assumed it was all sunshine and rainbows and everything works out."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Immediate comfort (keeping job, keeping cars) prioritized over future financial security",
+      "evidence": "Because it's a nice job... It's comfortable."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Both significantly underestimated their household income, anchored to outdated mental figures",
+      "evidence": "Did you know that you make $113,000? 'I honestly thought I was under, I thought we were about 80,000.'"
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Peter frames selling vehicles as catastrophic loss rather than rational financial decision",
+      "evidence": "It feels like I got to start all over though, sell everything..."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral leading to withdrawal",
+      "description": "Megan responds to financial stress by calling herself 'worthless' or 'a moron' and shutting down rather than engaging",
+      "trigger": "Repeated conversations about money or perceived criticism about her income contribution"
+    },
+    {
+      "dynamic": "Resentment accumulation",
+      "description": "Peter has built up years of frustration over being sole financial problem-solver while Megan avoids engagement",
+      "trigger": "Megan's comfort with status quo while Peter hustles to prevent disaster"
+    },
+    {
+      "dynamic": "Overwhelm-induced paralysis",
+      "description": "Peter experiences physical stress symptoms (heavy breathing, tears) when confronting financial reality, yet can't act",
+      "trigger": "Direct confrontation with financial numbers and the suggestion of selling vehicles"
+    },
+    {
+      "dynamic": "Fear-based comfort seeking",
+      "description": "Both partners retreat to comfort behaviors (games, shop time, purchases) when financial anxiety peaks",
+      "trigger": "Bill due dates, shut-off notices, financial conversations"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Accumulated seven vehicles including $40k Harley while in credit card debt",
+      "root_cause": "Using vehicle purchases as identity markers and emotional compensation for childhood poverty",
+      "evidence": "I have a total of seven vehicles... that was a CVO, so that was almost 40 grand... it's like the top of the line Harley."
+    },
+    {
+      "misstep": "Treating side hustle income as 'free money' for toys instead of debt reduction",
+      "root_cause": "Mental accounting that separates 'fun money' from financial responsibilities",
+      "evidence": "Is that the money you use to buy the vehicles? 'Yes. Either to help out for that stuff, or I consider it free money.'"
+    },
+    {
+      "misstep": "Accumulating $40k credit card debt at 27-28% interest while making $1,000 minimum payments",
+      "root_cause": "Lifestyle inflation and avoiding confrontation with true financial picture",
+      "evidence": "How much is the credit card debt? 'I think it's about 40,000.' At what, 27, 28% interest? 'Yes.'"
+    },
+    {
+      "misstep": "Adding luxury expenses (watches, iPads with cellular, $4k fish tank) while utilities on payment plans",
+      "root_cause": "Using 'mass luxury' purchases for emotional gratification and status signaling",
+      "evidence": "Phone bill... we have four lines... Watches... I think we going to have at least three to four grand in there [fish tank]."
+    },
+    {
+      "misstep": "Megan staying in $31k job for 17 years with no advancement",
+      "root_cause": "Fear of change and lack of consequences due to partner absorbing financial stress",
+      "evidence": "How long have you done that? 'Maybe 17 years.' You make $30,000 a year... Why are you still there? 'Because it's a nice job.'"
+    }
+  ],
+  "money_scripts": [
+    "If I work hard enough, things will eventually work out",
+    "Money is something other people handle, not me",
+    "Possessions prove I've made it out of poverty",
+    "Selling what I've earned means I've failed",
+    "Comfort and stability matter more than financial growth",
+    "Looking successful (cars, Harley) equals being successful",
+    "Financial problems can be solved by luck or windfalls",
+    "If I ignore it, it's not really happening",
+    "My partner will figure it out somehow",
+    "Change is more dangerous than staying in a bad situation"
+  ],
+  "relationship_dynamics": [
+    "One partner (Peter) controls all finances while the other (Megan) completely disengages",
+    "Protector/dependent dynamic that infantilizes one partner's financial capability",
+    "Resentment builds in provider while dependent partner remains unaware of severity",
+    "Conversations about money become repetitive cycles with no resolution",
+    "Threat of divorce used as wake-up call but without follow-through",
+    "Mutual enabling: Peter shields Megan from consequences, Megan doesn't push Peter on vehicle spending",
+    "Different problem definitions: Peter sees it as Megan's income problem, ignores his own spending",
+    "Communication breakdown where both shut down rather than problem-solve together"
+  ],
+  "breakthroughs_or_insights": [
+    "Megan realizes she would take immediate decisive action if Peter died - revealing she's capable but choosing not to act",
+    "Both discover they make $113k combined, not the $70-80k they assumed",
+    "Peter acknowledges his vehicles are a 'mental prison' he's locked himself in",
+    "Megan articulates that she relies on others because there are never consequences for her inaction",
+    "Peter admits his hustle strategy is 'exhausting' and unsustainable at his age",
+    "Megan recognizes her financial muscles have 'atrophied' from never being used"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple had no idea of their true combined household income",
+      "product_implication": "Prominent dashboard showing combined household income with year-over-year comparison and income source breakdown"
+    },
+    {
+      "signal": "No visibility into how deep in the red they were each month",
+      "product_implication": "Monthly surplus/deficit indicator with trend visualization showing trajectory over time"
+    },
+    {
+      "signal": "Side hustle income treated as separate 'free money' not integrated into budget",
+      "product_implication": "Income categorization that tags variable/side income and shows allocation recommendations"
+    },
+    {
+      "signal": "Shut-off notices and payment plans not tracked in one place",
+      "product_implication": "Bill health dashboard showing payment status, arrears, and upcoming due dates with risk flags"
+    },
+    {
+      "signal": "Credit card interest accumulating faster than payments reduce principal",
+      "product_implication": "Debt payoff simulator showing true cost of minimum payments vs. accelerated payoff scenarios"
+    },
+    {
+      "signal": "One partner completely disengaged from financial information",
+      "product_implication": "Simplified 'financial health score' view for less-engaged partners with key metrics only"
+    },
+    {
+      "signal": "Luxury purchases (watches, fish tank) not perceived as connected to overall financial distress",
+      "product_implication": "Spending category analysis that shows discretionary purchases as percentage of total and against debt balance"
+    },
+    {
+      "signal": "No understanding of total vehicle costs (payments, insurance, maintenance)",
+      "product_implication": "Asset cost calculator showing true monthly cost of ownership for vehicles/property including opportunity cost"
+    },
+    {
+      "signal": "Couple needs forcing function for joint financial conversations",
+      "product_implication": "Scheduled 'money date' feature with guided discussion prompts and shared viewing mode"
+    },
+    {
+      "signal": "Difficulty connecting current spending to future consequences",
+      "product_implication": "Scenario modeling showing 'if nothing changes' projection vs. 'with changes' outcome over 6-18 months"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_151_Our_gas_is_about_to_get_shut_off_but_I_refuse_to_sell_any_of_my_7_cars.txt",
+    "input_tokens": 20699,
+    "output_tokens": 3095,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

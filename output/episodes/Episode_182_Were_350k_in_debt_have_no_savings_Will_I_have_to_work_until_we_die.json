@@ -1,0 +1,226 @@
+{
+  "episode_title": "We're $350k in debt, have no savings. Will I have to work until we die?",
+  "people": {
+    "names": [
+      "Don",
+      "Tana",
+      "Ramit"
+    ],
+    "context": "Married couple, Don is 50 and Tana is 48. Previously lived on $20k-70k/year household income for most of their marriage, now earning $258k-320k. Don was a pastor for 20 years doing social justice work, recently transitioned to consulting. $387k total debt, $11k investments, zero savings. Both grew up with scarcity and religious backgrounds emphasizing sacrifice."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Scarcity-driven hypervigilance despite changed circumstances",
+      "description": "Continuing to mentally calculate every expense in terms of work hours or past income levels, even after a 5-10x income increase",
+      "evidence": "I can tell you tonight at dinner, I knew exactly how many minutes it took me to earn that dinner.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Reflexive side-hustle ideation",
+      "description": "Automatically thinking about ways to earn extra money despite no longer needing to",
+      "evidence": "Just the other day I was out and I was like, 'Oh, I could probably do Uber Eats and pick up a few extra bucks.' And I'm like, 'Wait, why am I thinking that way?'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Purchasing for survival rather than longevity",
+      "description": "Buying cheaper items that need replacement rather than investing in quality, reflecting short-term survival thinking",
+      "evidence": "We're not thinking about how do we buy something for the next 20 years. I think we're still purchasing for today.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Inability to say no leading to financial leakage",
+      "description": "Agreeing to expenses they couldn't afford due to people-pleasing tendencies",
+      "evidence": "Don would be like, 'Well, I need this. Can we afford it?' And even though I'm like, 'Well, no, not really,' I would still be like, 'Yeah. Okay.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Magical thinking through 'we'll figure it out'",
+      "description": "Using vague optimism to avoid confronting financial realities",
+      "evidence": "I think it was stuff around it's going to be hard, but we can figure it out.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Going into debt for generosity",
+      "description": "Using credit cards to maintain community hosting and giving behaviors they couldn't actually afford",
+      "evidence": "We would host big Easter meals and have everyone over, which then led us to feeding them, and we didn't have any money to feed them... Credit cards.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Analysis paralysis with new money",
+      "description": "Being unable to make decisions about allocation of newfound income due to never having had choices before",
+      "evidence": "Is that the right thing to just pay off as fast as we can? Or should we be splitting that up and putting some in emergency? So I think we've learned to ask the question better. I just don't know that we've made any changes yet because we're uncertain.",
+      "frequency_cue": "situational"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite a massive income increase, they continue behaving as if they're still poor, unable to update mental models",
+      "evidence": "30 years of barely nose above water, we can't imagine a Rich Life."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Evaluating current spending against historical income rather than current capacity",
+      "evidence": "I make more a month now than I made in entire years."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Viewing time off as 'losing' money rather than investing in wellbeing",
+      "evidence": "A day's work off was the equivalent of over a month's salary sometimes. So in my mind, I can't even take a day off."
+    },
+    {
+      "bias": "Survivorship bias / Confirmation bias",
+      "manifestation": "Using current financial success to validate past risky behaviors",
+      "evidence": "The hard part, Ramit, is it worked out because now we're earning, and that lie plays in my head of like, see, it did work out."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Overspending in some months and reducing debt payments rather than maintaining long-term plan",
+      "evidence": "There were a couple of months that it went over, and we didn't pay as much of the stuff towards credit cards."
+    },
+    {
+      "bias": "Zero-sum thinking",
+      "manifestation": "Viewing any money not going to debt as wasted, unable to see value in simultaneous saving",
+      "evidence": "Anytime I put money in savings, I feel like, oh, the cards are charging so much more interest. What's the value of this stuff sitting here when it could pay down interest?"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Anticipatory anxiety despite improvement",
+      "description": "Feeling more anxious now that positive change is possible than when things were hopeless",
+      "trigger": "Realizing retirement is actually achievable created new fears about 'not screwing it up'"
+    },
+    {
+      "dynamic": "Survivor's guilt about success",
+      "description": "Feeling conflicted about earning money after years of serving disadvantaged communities",
+      "trigger": "Transition from nonprofit/ministry work to lucrative consulting"
+    },
+    {
+      "dynamic": "Waiting for the other shoe to drop",
+      "description": "Chronic hypervigilance and inability to trust positive circumstances",
+      "trigger": "Any period of financial stability triggers suspicion that disaster is imminent"
+    },
+    {
+      "dynamic": "Self-worth tied to giving",
+      "description": "Feeling that receiving more than giving means holding oneself 'too highly'",
+      "trigger": "Any situation where personal needs compete with others' needs"
+    },
+    {
+      "dynamic": "Bitterness and anger about past sacrifices",
+      "description": "Resentment about years of low earning in service-oriented work",
+      "trigger": "Reflecting on income disparity between ministry and business roles"
+    },
+    {
+      "dynamic": "Shame about past financial decisions",
+      "description": "Tendency to feel bad about past choices even when making progress",
+      "trigger": "Becoming more financially aware triggers retrospective guilt"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Tithing while going into debt",
+      "root_cause": "Religious obligation overriding financial reality; belief that sacrifice is virtuous regardless of personal cost",
+      "evidence": "We both had it ingrained in us about tithing. And you tithe even if it hurts. And so some of our original debt is because we were tithing, and we couldn't afford to."
+    },
+    {
+      "misstep": "Zero emergency fund with aggressive debt payoff",
+      "root_cause": "Binary thinking about money allocation; using credit card space as pseudo-emergency fund",
+      "evidence": "The safety net became the credit card space that we created by being aggressive about paying our debts. And that's exactly what we're doing right now."
+    },
+    {
+      "misstep": "Using credit cards to fund community hosting",
+      "root_cause": "Inability to set boundaries; identity wrapped up in being generous providers",
+      "evidence": "We would host big Easter meals and have everyone over, which then led us to feeding them, and we didn't have any money to feed them... Credit cards."
+    },
+    {
+      "misstep": "Decades of underearning",
+      "root_cause": "Religious and social pressure that ministry workers shouldn't earn money; Don was 'called' and therefore shouldn't focus on income",
+      "evidence": "When you're in non-profits, when you're in justice work, there's a sense of like, it's a call, and therefore you shouldn't be in it for the money."
+    },
+    {
+      "misstep": "No clear budget categories leading to guilt-free spending becoming catch-all",
+      "root_cause": "Lack of financial structure and planning skills; never learned to categorize and protect money",
+      "evidence": "Things like house repairs, additional medical bills, and stuff like that, is coming out of that [guilt-free spending]."
+    }
+  ],
+  "money_scripts": [
+    "Money is scarce and must be hoarded or will disappear",
+    "Taking more than you give means you're selfish or arrogant",
+    "If you're doing good work, you shouldn't expect to be paid well",
+    "We don't deserve to have money or live a 'Rich Life'",
+    "Success won't last - the other shoe will drop",
+    "Every expense must be mentally converted to work hours",
+    "Leisure is wasteful when you could be earning",
+    "We'll figure it out (magical thinking)",
+    "Helping others is more important than our own financial security",
+    "Having money is complicated and dangerous",
+    "We should give even when we can't afford to"
+  ],
+  "relationship_dynamics": [
+    "Tana managed finances but avoided difficult conversations by saying yes to requests she couldn't afford",
+    "Income disparity (Tana earned 5x more than Don) but was never explicitly addressed",
+    "Shared values around service created mutual blind spots about financial sustainability",
+    "Both partners enabled each other's avoidance through shared 'we'll figure it out' mentality",
+    "Don's career choices (ministry, activism) were implicitly prioritized over household financial stability",
+    "Tana compensated for Don's low income by working multiple jobs rather than having direct conversation about earning requirements",
+    "Strong alignment on values but that alignment perpetuated harmful financial patterns"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognizing that 'we'll figure it out' was code for avoiding real financial decisions",
+    "Understanding that money should change you - setting boundaries to prioritize their own rich life",
+    "Reframing leisure/recovery as essential for protecting income capacity, not as lost earnings",
+    "Creating specific percentages for unexpected income (60% retirement, 20% savings, 20% guilt-free)",
+    "Realizing they're not 'catching up' - they can make new decisions from where they are now",
+    "Understanding that $1,500 is 'chump change' relative to their new income - a perspective shift",
+    "Calculating that debt payoff is achievable in ~1 year (excluding forgiven student loans)",
+    "Recognizing that Don 2.0 and Tana 2.0 need to behave differently than their past selves"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Users don't know how to mentally recategorize after major income changes",
+      "product_implication": "Income milestone celebrations and prompts to revisit budget allocations when income changes significantly"
+    },
+    {
+      "signal": "Guilt-free spending becomes catch-all for unplanned expenses",
+      "product_implication": "Separate 'buffer' category for small unexpected expenses distinct from discretionary spending, with clear definitions"
+    },
+    {
+      "signal": "No visibility into debt payoff timeline creates paralysis",
+      "product_implication": "Debt payoff calculator with scenario modeling (aggressive vs. balanced payoff timelines)"
+    },
+    {
+      "signal": "Emergency fund vs. debt payoff decision creates analysis paralysis",
+      "product_implication": "Guided decision tree for debt vs. savings allocation with personalized recommendations based on debt types and interest rates"
+    },
+    {
+      "signal": "Couples need individual and joint spending visibility",
+      "product_implication": "Split guilt-free spending into individual and joint buckets with configurable allocations"
+    },
+    {
+      "signal": "Variable income earners can't plan because they don't know their 'real' income",
+      "product_implication": "Conservative income estimation tool that helps variable earners set a baseline and track windfalls separately"
+    },
+    {
+      "signal": "Users with scarcity backgrounds need permission and coaching to spend",
+      "product_implication": "Spending encouragement notifications when guilt-free spending is underutilized; 'you can afford this' confirmations"
+    },
+    {
+      "signal": "Retirement anxiety without clear projections",
+      "product_implication": "Retirement projection tool showing impact of current savings rate with adjustable scenarios"
+    },
+    {
+      "signal": "No mechanism for tracking 'bonus' or unexpected income allocation",
+      "product_implication": "Windfall allocation rules that automatically split unexpected income according to user-defined percentages"
+    },
+    {
+      "signal": "House maintenance costs treated as emergencies rather than planned expenses",
+      "product_implication": "Sub-savings accounts for predictable irregular expenses (home maintenance, car repairs) with recommended funding levels"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_182_Were_350k_in_debt_have_no_savings_Will_I_have_to_work_until_we_die.txt",
+    "input_tokens": 23091,
+    "output_tokens": 3287,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

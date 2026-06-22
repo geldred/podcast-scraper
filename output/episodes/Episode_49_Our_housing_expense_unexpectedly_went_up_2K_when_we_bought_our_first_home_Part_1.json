@@ -1,0 +1,208 @@
+{
+  "episode_title": "Our housing expense unexpectedly went up $2K when we bought our first home (Part 1)",
+  "people": {
+    "names": [
+      "Elena",
+      "Eric",
+      "Ramit Sethi"
+    ],
+    "context": "Dating couple, both 25, living in Toronto. Combined household income of $160K (Eric: $100K, Elena: $60K). Own a condo worth ~$770K that is draining their savings. EDM festival enthusiasts. Two years away from being broke."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Compulsive financial monitoring without action",
+      "description": "Checking banking apps daily creates an illusion of control while avoiding meaningful financial changes",
+      "evidence": "\"I check it so frequently... I might imagine that I get a sense of control, that I know exactly what's going on, but in reality it's I'm tracking and thinking I have control over it, but I'm actually so on in control of the finances, which is why I'm checking it so frequently.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Stress avoidance through financial ignorance",
+      "description": "Both partners cope with money stress by deliberately not thinking about it or engaging superficially",
+      "evidence": "Elena: \"I don't think about it as much.\" Eric: \"Oftentimes more so through ignorance. I don't like to think about it much... I just try and tell myself that it'll be okay in a little bit.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Lifestyle inflation absorption",
+      "description": "Income increases are immediately absorbed by lifestyle rather than directed to savings",
+      "evidence": "\"Eric is making $20,000 more than what he was making last year and we're still not saving at all. We are just living paycheck to paycheck.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Commitment-action gap on spending restrictions",
+      "description": "Making verbal commitments to reduce spending but failing to follow through",
+      "evidence": "\"I think I realized there was a financial problem after we said that we would stop booking music festival trips, and then we booked two more that same year.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Liquidating investments to cover lifestyle expenses",
+      "description": "Selling stocks to pay credit card bills rather than adjusting spending",
+      "evidence": "\"I started falling slightly behind on my personal credit card. So I just took some money from the stocks to try and cover that... Behavior wise, nothing else changed.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Hail Mary approach to financial education",
+      "description": "Seeking quick fixes and external solutions rather than sustained self-education",
+      "evidence": "\"I fill out the form and attend. I was like throw this Hail Mary and hope that maybe this session will help us. Maybe this will be the one that will change our attitude.\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Confirmation bias in major purchase decisions",
+      "manifestation": "Used Excel calculations to justify a predetermined decision to buy the condo rather than objectively evaluate",
+      "evidence": "\"When you sat down for that conversation to run the numbers, were you trying to prove that you could buy the house?\" \"Yes... that's not running the numbers. That's just using Excel to tell you what you want it to tell you.\""
+    },
+    {
+      "bias": "Downward social comparison",
+      "manifestation": "Comparing financial situation to homeless people to feel better about their own declining finances",
+      "evidence": "\"I'm like, wow, we're not doing that bad. There's people that are homeless, and we're not that.\""
+    },
+    {
+      "bias": "Optimism bias / Planning fallacy",
+      "manifestation": "Believing future raises would solve current overspending without changing behavior",
+      "evidence": "\"We can basically make it paycheck to paycheck. We just won't be saving money for a while. But that's okay because we'll build equity. Eventually I'll get a promotion, and then we'll have more money.\""
+    },
+    {
+      "bias": "Anchoring on rent vs. mortgage payment",
+      "manifestation": "Focused only on mortgage payment being similar to rent, ignoring all other homeownership costs",
+      "evidence": "\"We figured if we had the downpayment, the mortgage itself wouldn't be that much different from our rent. I think we just didn't look in depth enough about all these additional costs.\""
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Reluctance to sell condo because of emotional investment in the purchase process",
+      "evidence": "\"We just did so much for it. I see where you're coming from, I completely see it. It's logical. My heart just doesn't want to let go of it.\""
+    },
+    {
+      "bias": "Loss aversion / Fear of future regret",
+      "manifestation": "Fear that selling now means missing out on future real estate appreciation",
+      "evidence": "\"I fear that the prices are just going to keep going up. And that's honestly my worry is are we even going to be able to afford something later.\""
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Continuing festival spending despite knowing it's unsustainable",
+      "evidence": "\"You can even cut back on 50% of your festivals which I doubt either of you are going to actually do.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around financial failure",
+      "description": "Eric experiences repeated feelings of failure when dipping into savings, but shame doesn't translate to behavior change",
+      "trigger": "Having to withdraw from savings/investments to cover monthly shortfalls"
+    },
+    {
+      "dynamic": "Embarrassment avoidance driving decision paralysis",
+      "description": "Fear of admitting a $770K mistake to family and friends prevents taking corrective action",
+      "trigger": "Considering selling the condo and facing parents/friends who encouraged the purchase"
+    },
+    {
+      "dynamic": "Anxiety management through denial",
+      "description": "Elena consciously suppresses financial anxiety to avoid physical symptoms (hives), leading to financial avoidance",
+      "trigger": "Thinking about money and their financial situation"
+    },
+    {
+      "dynamic": "Emotional attachment to shared accomplishments",
+      "description": "The condo represents their first major joint achievement, making it emotionally difficult to let go even when financially necessary",
+      "trigger": "Discussion of selling the condo they \"built together\""
+    },
+    {
+      "dynamic": "Defensive minimization",
+      "description": "Coming into the conversation believing they were doing well despite clear evidence to the contrary",
+      "trigger": "Being confronted with the reality of their financial situation"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Purchasing a condo $1,500-2,000/month above their sustainable budget",
+      "root_cause": "Social pressure from parents, real estate agents, and friends combined with fear of missing out on real estate market; failed to account for true total cost of ownership",
+      "evidence": "\"Where our rent was 23 and our mortgage is 26, all these extra costs, make it that we're paying close to like $3,500 a month on non-negotiable things.\""
+    },
+    {
+      "misstep": "Buying a home with zero personal down payment contribution",
+      "root_cause": "Rushing into purchase without adequate preparation; parents enabled the decision by providing entire down payment",
+      "evidence": "\"I want to be clear and honest on the down payment parts. It was all our parents. We put like $1,000.\""
+    },
+    {
+      "misstep": "Making major purchase decision under artificial time pressure",
+      "root_cause": "Pre-approval expiration deadline created urgency that overrode careful financial analysis",
+      "evidence": "\"We essentially had 90 days from that pre approval to purchase a place. Otherwise, we would have to reapply under a higher rate.\""
+    },
+    {
+      "misstep": "Relying on low-quality financial education",
+      "root_cause": "Viewing financial education through a cost lens rather than results lens; lack of serious engagement with money management",
+      "evidence": "\"I purchased this self-help bundle like a year ago... I think it was like $70 or something. But it came with 20 or 30 courses.\""
+    },
+    {
+      "misstep": "Maintaining an emergency fund with only 1 day of expenses",
+      "root_cause": "Fixed costs consuming 88% of income leaves no room for savings",
+      "evidence": "\"Well, there's 354. So it's not zero.\" Ramit: \"How much are your monthly expenses?\" Elena: \"Probably close to $8,000.\""
+    }
+  ],
+  "money_scripts": [
+    "Renting is throwing money away / paying someone else's mortgage",
+    "Homeownership is the path to building wealth",
+    "If we can get approved for a mortgage, we can afford it",
+    "Future income increases will solve current financial problems",
+    "Buying a home is a sign of adulthood and success",
+    "Money is something you don't talk about openly",
+    "Our situation is different/special from general advice",
+    "Stress about money should be avoided, not addressed",
+    "Small lifestyle cuts are the solution to big financial problems"
+  ],
+  "relationship_dynamics": [
+    "Unequal income contribution (Eric: $100K, Elena: $60K) with Eric bearing more of the financial strain",
+    "Surface-level financial communication: 'We talk about finances very frequently, but very loosely'",
+    "Mutual avoidance - both partners enable each other's financial denial",
+    "Shared identity around the condo purchase - reluctance to 'tear down' what they built together",
+    "Different coping mechanisms: Elena checks apps compulsively, Eric avoids thinking about it",
+    "Eric more willing to acknowledge the mistake and consider drastic action; Elena more emotionally attached to status quo"
+  ],
+  "breakthroughs_or_insights": [
+    "Realization that checking bank accounts daily is a symptom of feeling out of control, not actual control",
+    "Understanding that 'paying landlord's mortgage' logic doesn't apply to other services (restaurants, gym)",
+    "Recognition that their Excel analysis was designed to justify a decision they'd already made",
+    "Eric's admission that he saw Ramit's advice on homeownership but chose to ignore it",
+    "Elena acknowledging that comparing themselves to homeless people is self-deception",
+    "Understanding that small cuts (festivals, sushi) won't solve a structural problem (88% fixed costs)",
+    "Recognition that they are actually in 'worst case' scenario they thought they were avoiding"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User checks banking app daily but has no actual financial system or plan",
+      "product_implication": "Provide actionable insights and automated money movement instead of just balance displays; reduce need for manual monitoring"
+    },
+    {
+      "signal": "Couple failed to calculate true total cost of homeownership before purchasing",
+      "product_implication": "Mortgage/home affordability calculator that includes ALL costs (taxes, maintenance, HOA, insurance) and compares to recommended percentages of income"
+    },
+    {
+      "signal": "No visibility into how much savings are depleting month over month",
+      "product_implication": "Runway calculator showing 'months until $0' based on current burn rate; alert system for negative savings trends"
+    },
+    {
+      "signal": "Lifestyle inflation absorbed raises without awareness",
+      "product_implication": "Income increase detection with automatic prompts to allocate new money to savings/investments before lifestyle spending adjusts"
+    },
+    {
+      "signal": "Emergency fund labeled but essentially empty ($354 vs $8,000/month expenses)",
+      "product_implication": "Emergency fund health indicator showing coverage in days/months with clear recommendations"
+    },
+    {
+      "signal": "Couple talks about money 'frequently but loosely' - no structured conversations",
+      "product_implication": "Shared financial dashboard for couples with prompts for structured money conversations and progress tracking"
+    },
+    {
+      "signal": "Made commitments to stop spending on festivals but continued booking",
+      "product_implication": "Spending category locks or friction features that require partner approval for certain categories when over budget"
+    },
+    {
+      "signal": "Fixed costs at 88% of income with no awareness until calculated",
+      "product_implication": "Automatic CSP-style breakdown showing percentage allocation across fixed costs, savings, investments, and guilt-free spending with warnings when out of balance"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_49_Our_housing_expense_unexpectedly_went_up_2K_when_we_bought_our_first_home_Part_1.txt",
+    "input_tokens": 16815,
+    "output_tokens": 3168,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

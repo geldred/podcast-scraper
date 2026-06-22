@@ -1,0 +1,192 @@
+{
+  "episode_title": "We have 3 kids, $1k saved, $0 invested. Is it too late for us?",
+  "people": {
+    "names": [
+      "Ana",
+      "Gabriel",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple approaching 10-year anniversary. Ana is 31, Gabriel is 29. Three young children (ages 2, 4, 7). Combined income ~$103k/year. Living in a studio on Gabriel's parents' property rent-free. Gabriel is 3 years sober after addiction treatment. Negative $55k net worth with no investments or retirement savings."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Impulsive purchasing without partner consultation",
+      "description": "Making significant financial decisions unilaterally, then informing partner after the fact",
+      "evidence": "He leaves, and he comes back, and there's a trailer with a quad on it in front of our house. And I was like, what is this?",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Financial delegation as avoidance mechanism",
+      "description": "Completely handing over financial control to partner to avoid temptation and responsibility",
+      "evidence": "Since I came back from rehab, I've just let her handle the money... Sometimes I don't even want to know how much money we have because then I'll make those impulsive decisions.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Inability to say no to partner's requests",
+      "description": "Partner manages finances but never directly refuses spending requests, only delays them",
+      "evidence": "I can't think of the last time I said no... I don't know if I fully said no, but I think it's like, oh, can you wait for it or something?",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Opening retail credit cards at point of sale",
+      "description": "Signing up for store credit cards during purchases despite having cash available",
+      "evidence": "We did just get a washer on credit... She did tell me that we did have the money to pay it off. And I guess my mindset is still, if we can get on credit and just pay it off slowly.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Wasting windfalls through lifestyle maintenance",
+      "description": "Failing to capitalize on rent-free living situation to build savings",
+      "evidence": "That was supposed to be the intention when we moved back home with his parents, for us to save the money that we would be paying in rent... You have $1,000 in savings, and you make $103,000. What happened?",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Intergenerational financial mirroring",
+      "description": "Replicating parent's financial behaviors despite recognizing they're problematic",
+      "evidence": "My dad, he has the money, but he'll go to Home Depot and stuff like that and get– say, he needs to build a fence. He'll get it on the credit card, even though I know that he has the money.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing immediate experiences with children over long-term financial security",
+      "evidence": "Have the kids grow up, and then we are paying off the debt. And then when we have the money, the kids don't even want to hang out with us anymore. That's my thing."
+    },
+    {
+      "bias": "Zero-risk bias (illusory)",
+      "manifestation": "Perceiving 0% interest credit as 'free' without considering behavioral costs",
+      "evidence": "Why, if we have zero percent interest?... You also wouldn't get charged interest if you just hand it over $800."
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Keeping the quad despite it being unused and costing money because of original investment",
+      "evidence": "I didn't want to sell it, but I can sell it... Right now, it has a flat tire, and I haven't fixed it."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Using father's financial behaviors as reference point despite different income levels",
+      "evidence": "The problem is that I don't have the income that my dad has, so maybe that's not a good idea for me to mirror."
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Vague belief that things will work out without concrete plans",
+      "evidence": "We both are in agreement that we do want to move out of his parents' house... but there's no roadmap to how we're going to get there."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Guilt-driven financial passivity",
+      "description": "Gabriel's guilt about past addiction spending leads him to disengage from finances entirely rather than face them",
+      "trigger": "Seeing account balances or discussing past financial mistakes"
+    },
+    {
+      "dynamic": "Hypervigilance fatigue",
+      "description": "Ana has been sole financial manager while also watching for addiction signs, leading to exhaustion and desire for partnership",
+      "trigger": "Having to be the only one saying no or making financial decisions"
+    },
+    {
+      "dynamic": "Fear of vulnerability about past",
+      "description": "Anxiety about public judgment regarding addiction history",
+      "trigger": "Discussing addiction openly, particularly concern about podcast audience reaction"
+    },
+    {
+      "dynamic": "Hope and motivation from clarity",
+      "description": "Gabriel experiences emotional shift when seeing concrete numbers and possibilities",
+      "trigger": "Visual representation of budget changes showing tangible path forward"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Purchased $9,000 ATV impulsively during addiction, used only ~25 times",
+      "root_cause": "Impulsivity tied to addiction; lack of joint decision-making process",
+      "evidence": "I bought a quad during times that I was, uh, my addiction... Like $2,000 a ride."
+    },
+    {
+      "misstep": "Purchased $60-65k BMW when income couldn't support it",
+      "root_cause": "Status seeking and impulsive decision-making; modeling parent's behavior",
+      "evidence": "Getting a car maybe that was over our budget at the time... BMW X3 2019."
+    },
+    {
+      "misstep": "Opening retail credit card despite having cash to pay outright",
+      "root_cause": "Learned behavior from father; false perception of 0% interest as beneficial",
+      "evidence": "She did tell me that we did have the money to pay it off. And I guess my mindset is still, if we can get on credit."
+    },
+    {
+      "misstep": "Failed to build savings during rent-free living period",
+      "root_cause": "No concrete savings plan or goal; lifestyle creep consumed potential savings",
+      "evidence": "You have $1,000 in savings, and you make $103,000. What happened?"
+    },
+    {
+      "misstep": "Approximately $30,000 spent during addiction period",
+      "root_cause": "Substance addiction driving financial behavior",
+      "evidence": "I did the math, and it was around, I would say, 30,000 that I wasted."
+    }
+  ],
+  "money_scripts": [
+    "If you can get 0% interest, you should always use credit instead of cash",
+    "Having money visible in an account means it's okay to spend it",
+    "Being generous means paying for others even when you can't afford it",
+    "You can't enjoy life with your kids while also aggressively paying off debt",
+    "Not knowing about the finances protects me from making bad decisions",
+    "Ends will meet somehow - things work out",
+    "If my parents did it this way, it must be okay for me too",
+    "Having debt is normal and manageable"
+  ],
+  "relationship_dynamics": [
+    "One partner controls all finances while other completely disengages",
+    "Historic financial betrayal (secret spending during addiction) created trust issues around money",
+    "Wife unable/unwilling to say 'no' directly to husband's requests - only delays",
+    "Husband asks permission for purchases like a child asking a parent",
+    "Strong family support system that may enable dependency",
+    "Both partners want partnership but have fallen into parent-child dynamic around money",
+    "Unified vision (move out, get out of debt) but no shared execution plan"
+  ],
+  "breakthroughs_or_insights": [
+    "Gabriel recognizing he mirrors his father's problematic financial behavior despite having lower income",
+    "Ana articulating that she wants Gabriel involved so they can 'sacrifice now for a better future' together",
+    "Gabriel realizing that small budget changes could free up $800/month - 'my vision was foggy, but now I can see'",
+    "Recognition that avoiding finances entirely isn't sustainable - Gabriel needs gradual re-engagement",
+    "Understanding that rent-free living is a temporary gift that should be maximized for savings",
+    "Gabriel committing to sell the quad within one month and take ownership of that action"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Partner completely disengaged from finances due to past impulsive behavior",
+      "product_implication": "Graduated financial visibility features - allow controlled exposure to account info with guardrails; spending alerts without full balance visibility"
+    },
+    {
+      "signal": "No visibility into where money is going despite decent income",
+      "product_implication": "Automated spending categorization with clear visualization of cash flow leaks"
+    },
+    {
+      "signal": "Unable to say no to purchases - only delays",
+      "product_implication": "Joint purchase approval workflows with cooling-off periods built in; 'wishlist' feature that tracks desired items and notifies when affordable"
+    },
+    {
+      "signal": "Vague goals without concrete roadmaps",
+      "product_implication": "Goal-setting wizard that breaks down 'move out' into specific monthly savings targets with progress tracking"
+    },
+    {
+      "signal": "Opening retail credit cards at point of sale without considering implications",
+      "product_implication": "Real-time credit application alerts to both partners; 'true cost' calculator showing what 0% financing really means behaviorally"
+    },
+    {
+      "signal": "Windfall periods (rent-free living) not being capitalized on",
+      "product_implication": "Automatic 'windfall capture' - detect when major expenses disappear and prompt to redirect that amount to savings"
+    },
+    {
+      "signal": "One partner needs to feel involved without full access due to impulsivity history",
+      "product_implication": "Role-based financial access levels - 'observer' mode that shows trends and progress without enabling transactions"
+    },
+    {
+      "signal": "Intergenerational financial patterns being unconsciously repeated",
+      "product_implication": "Financial behavior insights that surface patterns ('You tend to use credit when cash is available - this costs you X over time')"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_120_We_have_3_kids_1k_saved_0_invested_Is_it_too_late_for_us.txt",
+    "input_tokens": 15808,
+    "output_tokens": 2761,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

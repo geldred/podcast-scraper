@@ -1,0 +1,191 @@
+{
+  "episode_title": "I've been homeless before—I'm terrified to spend money",
+  "people": {
+    "names": [
+      "Jennifer",
+      "Steve",
+      "Ramit Sethi"
+    ],
+    "context": "Unmarried couple dating 5+ years, living together 3 years. Jennifer (37) is a Colombian-American self-made business owner. Steve (41) lost both parents by age 14, was homeless/couch-surfing as a young adult. Combined income ~$165k, ~$193k in savings, $116k invested. Steve has extreme scarcity mindset; Jennifer wants him to 'dream big' and make financial moves together."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through reflexive rejection",
+      "description": "Steve automatically says 'no' or 'we don't need it' to any purchase request without evaluating the actual financial impact or considering alternatives",
+      "evidence": "\"I could do the bins now, but then tomorrow it's the next thing. It's always the next thing that we need. I've been really hard, fast on the bins just because I know that if I just pacify the situation, say, 'Yeah, sure. Here you go.' Then it'll be the next thing.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Engagement-testing through unnecessary permission-seeking",
+      "description": "Jennifer asks Steve for approval on purchases she could easily afford herself, as a way to test his partnership and engagement rather than actually needing permission",
+      "evidence": "\"I did that for years. I can afford all of this. If I want something, I would buy it all the time. But after three years of living together, I was like, 'I'm going to stop.' I said, 'Why is he not being a part of these decisions?'\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Catastrophic savings hoarding",
+      "description": "Accumulating excessive cash savings (37% of income) rather than investing, driven by fear rather than strategy",
+      "evidence": "\"I like to see that thing grow. So if I could put it to it, I put it to it. It is a safety thing.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Ineffective persuasion through fear-based messaging",
+      "description": "Jennifer repeatedly uses the same threatening future scenario ('working at Publix at 80') for over a year despite it never working to change behavior",
+      "evidence": "\"I always tell him, 'You're going to end up retiring and working at Publix if you don't make decisions now.'\" Ramit: \"Does it work?\" Jennifer: \"No.\" Ramit: \"Oh, how come you keep using it then?\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Slippery slope rationalization for not spending",
+      "description": "Steve projects hypothetical runaway spending scenarios to justify saying no to small, reasonable purchases",
+      "evidence": "\"It could be furniture. It could be a bread maker. It could be a variety of things that she just really like, 'Oh, that'd be great. Let's have that.'\" Despite Jennifer never demonstrating this pattern: \"Has Jennifer ever given you any evidence of running wild financially speaking?\" Steve: \"No.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Goal-post moving on financial milestones",
+      "description": "Setting arbitrary savings targets that should bring peace, then not feeling better upon achieving them",
+      "evidence": "Ramit: \"Are you happy with money?\" Steve: \"No.\" Ramit: \"Oh. How can that be?\" Steve: \"It's one milestone.\" Ramit: \"When do you get to feel good about money, Steve?\"",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Steve resists any change to current possessions or spending patterns, framing working items as 'good enough' regardless of partner's needs",
+      "evidence": "\"What I had said to her was, 'There's nothing wrong with the bins. They're not snapping in half. They're not deteriorated and falling apart.'\" and \"What we have is working.\""
+    },
+    {
+      "bias": "Availability heuristic / Trauma-anchored risk assessment",
+      "manifestation": "Steve's risk perception is anchored to his most traumatic financial experiences (homelessness, $5 to his name) rather than current reality",
+      "evidence": "\"Do you have a visual image of what broke means to you?\" Steve: \"Yes. It's $5 to my name, sleeping in a car.\""
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "The psychological pain of seeing savings decrease outweighs the utility gained from purchases or investments",
+      "evidence": "\"He is afraid to make big life decisions and have his savings go down.\""
+    },
+    {
+      "bias": "Present bias (inverted)",
+      "manifestation": "Steve over-weights future catastrophic scenarios at the expense of present-day quality of life and relationship",
+      "evidence": "\"Because I know at some point, even if I do say, 'Yes, let's do this.' There'll be a point where I go, 'Oh, I can't do that anymore. I'm going to run out, and I'm going to be broke.'\""
+    },
+    {
+      "bias": "Functional fixedness",
+      "manifestation": "Both partners are stuck in rigid financial roles (dreamer/dream crusher) and can't see alternative approaches to their dynamic",
+      "evidence": "\"I think if I had to describe your roles, it might be dreamer and dream crusher. One person, they dream, hey, let's do this, let's do that. And the other one goes—look at my body language—'Do we really need that?'\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Fear-based financial paralysis",
+      "description": "Steve's childhood trauma of losing everything creates perpetual anxiety that no amount of savings can relieve",
+      "trigger": "Any request to spend money, even trivially small amounts, activates survival-mode fear responses"
+    },
+    {
+      "dynamic": "Resentment accumulation through small denials",
+      "description": "Jennifer's frustration builds from repeated rejections of minor requests, which she interprets as Steve not caring about their shared home or her needs",
+      "trigger": "Hearing 'we don't need it' in response to household improvement requests"
+    },
+    {
+      "dynamic": "Shame spiral around past poverty",
+      "description": "Steve carries deep shame and vulnerability about his homeless period, which he tries to protect against by accumulating savings",
+      "trigger": "Anything that threatens his sense of financial security or reminds him of past vulnerability"
+    },
+    {
+      "dynamic": "Feeling unseen/dismissed",
+      "description": "Jennifer interprets Steve's financial caution as a personal rejection—that he doesn't value her comfort or their shared life",
+      "trigger": "\"I hear, 'I just don't give a damn. Why am I going to spend money on this? Why do I care?'\""
+    },
+    {
+      "dynamic": "Inadequacy anxiety",
+      "description": "Steve fears he cannot match Jennifer's previous lifestyle and expectations, creating performance pressure",
+      "trigger": "Discussions about Jennifer's past comfort level or her vision for their future lifestyle"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Keeping $120k+ in low-yield savings instead of investing",
+      "root_cause": "Emotional need to see accessible cash balance for security, lack of investment knowledge, and fear of market volatility",
+      "evidence": "\"I'm going to show you numerically and then I'm going to show you emotionally. Right now we're looking at the last calculation we did, which is about $3.5 million. But let's say we take $50,000... The number changes from 3.5 to $3.7 million.\""
+    },
+    {
+      "misstep": "Only 8% of income going to investments despite high savings rate",
+      "root_cause": "Prioritizing liquid savings for perceived safety over long-term wealth building",
+      "evidence": "Steve: \"I don't do anything\" [for monthly investing]. Ramit: \"So you're going to have about $925,000... You're going to have $37,000 a year safe withdrawal. Very loose.\""
+    },
+    {
+      "misstep": "Never calculating combined financial picture or retirement projections",
+      "root_cause": "Operating in financial silos, avoiding joint planning due to relationship dynamic",
+      "evidence": "Ramit: \"So what does it tell you that you make $165,000 together?\" Steve: \"I would say since these are numbers today, that we're in a really good place.\" Ramit: \"Did you know that?\" Steve: \"I did not know that. No.\""
+    }
+  ],
+  "money_scripts": [
+    "Money can be taken away at any moment",
+    "Saying yes once means you'll never be able to say no",
+    "Suffering and sacrifice are required for financial security",
+    "Feeling good about money means having no fear",
+    "If I can't afford everything she wants, I'm failing as a partner",
+    "Moving forward always means upgrading",
+    "You deserve good things if you can afford them",
+    "Money represents freedom and unlimited potential",
+    "Delayed gratification is pain for a greater future",
+    "Financial safety comes from seeing a high savings balance"
+  ],
+  "relationship_dynamics": [
+    "Driver/passenger or dreamer/dream crusher roles with Jennifer pushing and Steve resisting",
+    "Catch-22 dynamic: Steve wants joint finances to engage, Jennifer wants engagement proof before joining finances",
+    "Testing pattern: Jennifer asks permission to measure Steve's partnership, knowing he'll say no",
+    "One partner contains/controls while other advocates for spending",
+    "Cultural mismatch: Colombian 'enjoy life, you deserve it' versus trauma-informed scarcity mindset",
+    "Gender role tension: Jennifer out-earns traditional expectations, Steve feels inadequate to her previous lifestyle",
+    "Competing definitions of partnership—Steve sees separate finances as acceptable until marriage, Jennifer sees joint decisions as prerequisite to marriage"
+  ],
+  "breakthroughs_or_insights": [
+    "Steve's recognition that his 'risk management' role is actually dream crushing: \"That is true\"",
+    "Jennifer realizing her permission-seeking strategy sets Steve up to fail and herself up for resentment",
+    "Steve connecting his reflexive 'no' responses to his childhood trauma rather than actual financial analysis",
+    "Both realizing their $165k combined income and strong financial position when seen together",
+    "Steve discovering that investing his excess savings could lead to $4M+ retirement vs under $1M",
+    "Role reversal exercise helping both feel what the other experiences: \"I'm heartbroken\" (Steve as the one being denied)",
+    "Recognition that safety is an emotional state, not a number: \"I don't think safety comes from the spreadsheet. I think it comes from here\"",
+    "Steve articulating that his survival skills from trauma now hold him back: \"I am the way I am today because of certain ways I had to adopt... And I would say that I'm undoing some of those things\""
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple never calculated combined income or net worth despite living together 3 years",
+      "product_implication": "Guided 'combine finances' flow that shows household-level dashboard even for unmarried couples who keep separate accounts"
+    },
+    {
+      "signal": "Excessive savings sitting in low-yield accounts instead of investments",
+      "product_implication": "Smart savings sweep feature that automatically moves balances above emergency fund threshold into investment accounts"
+    },
+    {
+      "signal": "No visibility into long-term projection of current behaviors",
+      "product_implication": "Interactive retirement calculator showing different scenarios based on current savings vs. investing allocation"
+    },
+    {
+      "signal": "Arguments over small household purchases due to no shared household fund",
+      "product_implication": "Joint 'household expenses' sub-account with automatic contributions from both partners and transparent spending visibility"
+    },
+    {
+      "signal": "Recurring conversations about same purchases without resolution",
+      "product_implication": "Shared wishlist/planned purchases feature where partners can propose, discuss, and approve joint spending asynchronously"
+    },
+    {
+      "signal": "Partner doesn't know what they'd actually spend discretionary money on",
+      "product_implication": "Guided 'guilt-free spending' discovery tool with spending category suggestions and goal-setting for personal enjoyment"
+    },
+    {
+      "signal": "Couple needed structured monthly meeting to align on finances",
+      "product_implication": "Built-in 'money date' feature with agenda template, shared dashboard review, and collaborative goal tracking"
+    },
+    {
+      "signal": "Fear response triggered by seeing account balances decrease",
+      "product_implication": "Option to show net worth trajectory or investment growth rather than raw balance changes for anxiety-prone users"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_205_Ive_been_homeless_beforeIm_terrified_to_spend_money.txt",
+    "input_tokens": 23398,
+    "output_tokens": 3239,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

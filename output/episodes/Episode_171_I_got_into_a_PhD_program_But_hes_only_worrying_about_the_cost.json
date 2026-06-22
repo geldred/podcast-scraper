@@ -1,0 +1,182 @@
+{
+  "episode_title": "I got into a PhD program! But he's only worrying about the cost",
+  "people": {
+    "names": [
+      "Katy",
+      "David",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, both 32-33 years old, combined gross income ~$116k. Recently married (6 months). Katy is a high school counselor and JV cheer coach; David owns a business. Katy was accepted to a PhD program with fellowship funding, triggering conflict over decision-making and financial communication styles."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Katy completely delegates all financial management to David, avoiding engagement with money topics and checking out during money discussions",
+      "evidence": "David handles all the finances. David takes care of all of it. And I just sit back and let him.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Shutdown response to financial questioning",
+      "description": "When faced with multiple financial questions, Katy mentally disengages and refuses to continue the conversation",
+      "evidence": "All of the questions that David was asking me was overwhelming me. I just shut it down.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Unilateral financial decision-making",
+      "description": "Katy makes major financial decisions (accepting PhD fellowship) without consulting her partner, then informs him afterward",
+      "evidence": "Telling the school that I was going to accept the fellowship money, I did it, and then I told you afterwards.",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Logistics-first response to exciting news",
+      "description": "David responds to emotional announcements by immediately asking practical/financial questions, delaying celebration",
+      "evidence": "What does that mean for a career? What does that mean for cost right now? She just didn't have a lot of answers.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Over-engineering communication",
+      "description": "David creates formal documentation (emails, Loom videos, spreadsheets) for decisions that could be handled through conversation",
+      "evidence": "I sent her a loom. I sent her a video message.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Permission-seeking for purchases",
+      "description": "Katy asks David for permission to buy things rather than checking shared budget, seeking parental-style approval",
+      "evidence": "The only time I think I'll ever bring up money is if I want something, like for myself. And I'll say like, can I get this? I'll ask him permission.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "All-or-nothing retreat",
+      "description": "When financial objections arise, Katy abandons the entire plan rather than negotiating or problem-solving",
+      "evidence": "I just said, all right, fine. Then we won't go. And I just totally fond and backed out.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Mental accounting / ownership bias",
+      "manifestation": "Katy views her education as 'her' decision separate from the marriage, despite combined finances",
+      "evidence": "It's my education. It was my choice to go back to school. And so, yes, David is my husband, but there was still that little bit of, but this is mine."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Katy wanted to spend $8,000 on Japan trip without considering it represented 80% of their budget for flights alone",
+      "evidence": "I see money in our bank, I want to spend it."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "David anchored on lowest possible income number for planning, potentially underestimating their true financial capacity",
+      "evidence": "I wanted to pick the lowest possible number that I know that I could sustain as part of having a consistent CSP."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Both partners default to traditional gender roles around money despite explicitly wanting to break the pattern",
+      "evidence": "It is my responsibility as well, because it's a partnership, but David can take care of it. Just like my dad took care of it."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Overwhelm-triggered shutdown",
+      "description": "When Katy feels flooded with financial questions or complexity, she mentally and emotionally disengages from the conversation entirely",
+      "trigger": "Multiple sequential questions about costs, timelines, or financial implications"
+    },
+    {
+      "dynamic": "Validation-seeking before logistics",
+      "description": "Katy needs emotional acknowledgment and celebration before she can engage with practical planning",
+      "trigger": "Sharing exciting personal news and receiving questions instead of congratulations"
+    },
+    {
+      "dynamic": "Anxiety-driven interrogation",
+      "description": "David's anxiety about financial uncertainty manifests as increasingly specific and urgent questions",
+      "trigger": "Approaching deadlines for financial commitments without clarity on details"
+    },
+    {
+      "dynamic": "Surprise at support",
+      "description": "Katy was shocked when David actually worked to make her PhD financially feasible, suggesting she expected rejection",
+      "trigger": "Seeing David's Loom video working through the numbers to show it was doable"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Planning Japan honeymoon where flights consumed 80% of total budget",
+      "root_cause": "Katy's 'see money, spend money' approach without understanding budget allocation",
+      "evidence": "Flights were 80% of the budget we had to Japan. I was like, how are we going to do anything in Japan?"
+    },
+    {
+      "misstep": "Accepting PhD fellowship without partner discussion on financial implications",
+      "root_cause": "Viewing personal education as separate from marital finances; avoidance of money conversations",
+      "evidence": "Telling the school that I was going to accept the fellowship money, I did it, and then I told you afterwards."
+    },
+    {
+      "misstep": "$1,167/month car payment on $116k household income",
+      "root_cause": "Purchase made pre-marriage without joint financial consideration",
+      "evidence": "David bought the Bronco before we got married... So he could get whatever car he wanted."
+    }
+  ],
+  "money_scripts": [
+    "I need to be able to take care of myself financially in case something happens to my spouse",
+    "Men should be the financial providers and managers",
+    "Money conversations are inherently uncomfortable and should be avoided",
+    "If I want something, I need permission to buy it",
+    "Personal decisions about self-improvement are separate from marital finances",
+    "Being good with money means being able to provide everything the family needs",
+    "Education is the path to financial security",
+    "Saving more means sacrificing current lifestyle"
+  ],
+  "relationship_dynamics": [
+    "Traditional gender role replication despite stated desire to change",
+    "Pursuer-avoider pattern: David chases financial clarity, Katy evades",
+    "Parent-child dynamic around spending permissions",
+    "Celebration vs. logistics misalignment in communication styles",
+    "One partner owns financial knowledge, other remains intentionally uninformed",
+    "Formal/professional communication replacing intimate conversation (emails, Loom videos)"
+  ],
+  "breakthroughs_or_insights": [
+    "Katy realizes her mom's advice to 'be able to take care of yourself' directly drove her PhD decision 20 years later",
+    "Katy recognizes she's replicating her parents' traditional dynamic despite wanting to change",
+    "Katy discovers that reallocating money for investing doesn't require major lifestyle changes: 'I envisioned this being so hard and it's really not'",
+    "David acknowledges his questions come across differently than intended: 'in my mind it's one thing and out of my mouth, it's another'",
+    "Both recognize they need to separate logistics conversations from celebration moments",
+    "David realizes he doesn't want to be 'the technician or the leader' but a partner"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Partner completely disengages from financial management and has no visibility into household finances",
+      "product_implication": "Simplified financial dashboard with 'essentials only' view for less engaged partners; gamified onboarding to build comfort"
+    },
+    {
+      "signal": "Asking permission for purchases instead of checking available budget",
+      "product_implication": "Real-time guilt-free spending balance notification; 'Can I afford this?' quick-check feature"
+    },
+    {
+      "signal": "Major decisions made without understanding full financial picture or partner input",
+      "product_implication": "Major expense simulator showing impact on goals; joint decision workflow requiring both partners to review"
+    },
+    {
+      "signal": "Difficulty understanding long-term investment projections and retirement needs",
+      "product_implication": "Interactive compound interest visualizer; retirement readiness score with plain-language explanations"
+    },
+    {
+      "signal": "One partner creates external tools (spreadsheets, Loom videos) for financial planning",
+      "product_implication": "Built-in scenario modeling and shareable financial plans within the app"
+    },
+    {
+      "signal": "No framework for celebrating financial wins vs. discussing logistics",
+      "product_implication": "Separate 'wins' celebration feed vs. 'planning' workspace; prompted celebration moments for milestones"
+    },
+    {
+      "signal": "Confusion about variable income from business and how to plan around it",
+      "product_implication": "Self-employed income tracking with recommended salary vs. distribution planning tools"
+    },
+    {
+      "signal": "Money meetings become overwhelming and one partner checks out after 15 minutes",
+      "product_implication": "Timed money date agendas with built-in breaks; progress saving so meetings can be shorter and more frequent"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_171_I_got_into_a_PhD_program_But_hes_only_worrying_about_the_cost.txt",
+    "input_tokens": 17680,
+    "output_tokens": 2506,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

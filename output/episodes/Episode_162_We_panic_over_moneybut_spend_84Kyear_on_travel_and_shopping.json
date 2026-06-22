@@ -1,0 +1,193 @@
+{
+  "episode_title": "We panic over money but spend $84K/year on travel and shopping",
+  "people": {
+    "names": [
+      "Paul",
+      "Maddie",
+      "Ramit Sethi"
+    ],
+    "context": "Engaged couple living in London. Maddie is 29, earns ~$235K/year in a high-income job. Paul is 33, recently left his startup job due to mental health strain, currently unemployed. Net worth ~$649K (partly inherited). Planning a wedding for September 2025. Living on one income while spending more than they earn monthly."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Compulsive spending despite financial anxiety",
+      "description": "Simultaneously feeling panicked about money while continuing to overspend on discretionary items like travel and shopping",
+      "evidence": "I constantly live between two feelings, which is like, I'm going to live a bougie great life... And then the other side, constantly feeling stressed and guilty about it.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Control-seeking through micromanagement",
+      "description": "Maddie monitors Paul's job search activities multiple times daily as a way to feel control over financial uncertainty",
+      "evidence": "I guess it feels like I have some sense of control over something that feels very out of my control.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Avoidance of concrete financial analysis",
+      "description": "Both partners avoid running specific numbers on how long they can sustain current spending, preferring to live in anxiety rather than face concrete data",
+      "evidence": "Personally, I'm avoiding the step of running the numbers fully on how many months we can take before I have to take a more drastic step.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Guilt-laden purchasing followed by regret",
+      "description": "Internal battle before purchases, followed by periods of complete spending bans, then overcorrection with excessive buying",
+      "evidence": "I'll go through periods where I'll completely ban myself from online shopping and then periods of buying way too much.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Proceeding with purchases while stressed",
+      "description": "Making large financial decisions (engagement party, wedding) then feeling bad throughout the entire experience",
+      "evidence": "We're going to do this. We're not even sure if we should do it, and we're going to feel bad the entire time.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Inability to say no to social commitments",
+      "description": "Automatic yes to friends' invitations regardless of financial impact, driven by fear of missing out",
+      "evidence": "Do you ever say, no, I can't go because we can't afford it? No.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Social comparison bias",
+      "manifestation": "Spending calibrated to peer group rather than personal financial reality; friends with family wealth normalize expensive lifestyle",
+      "evidence": "We hang out with people who money feels to be less of a concern due to their backgrounds."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing immediate social experiences (trips, weddings) over long-term financial security despite intellectual understanding of consequences",
+      "evidence": "I don't want to say no to things."
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Paul believes job situation will resolve quickly without concrete planning or worst-case analysis",
+      "evidence": "Six months from now, this will all be in the rear-view mirror."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Wedding budget anchored to friends' spending rather than their own financial situation",
+      "evidence": "I basically just decided that based on comparing it to friends' weddings, the number didn't seem like it would destroy our finances."
+    },
+    {
+      "bias": "Mental accounting error",
+      "manifestation": "Maddie only views checking account as 'real money' despite significant investments",
+      "evidence": "I believe that our money is our checking account. I don't feel comfortable tapping into anything outside of my checking account."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Continued lifestyle spending patterns despite income dropping to one salary",
+      "evidence": "Even with our aggressive spending to start the year and being on only one income, our savings and investments have still grown each month, despite month to month being slightly in the red."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Anxiety comfort zone",
+      "description": "Maddie has normalized being stressed about money; calm feels uncomfortable and unfamiliar",
+      "trigger": "Any situation requiring financial calm or security feels foreign"
+    },
+    {
+      "dynamic": "Transferred pressure spiral",
+      "description": "Maddie's financial anxiety transfers to Paul through micromanagement, recreating his previous toxic work environment",
+      "trigger": "Paul's unemployment and Maddie's sole-breadwinner status"
+    },
+    {
+      "dynamic": "Guilt-shame cycle around spending",
+      "description": "Purchases trigger guilt, which leads to spending bans, which leads to deprivation feelings, which leads to overspending",
+      "trigger": "Any discretionary purchase, especially shopping and travel"
+    },
+    {
+      "dynamic": "Identity threat from financial role reversal",
+      "description": "Paul's self-worth tied to work success; unemployment creates shame and avoidance",
+      "trigger": "Questions about job search progress or financial contribution"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Spending 62% ($7K/month, $84K/year) on discretionary items while on single income",
+      "root_cause": "Social pressure combined with inability to differentiate wants from needs; lack of joint spending limits",
+      "evidence": "If this is true, this is $84,000 a year in guilt-free spending."
+    },
+    {
+      "misstep": "Planning $80-150K wedding without realistic budget analysis",
+      "root_cause": "Anchoring to friends' weddings rather than personal financial analysis; underestimating phantom costs",
+      "evidence": "We budgeted 80,000. I basically just decided that based on comparing it to friends' weddings."
+    },
+    {
+      "misstep": "Not adjusting lifestyle after transitioning to one income",
+      "root_cause": "Emotional attachment to lifestyle; avoidance of difficult conversations about cuts",
+      "evidence": "We should probably be reducing our expenses, making sure that we fit within Maddie's income."
+    },
+    {
+      "misstep": "Attending 8-9 weddings in one year while on reduced income",
+      "root_cause": "FOMO and inability to prioritize which relationships are truly essential",
+      "evidence": "I thought the number was closer to eight or nine."
+    }
+  ],
+  "money_scripts": [
+    "Money can be taken away at any moment",
+    "I don't deserve to feel good about money",
+    "Being stressed about money is my natural state",
+    "Money in investments isn't real money - only checking account counts",
+    "If I earn more, I should be able to spend more without limits",
+    "Saying no to friends means I'm poor",
+    "My worth is tied to my career success and income",
+    "We need to keep up with our wealthy friends",
+    "Spending on experiences with friends is always justified",
+    "Financial security is impossible to achieve"
+  ],
+  "relationship_dynamics": [
+    "Maddie takes on unnecessary labor by monitoring Paul's job search",
+    "Stress transmission from one partner to the other (similar to Maddie's parents)",
+    "Avoidance of direct financial conversations about hard trade-offs",
+    "Misaligned urgency levels - Maddie wants immediate job, Paul wants right fit",
+    "Parent-child dynamic emerging with Maddie checking on Paul's progress",
+    "Paul withdraws while Maddie pursues on financial topics"
+  ],
+  "breakthroughs_or_insights": [
+    "Maddie recognizing she has become her stressed father rather than her carefree former self",
+    "Understanding that Paul's job search micromanagement mirrors his previous toxic work environment",
+    "Realizing they never feel good about spending regardless of the amount",
+    "Acknowledging that lifestyle requires $600-800K income they don't have",
+    "Recognizing the pattern: stress about money regardless of income level",
+    "Understanding they're living paycheck-to-paycheck despite high income"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Spending continues despite anxiety because there's no visibility into what 'enough' looks like",
+      "product_implication": "Runway calculator showing exactly how many months of expenses current savings covers at current burn rate"
+    },
+    {
+      "signal": "Wedding budget based on peer comparison rather than personal finances",
+      "product_implication": "Goal-based savings calculator that shows trade-offs (e.g., wedding cost vs. investment growth lost)"
+    },
+    {
+      "signal": "Only checking account feels like 'real money'",
+      "product_implication": "Unified net worth dashboard that makes investments feel as tangible as checking balance"
+    },
+    {
+      "signal": "No systematic tracking of guilt-free spending across categories",
+      "product_implication": "Category-based spending limits with real-time alerts when approaching caps"
+    },
+    {
+      "signal": "Difficulty saying no to social spending invitations",
+      "product_implication": "Social spending tracker that shows cumulative cost of friend group activities"
+    },
+    {
+      "signal": "Sunday catch-ups mentioned as helpful post-intervention",
+      "product_implication": "Automated weekly financial summary designed for couples to review together"
+    },
+    {
+      "signal": "Fear of job loss driving anxiety despite substantial savings",
+      "product_implication": "Emergency fund adequacy score with scenario modeling (job loss, income reduction)"
+    },
+    {
+      "signal": "Lifestyle creep not consciously tracked over time",
+      "product_implication": "Year-over-year spending comparison by category to visualize lifestyle inflation"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_162_We_panic_over_moneybut_spend_84Kyear_on_travel_and_shopping.txt",
+    "input_tokens": 20371,
+    "output_tokens": 2541,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

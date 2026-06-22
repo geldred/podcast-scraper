@@ -1,0 +1,168 @@
+{
+  "episode_title": "My husband doesn't trust me to run our business",
+  "people": {
+    "names": [
+      "Alyssa",
+      "Ilan",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple together since 2007, co-founders of a baklava business started during the pandemic. Both lost jobs due to COVID. Ilan is also heavily involved in cryptocurrency trading. Business is successful but causing significant relationship strain due to decision-making conflicts."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Compulsive lecturing as control mechanism",
+      "description": "Ilan consistently turns conversations into lectures about entrepreneurship, fear, and business philosophy rather than engaging with the actual topic or his partner's emotions",
+      "evidence": "Within five seconds, you turned it into a lecture about the fears that a baby is born with.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Agreement paralysis - failing to act on resolved decisions",
+      "description": "Alyssa reaches agreements with Ilan but fails to execute on them, instead letting anxiety cause her to restart the same argument",
+      "evidence": "Ilan has already told Alyssa that this is fine... She got the go-ahead. She got an agreement with Ilan. And instead of pushing forward, she buried her head in the sand and pretended that it hadn't actually happened.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Proxy communication - talking about partner instead of self",
+      "description": "Both partners constantly describe what the other person thinks, feels, or wants rather than speaking about their own experience",
+      "evidence": "One thing I noticed is that you both love to talk about what the other person does, or thinks, or wants, and you actually don't talk about yourself at all.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Opportunity chasing over commitment honoring",
+      "description": "Ilan abandons agreed-upon responsibilities when he perceives a higher-value opportunity elsewhere",
+      "evidence": "There were times when he was supposed to do a market, and some exciting thing happened on the crypto, he saw an opportunity to make a bunch of money and he just didn't go to the market.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Unilateral financial decision-making",
+      "description": "Ilan makes major financial decisions without genuine discussion or input from his partner",
+      "evidence": "He said, 'I'm going to do this cryptocurrency thing.' And it wasn't really a discussion. It was just like he is going to do it.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Fundamental attribution error",
+      "manifestation": "Ilan attributes Alyssa's hesitation to her fundamental nature ('she's not an entrepreneur, she's an employee') rather than situational factors or his own behavior",
+      "evidence": "I'm an entrepreneur. She's not an entrepreneur. She is an employee."
+    },
+    {
+      "bias": "Self-serving bias",
+      "manifestation": "Ilan claims he rarely struggles with his responsibilities while dismissing clear evidence of failure",
+      "evidence": "When asked about struggling with his part: 'I barely do. Rarely.' Despite not showing up to a market he committed to."
+    },
+    {
+      "bias": "Overconfidence bias",
+      "manifestation": "Both partners believe they understand each other far better than they actually do",
+      "evidence": "Maybe 80% of the time, you're right, but 20% of the time, you're way off, and both of you believe that you know the other person better than you actually do."
+    },
+    {
+      "bias": "Status quo bias / Loss aversion",
+      "manifestation": "Alyssa avoids making changes even when given permission because she fears the decision might be reversed",
+      "evidence": "I'm afraid that he'll change his mind. And then I have to battle my way back to it, try and win another argument, which takes so much energy."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Fear-based paralysis",
+      "description": "Alyssa's childhood experiences with an alcoholic father created a pattern of accepting what comes rather than advocating for herself, leading to inaction even when given permission",
+      "trigger": "When given autonomy to make decisions, fear of having that autonomy revoked causes paralysis"
+    },
+    {
+      "dynamic": "Dismissiveness as emotional armor",
+      "description": "Ilan deflects emotional conversations into intellectual lectures about entrepreneurship and psychology",
+      "trigger": "When Alyssa shares vulnerable information or expresses needs"
+    },
+    {
+      "dynamic": "Scarcity-driven ambition",
+      "description": "Ilan's childhood poverty drives relentless pursuit of wealth and inability to feel secure with current success",
+      "trigger": "Any perceived opportunity to increase income"
+    },
+    {
+      "dynamic": "Feeling unheard leading to repeated arguments",
+      "description": "Alyssa reopens resolved discussions because she doesn't feel genuinely heard or supported",
+      "trigger": "Ilan's dismissive responses to her concerns"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Abandoning reliable income stream (farmers market) for speculative opportunity (crypto)",
+      "root_cause": "Prioritizing potential over reliability, combined with disrespect for partner's values around business commitment",
+      "evidence": "He saw an opportunity to make a bunch of money and he just didn't go to the market."
+    },
+    {
+      "misstep": "Delaying necessary business investment (hiring help) due to communication breakdown",
+      "root_cause": "Agreement paralysis on Alyssa's side and inconsistent support on Ilan's side creating a decision vacuum",
+      "evidence": "We did agree, and I was nervous that you would change your mind because we had a huge fight over it before."
+    },
+    {
+      "misstep": "Crypto investment made without joint discussion despite shared finances",
+      "root_cause": "Ilan's belief that his financial judgment supersedes the need for partnership agreement",
+      "evidence": "It wasn't really a discussion. It was just like he is going to do it, but I also don't feel comfortable with you just doing whatever you want with it since we're in a relationship together and our finances are shared."
+    }
+  ],
+  "money_scripts": [
+    "Men should be providers and make the big financial decisions",
+    "Entrepreneurship is superior to being an employee",
+    "Making mistakes is acceptable if it leads to learning (but only for the risk-taker)",
+    "I don't deserve to want more than 'basic' things",
+    "Money decisions require daring and boldness, not caution",
+    "Having enough means you shouldn't ask for more",
+    "Financial security comes from never missing an opportunity",
+    "My shoes are too big for her - financial vision is hierarchical"
+  ],
+  "relationship_dynamics": [
+    "One partner controls major decisions, other manages execution but lacks authority",
+    "Talking at each other rather than with each other",
+    "Assumed knowledge replacing actual communication",
+    "One partner's vulnerability met with lectures rather than empathy",
+    "Cyclical arguments that get resolved but never implemented",
+    "Business partnership masking power imbalance in relationship",
+    "Different risk tolerances creating ongoing friction"
+  ],
+  "breakthroughs_or_insights": [
+    "Alyssa connecting her fear of wanting more to growing up with an alcoholic father who prioritized his needs",
+    "Ilan recognizing for the first time that he turns every conversation into a lecture: 'I was thinking about my goals. I'm so spoken about my goals. Sometimes, I'm blinded about other person's needs.'",
+    "Both realizing they talk about each other rather than themselves",
+    "Alyssa articulating that she needs support to 'learn how to want'",
+    "Ilan successfully asking a genuine curiosity question: 'What do you mean, your decision-making process?'",
+    "Alyssa recognizing her agreement paralysis: 'I'm aware that I haven't acted on that despite coming to an agreement'",
+    "Ilan acknowledging: 'I realize that I hurt you by not supporting you... I wanted to listen more to you'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Unilateral investment decisions in shared financial households",
+      "product_implication": "Joint investment approval workflow - require acknowledgment from both partners before executing trades above a threshold"
+    },
+    {
+      "signal": "No visibility into partner's side investments (crypto) vs. joint business",
+      "product_implication": "Separate tracking for joint business finances vs. individual speculation with clear dashboards showing time and money allocation to each"
+    },
+    {
+      "signal": "Agreements made but not acted upon due to fear of reversal",
+      "product_implication": "Decision logging feature that records financial agreements with date stamps, reducing 'did we agree to this?' conflicts"
+    },
+    {
+      "signal": "Difficulty quantifying opportunity cost of abandoned commitments",
+      "product_implication": "Commitment tracking that shows actual vs. expected income from scheduled activities (e.g., missed market = $X lost revenue)"
+    },
+    {
+      "signal": "Business hiring decisions stalled by communication breakdown",
+      "product_implication": "Shared decision queue for business expenses with comment threads - force asynchronous discussion before in-person conflict"
+    },
+    {
+      "signal": "One partner handles day-to-day but lacks authority over small decisions",
+      "product_implication": "Tiered spending authority - automatic approval for operational expenses under threshold, escalation for larger decisions"
+    },
+    {
+      "signal": "Fear that partner will change mind on agreed financial decisions",
+      "product_implication": "Commitment contracts feature - once both partners approve a decision, it's locked with a waiting period before it can be reversed"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_1_My_husband_doesnt_trust_me_to_run_our_business.txt",
+    "input_tokens": 13153,
+    "output_tokens": 2450,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

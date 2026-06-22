@@ -1,0 +1,189 @@
+{
+  "episode_title": "He earned $17k last month but it's not enough (Part 1)",
+  "people": {
+    "names": [
+      "Kara",
+      "Drake",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, together 13 years, married 2 years. Ages 38 (Kara) and 37 (Drake). Two children: 1-year-old and 4-week-old newborn. Both entrepreneurs with variable income. Kara previously earned $17-20k/month, now earning ~$7k/month after stepping back for childcare. Drake recently earned $17k in his best month, typically ~$12k/month. Combined gross ~$19k/month. Experiencing identity crisis post-children and frequent money conflicts."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial hypervigilance as anxiety management",
+      "description": "Kara obsessively tracks and asks about incoming money multiple times daily, treating each transaction as a potential crisis",
+      "evidence": "\"For me, what the fight ends up being about is I just want to know what's coming in. What is the plan? Hey, did this client pay you? Are they on auto payment, or are they invoiced? I need to know when the cash is coming.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial avoidance through vagueness",
+      "description": "Drake avoids engaging with financial details, giving non-committal answers about when money will arrive",
+      "evidence": "\"I never actually get an answer, so it's, um, we're having it that often because I'm getting a, I'll let you know. When I find out, I'll tell you.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Weaponized language softening",
+      "description": "Kara uses 'we' instead of 'I' when describing tasks she does alone to protect Drake's feelings, sacrificing honest communication",
+      "evidence": "\"I changed my language to try and make sure that the messages– because even though I'm talking to you, I'm speaking to my husband. I know how he's going to perceive what I'm saying. I don't want him to feel blamed or unappreciated.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Emotional flooding leading to catastrophizing",
+      "description": "Small financial triggers (like using wrong card) escalate to relationship-threatening interpretations",
+      "evidence": "\"And I was like, you don't love me. You don't care about me... my mind goes straight to the worst-case scenario.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Withholding appreciation as punishment",
+      "description": "Kara acknowledges she doesn't celebrate Drake's financial wins, using past resentment to justify current withholding",
+      "evidence": "\"all I hear in my head is like, aim, effort. I did all this for this long, and you ain't never give me no recognition. That's what I hear when he's like, kiss me on my neck because I made $17,000.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Deflection through counter-grievance",
+      "description": "When partner shares vulnerability, immediately pivoting to own complaints rather than acknowledging their experience",
+      "evidence": "\"It's extremely hard to feel appreciated when I'm not being appreciated... It's very emasculating when you–\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Drake's childhood experience of seeing a $2,500 check fly out the window created a mental ceiling for his earning potential for years",
+      "evidence": "\"right then, in that moment, I unconsciously made an agreement with myself that $2,500 is enough to live. And that became my cap, and it's shown throughout my life.\""
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Kara experiences giving appreciation or ceding control as a personal loss rather than relationship investment",
+      "evidence": "\"by kissing him on the neck, metaphorically, somehow represents a loss to me. A loss of control, a loss of identity.\""
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Drake interprets all couples therapy feedback as 'fix Drake' without considering validity of suggestions",
+      "evidence": "\"in all of the therapy sessions, they have been fix Drake, fix Drake, fix Drake, instead of listen to Drake.\""
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Drake spent money freely when earning well as a young producer, unable to save for future despite high income",
+      "evidence": "\"I was making a lot of money when I was younger being a producer, and I would blow it all and barely have enough to pay rent at the end of the month\""
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Kara uses past investment and sacrifice as justification for current controlling behavior and inability to appreciate present contributions",
+      "evidence": "\"I feel like I created that momentum for the life that we live. And I had two kids, and I invested in you, and I clean the house, and I do the laundry.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Identity grief masquerading as financial anxiety",
+      "description": "Kara's constant money monitoring is actually an attempt to regain control and identity after multiple major life losses and changes",
+      "trigger": "Having children, leaving LA, father's death, ending acting career, becoming financially dependent"
+    },
+    {
+      "dynamic": "Emasculation-defensiveness spiral",
+      "description": "Drake feels emasculated when questioned about money, withdraws or becomes vague, which triggers more questioning from Kara",
+      "trigger": "Any inquiry about his income, timing of payments, or financial planning"
+    },
+    {
+      "dynamic": "Resentment accumulation through 'invisible labor' accounting",
+      "description": "Kara mentally tallies all caregiving and household contributions, building resentment that poisons her ability to celebrate wins",
+      "trigger": "Seeing Drake relaxing or enjoying himself while she works, being asked to give appreciation"
+    },
+    {
+      "dynamic": "Shame spiral around inconsistent earning",
+      "description": "Drake feels shame about variable income and past inability to match Kara's earning, leading to defensiveness when discussing money",
+      "trigger": "Questions about when payments will arrive, comparisons to Kara's past earnings"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "No shared financial infrastructure despite being married with children",
+      "root_cause": "Lack of agreed-upon system means every financial decision requires real-time negotiation, creating constant friction",
+      "evidence": "\"I have asked for months, hey, please spend from the joint account because I need to get an accurate idea of what our spending is.\""
+    },
+    {
+      "misstep": "Daily money conversations without resolution",
+      "root_cause": "No shared philosophy or automated systems means they must manually process every transaction",
+      "evidence": "\"I think we fight at least once a day\" about money"
+    },
+    {
+      "misstep": "Spending savings during travel/crisis period without clear plan",
+      "root_cause": "Lifestyle inflation and lack of emergency planning during high-earning period left them vulnerable",
+      "evidence": "\"We lost everything in LA... So I'm spending, spending, spending... We have nowhere to live. We have no cars.\""
+    },
+    {
+      "misstep": "Not matching expenses to current income reality",
+      "root_cause": "Denial about changed financial circumstances and unwillingness to cut lifestyle",
+      "evidence": "\"The amount of money that you both make right now, is it enough for you to cover your costs every month?\" \"No.\""
+    }
+  ],
+  "money_scripts": [
+    "Money is scarce and could disappear at any moment (Kara's hypervigilance)",
+    "$2,500 is enough to survive (Drake's childhood anchor)",
+    "A man's worth is determined by his ability to provide",
+    "The person who earns more has more power and control",
+    "Being asked about money is emasculating",
+    "Financial success requires masculine energy and control",
+    "If I'm not earning, I'm not contributing enough",
+    "Appreciation must be earned through consistent performance, not given freely",
+    "Asking for help or information is nagging"
+  ],
+  "relationship_dynamics": [
+    "High earner/low earner power imbalance that has recently flipped",
+    "One partner (Kara) acts as financial controller/manager while other (Drake) avoids engagement",
+    "Pursuer-distancer pattern: Kara pursues information, Drake withdraws",
+    "Scorekeeping and invisible labor accounting creating resentment",
+    "Gender role confusion: both want traditional dynamics but circumstances don't allow it",
+    "Failure to acknowledge or celebrate partner's contributions",
+    "Using past sacrifices to justify current behavior",
+    "Inability to receive vulnerability - Drake deflects when Kara opens up"
+  ],
+  "breakthroughs_or_insights": [
+    "Drake's recognition that his $2,500 mental ceiling came from a childhood memory and affected his earning for years",
+    "Kara's admission that giving appreciation feels like a 'loss of control, loss of identity'",
+    "Kara recognizing she uses 'we' language to protect Drake's feelings at the expense of honest communication",
+    "Both agreeing their current communication approach is not working",
+    "Kara's realization that her identity crisis extends beyond money to motherhood, career, and sense of self",
+    "Drake committing to 'not make any purchases without looking at the budget first' - which moved Kara to near tears"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Inability to track spending across multiple accounts (personal vs joint)",
+      "product_implication": "Unified household spending view that aggregates all linked accounts automatically, eliminating need for manual transfers or tracking"
+    },
+    {
+      "signal": "Variable/irregular income creates anxiety about cash flow timing",
+      "product_implication": "Income forecasting tool for entrepreneurs that tracks invoice status, expected payment dates, and projects cash flow"
+    },
+    {
+      "signal": "Daily money conversations without resolution or progress",
+      "product_implication": "Structured weekly money check-in feature with agenda template and progress tracking to reduce ad-hoc conflicts"
+    },
+    {
+      "signal": "One partner bears entire mental load of financial management",
+      "product_implication": "Shared dashboard with task assignments, notifications to both partners, and visibility into who's handling what"
+    },
+    {
+      "signal": "Spending exceeds income but no clear visibility into the gap",
+      "product_implication": "Real-time income vs expenses tracker with alerts when approaching overspend, specific to variable income households"
+    },
+    {
+      "signal": "Celebrations and wins go unacknowledged",
+      "product_implication": "Milestone celebration feature that highlights achievements (e.g., 'Best earning month ever!') and prompts partners to acknowledge"
+    },
+    {
+      "signal": "Difficulty predicting expenses with new baby",
+      "product_implication": "Life event planning tool that models expense changes for major transitions (new baby, job change, etc.)"
+    },
+    {
+      "signal": "ADD/executive function challenges making it hard to remember which card to use",
+      "product_implication": "Smart payment routing that automatically categorizes and allocates spending regardless of which card is used"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_117_He_earned_17k_last_monthbut_its_not_enough_Part_1.txt",
+    "input_tokens": 13797,
+    "output_tokens": 2894,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

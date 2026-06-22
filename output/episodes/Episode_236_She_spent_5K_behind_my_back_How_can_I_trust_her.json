@@ -1,0 +1,210 @@
+{
+  "episode_title": "She spent $5K behind my back — How can I trust her?",
+  "people": {
+    "names": [
+      "Alex",
+      "Jackie",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, 11 years together, ages 34 (Alex) and 33 (Jackie), four children under age 8, household income $91,000, living in North Dakota. Alex works full-time while Jackie is a stay-at-home mom who homeschools. They are in financial distress with 87% fixed costs and dwindling savings, complicated by trust issues after Jackie secretly spent $5,000 on coaching and later $16,000 on a photography course."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Control through tracking without action",
+      "description": "Alex meticulously tracks every expense in a complex spreadsheet but never translates the data into meaningful behavioral changes or decisions",
+      "evidence": "I know that this tracking system is archaic and doesn't work... We would have conversations about things and try to make adjustments... Getting actual results from doing that was very hard for us.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Secret spending as rebellion/autonomy assertion",
+      "description": "Jackie makes large purchases without discussion as an act of reclaiming control in a relationship where she feels managed",
+      "evidence": "She was like, I got to tell you something. And then she's like, I spent $5,000 thousand dollars on this coaching program.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Crisis-driven financial engagement",
+      "description": "The couple only engages seriously with finances when facing imminent disaster, then abandons the discipline once the crisis passes",
+      "evidence": "We were meeting weekly to talk about budget, vision for the family... But then some of the kids would go down late and we wouldn't do that... Once the debt was paid off, what happened to those meetings? I think it got sporadic.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Financial delegation as avoidance",
+      "description": "Jackie completely delegates financial awareness to Alex, not even knowing basic account balances or budget numbers",
+      "evidence": "Alex is the tracker. Alex is in charge. Alex is the one-- and I forget to text him sometimes, a lot of the times.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Excitement at crisis rather than prevention",
+      "description": "Jackie becomes energized by financial emergencies rather than feeling motivated by stable growth",
+      "evidence": "Oh, no. I don't like that this excites me. I don't like that this excites me. Why does this excite me? Because then I'm like, 'Now we have to go do something.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Unlimited spending on children",
+      "description": "No boundaries set on children's expenses while restricting all other categories",
+      "evidence": "Is there a limit on how much you spend on for kids? No... But there's a limit on a lot of other stuff, huh? Yeah.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Magical thinking / External locus of control",
+      "manifestation": "Believing that divine intervention or luck will solve financial problems rather than systematic planning",
+      "evidence": "We saw the miracles that happened to bring us out of that, that it's almost like, oh, it's okay if we're in debt... God was very much like, 'This is not what I have for you.'"
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Assuming more income would automatically solve problems without changing spending patterns",
+      "evidence": "If we just made more, everything would change... We would have guilt-free spending with groceries... everything would be organized in a better way."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Maintaining 10% tithing despite severe financial distress because 'that's what you're supposed to do'",
+      "evidence": "For me, it's, I think, more that than it is like, I believe God's going to lightning bolt me if we don't tithe... I've done this my whole life."
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Continuing with ineffective systems because of time already invested",
+      "evidence": "Alex maintained the budget spreadsheet for 10 years despite it never leading to meeting their goals: 'a budget of what we were trying to hit every month and did not hit ever'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Alex anchored to childhood lesson that 'if I'm not saving everything, it's not enough' creating impossible standards",
+      "evidence": "I put everything into a savings, and I only spent tips. And so in my head, if I'm not saving everything, it's not enough."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Jackie prioritizing immediate emotional needs (depression relief) over long-term financial stability",
+      "evidence": "I needed someone who was outside of it all to give me just a broader perspective... I can't cancel it because I need this right now."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral after secret spending",
+      "description": "Jackie experienced severe anxiety and physical symptoms after making the secret purchase, believing she might die",
+      "trigger": "Making a large financial decision without partner's knowledge"
+    },
+    {
+      "dynamic": "Betrayal and floor-dropping sensation",
+      "description": "Alex felt dizzying betrayal when discovering the secret spending, fundamentally shifting his sense of partnership safety",
+      "trigger": "Learning about undisclosed $5,000 purchase"
+    },
+    {
+      "dynamic": "Depression masked as financial aspiration",
+      "description": "Jackie's coaching purchases were actually attempts to address untreated depression and lack of direction, not genuine business investments",
+      "trigger": "Isolation, feeling unable to function, lack of identity beyond motherhood"
+    },
+    {
+      "dynamic": "Discouragement leading to disengagement",
+      "description": "Jackie withdraws from financial participation when goals keep moving or feel unattainable",
+      "trigger": "Alex moving goalposts from 3 months to 4 months to 6 months of savings"
+    },
+    {
+      "dynamic": "Loneliness in financial gatekeeping",
+      "description": "Alex feels isolated carrying the entire burden of financial awareness while Jackie avoids engagement",
+      "trigger": "Being solely responsible for tracking while feeling like results depend on partner's cooperation"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Secret $5,000 coaching program purchase",
+      "root_cause": "Untreated depression, lack of communication channels, feeling managed rather than partnered",
+      "evidence": "I was so depressed... I just felt so depressed, so without direction. So not able to function as a human being."
+    },
+    {
+      "misstep": "$16,000 photography course that yielded only $6,000 in income",
+      "root_cause": "Dreamer mentality seeking one-purchase solutions; pursuing photography when true passion was songwriting",
+      "evidence": "It was $16,000 instead of $5,000... And then I made 6,000 that year... being super dishonest about what I wanted to do. My dream job is to be a songwriter."
+    },
+    {
+      "misstep": "Spending more than income monthly while savings dwindle",
+      "root_cause": "No unified spending plan; tracking without limits; no accountability for miscellaneous/variable expenses",
+      "evidence": "You're at least not counting 20% of the stuff you're spending, which is why your savings account's dwindling."
+    },
+    {
+      "misstep": "Quitting job without financial runway, depleting $16,000 in six months",
+      "root_cause": "Pattern of accumulating savings then depleting during crisis without systemic change",
+      "evidence": "The first time was because of quitting that job basically for mental health reasons. Having no income for six months, blowing 16 grand in six months."
+    }
+  ],
+  "money_scripts": [
+    "If we are good people and tithe, God will provide",
+    "Money will always work out somehow (miracles, windfalls, resourcefulness in crisis)",
+    "We don't have the money for that (scarcity mindset from Jackie's childhood)",
+    "If I'm not saving everything, it's not enough",
+    "Never carry debt - debt is morally wrong",
+    "One big purchase/course will solve all our problems",
+    "Spending on children is always justified and unlimited",
+    "The person who tracks money is 'in control'",
+    "Not spending money makes you good with money",
+    "If we just made more money, everything would change"
+  ],
+  "relationship_dynamics": [
+    "Chaser-Avoider dynamic: Alex chases with tracking/questions, Jackie avoids with delegation/disengagement",
+    "Parent-child financial dynamic: Jackie operates like a child asking permission or hiding purchases",
+    "Gatekeeper-rebel pattern: Alex controls access, Jackie rebels through secret spending",
+    "Moving goalpost frustration: Alex keeps raising savings targets, Jackie feels her turn for spending will never come",
+    "Crisis as bonding: Couple only connects deeply about money when facing emergency",
+    "Dreams as chickens: Alex feels responsible for chasing/managing Jackie's many ideas",
+    "Mutual blame cycle: Alex blames Jackie for overspending, Jackie feels controlled and unsupported"
+  ],
+  "breakthroughs_or_insights": [
+    "Jackie realized she can own her identity and show up as a financial partner rather than being managed",
+    "Alex recognized his tracking system created an environment where Jackie felt untrusted and disengaged",
+    "Both agreed to reduce tithing temporarily with a plan to increase it as milestones are hit",
+    "Jackie discovered her course purchases were actually about depression, not business",
+    "Couple recognized that hope/miracles cannot be a financial strategy - they need a systematic plan",
+    "Alex acknowledged his fear of Jackie's spending dreams may have been moving goalposts unfairly",
+    "Jackie shifted from 'Alex will figure it out' to taking ownership of specific budget categories",
+    "Both realized the crisis-driven engagement pattern and committed to consistent weekly meetings"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "10 years of manual tracking with no behavioral change or goal achievement",
+      "product_implication": "Tracking alone is not enough - tool needs to prompt action, show trends toward goals, and celebrate progress toward specific milestones"
+    },
+    {
+      "signal": "Text-based expense reporting between partners creates friction and is abandoned",
+      "product_implication": "Automatic transaction sharing between partners with categorization; eliminate manual reporting requirement"
+    },
+    {
+      "signal": "One partner has no visibility into budget numbers or financial state",
+      "product_implication": "Simplified dashboard view for less-engaged partner showing only key numbers: remaining budget by category, days until payday, progress to savings goal"
+    },
+    {
+      "signal": "Miscellaneous/variable expenses are invisible and cause budget overruns",
+      "product_implication": "Automatic flagging when uncategorized or 'miscellaneous' spending exceeds threshold; prompt to categorize or acknowledge"
+    },
+    {
+      "signal": "Crisis triggers engagement; stability triggers disengagement",
+      "product_implication": "Gamification elements that maintain engagement during stable periods; streak tracking for budget adherence; visual progress toward positive goals (not just avoiding negatives)"
+    },
+    {
+      "signal": "No system for handling irregular income (bonuses)",
+      "product_implication": "Bonus/windfall allocation tool: when large deposit detected, prompt user to allocate according to pre-set rules (e.g., 50% savings, 30% debt, 20% discretionary)"
+    },
+    {
+      "signal": "Children's expenses have no limit while other categories are restricted",
+      "product_implication": "Category-specific spending limits with alerts; ability to set 'protected' vs 'flexible' categories; family spending insights showing per-child costs"
+    },
+    {
+      "signal": "Partner dreams/goals are invisible in financial planning",
+      "product_implication": "Individual 'dream fund' savings buckets visible to both partners; ability to allocate small amounts to personal goals within shared budget"
+    },
+    {
+      "signal": "Moving goalpost problem - savings target keeps changing",
+      "product_implication": "Locked milestone system: once emergency fund target is set, tool celebrates hitting it before prompting next goal; prevents goalpost moving"
+    },
+    {
+      "signal": "Weekly meetings effective when held but easily abandoned",
+      "product_implication": "Scheduled money date reminders with pre-populated agenda; 'meeting notes' template showing what to discuss; streak tracking for consistent check-ins"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_236_She_spent_5K_behind_my_back_How_can_I_trust_her.txt",
+    "input_tokens": 29760,
+    "output_tokens": 3216,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

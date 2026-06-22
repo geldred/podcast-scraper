@@ -1,0 +1,187 @@
+{
+  "episode_title": "I never know when spending money on something will be an issue with him",
+  "people": {
+    "names": [
+      "Brad",
+      "Becca",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, together for over half their lives, married 8 years, three young children (ages 4-6). Combined income ~$105,000-$115,000. Brad is primary earner, Becca works part-time as a bookkeeper. Significant debt: $290K mortgage, $35K auto loan, $25K RV loan, ~$10K credit card debt. Brad struggles with emotional volatility around money."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Emotional volatility cycle with money",
+      "description": "Brad oscillates between feeling fine about finances and panic mode, creating unpredictable reactions to spending",
+      "evidence": "He manages, manages, manages, and he feels good, feels good, he feels good, and then he panics, and he goes off the rails, and he's constantly, 'We don't have it for that. We can't do that.' But then, a couple of days later, it's like he's back on the horse again and he's ready to just live life.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Impulsive purchasing followed by guilt",
+      "description": "Makes large purchases impulsively, often on credit, then experiences anxiety about paying them off",
+      "evidence": "Once I was introduced to credit cards and found out I could get something now immediately and pay it off over time, that's been my go-to.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Inability to delegate or trust others' work",
+      "description": "Insists on doing projects himself and recreating others' work rather than accepting help or existing solutions",
+      "evidence": "Without looking at the one that I sent, he created his own... In case I would think of something that she didn't.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "80% completion pattern",
+      "description": "Gets projects mostly done but never finishes them, inherited from father",
+      "evidence": "Projects that my dad would work on, he'd get 80% of the way there, and then the last 20%, it would either not get done or it would take a long time to get done.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Checking account balance as emotional barometer",
+      "description": "Uses checking account balance as primary indicator of financial health rather than understanding full financial picture",
+      "evidence": "He still used that checking account as the gauge of our success, and I'm like, 'But look, tomorrow, if something came out early, it's okay, that's why we have a buffer in the checking account.'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Spending avoidance based on partner's mood",
+      "description": "Becca modifies her spending decisions based on anticipating Brad's emotional reaction rather than actual financial reality",
+      "evidence": "Oftentimes, I find myself making decisions on how I spend money based off of his emotion, as opposed to, do I really want it or do I really want to do it? It's, how is Brad going to respond?",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias / Hyperbolic discounting",
+      "manifestation": "Consistently chooses immediate gratification over delayed rewards, using credit to get things now rather than saving",
+      "evidence": "What is the benefit of waiting for something to pay for it in full when you can get it now and pay the same amount in the end?"
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Believes he'll figure out how to pay for things later without concrete plans",
+      "evidence": "That's exactly what I do, I'll figure it out later."
+    },
+    {
+      "bias": "Anchoring bias (monthly payments)",
+      "manifestation": "Evaluates affordability based on monthly payment rather than total cost of ownership",
+      "evidence": "How did you decide how much money you could afford to spend on this truck when you bought it? Let me guess. Was it about the monthly payments? 'Yeah, ultimately.'"
+    },
+    {
+      "bias": "Social proof / Normalization bias",
+      "manifestation": "Views credit card debt as acceptable because family members also have it",
+      "evidence": "I know for a fact that my siblings have credit card debt... I don't ever really hear them talk about it in a negative way. It's just, yeah, I have it."
+    },
+    {
+      "bias": "Perfectionism / Maximizing bias",
+      "manifestation": "Paralyzed by decisions due to fear of not choosing the optimal option",
+      "evidence": "I couldn't decide on a floor mat for inside the door, because I just was overwhelmed, didn't want to make the wrong decision... I was worried I'd make the wrong decision... That I didn't choose the optimum, I didn't pick the best."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Fear of making mistakes tied to intelligence/self-worth",
+      "description": "Equates making financial mistakes with being unintelligent, creating paralysis and shame",
+      "trigger": "Any decision-making scenario, especially purchases"
+    },
+    {
+      "dynamic": "Shame spiral creating avoidance-then-splurge cycle",
+      "description": "Anxiety about money leads to restriction, which builds pressure, which releases in impulsive spending",
+      "trigger": "Accumulating sense of deprivation followed by desire for immediate relief"
+    },
+    {
+      "dynamic": "Emotional contagion affecting household",
+      "description": "Brad's money stress permeates the household atmosphere even when not discussed",
+      "trigger": "Brad walking in the door after stressful financial thoughts"
+    },
+    {
+      "dynamic": "Walking on eggshells around spending",
+      "description": "Becca cannot predict which purchases will trigger Brad's anxiety, creating constant uncertainty",
+      "trigger": "Any purchase, regardless of size or necessity"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Buying $50,000 truck on $115,000 household income",
+      "root_cause": "Decision made based on monthly payment affordability rather than total cost; rationalized by needing to pull RV (which was also an unaffordable purchase)",
+      "evidence": "You cannot afford a $50,000 car when you make $115,000... How did you decide how much money you could afford to spend on this truck when you bought it? 'Yeah, ultimately' [monthly payments]."
+    },
+    {
+      "misstep": "Using 0% promotional financing as primary purchasing strategy",
+      "root_cause": "Treating promotional periods as a way to afford things that are unaffordable rather than a optimization tool",
+      "evidence": "We waited for a Lowe's promotional period... at the end of the promotional period, you've got to make some larger payments or you're going to be paying the interest."
+    },
+    {
+      "misstep": "Accumulating 10 credit cards including multiple store cards",
+      "root_cause": "Chasing small upfront discounts without considering long-term financial complexity and temptation",
+      "evidence": "Probably around 10... That was me, but we haven't used that in— [Gap/Old Navy card]"
+    },
+    {
+      "misstep": "Buying RV which cascaded into truck purchase",
+      "root_cause": "Not considering total cost of ownership and downstream purchase requirements",
+      "evidence": "You need to spend a bunch of money on an RV, which then forces you to spend even more money to buy something that can pull that thing."
+    }
+  ],
+  "money_scripts": [
+    "I can have it now and figure out how to pay for it later",
+    "Monthly payment affordability equals true affordability",
+    "If I can do it myself, I shouldn't pay someone else",
+    "Making financial mistakes means I'm unintelligent",
+    "Credit card debt is normal and acceptable",
+    "Being held to a higher standard means I can't ask for help or make mistakes",
+    "Saving is for children; adults use credit",
+    "If I don't choose the optimal option, I've failed"
+  ],
+  "relationship_dynamics": [
+    "Brad's emotional volatility around money controls Becca's spending behavior",
+    "Becca handed off financial management out of frustration rather than genuine delegation",
+    "Brad undermines Becca's financial competence by recreating her work",
+    "Money conversations follow predictable unproductive pattern every few months",
+    "Brad's money anxiety 'bleeds over' into family time and relationship quality",
+    "Becca walking on eggshells, unable to predict what will trigger Brad",
+    "Ultimatum delivered: relationship consequences threatened if pattern doesn't change"
+  ],
+  "breakthroughs_or_insights": [
+    "Brad recognizing his pattern mirrors his father's 80% completion habit",
+    "Brad acknowledging his inability to trust others' work extends beyond lawn care to undermining his wife",
+    "Recognition that checking account balance is not the right metric for financial health",
+    "Brad admitting 'I just don't see a way out' - acknowledging the trapped feeling",
+    "Connection made between childhood standard of 'being the oldest' and current perfectionism/shame around mistakes",
+    "Becca's ultimatum creating first genuine motivation for change in Brad"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User checks checking account obsessively as sole financial health indicator",
+      "product_implication": "Financial health dashboard that shows net worth, cash flow, and upcoming obligations in context - not just current balance"
+    },
+    {
+      "signal": "Promotional financing periods create anxiety and are often mismanaged",
+      "product_implication": "Promotional balance tracker with countdown, required payment calculator, and alerts before interest kicks in"
+    },
+    {
+      "signal": "Unable to predict which purchases will cause partner conflict",
+      "product_implication": "Shared spending allowance visibility with pre-agreed category budgets that both partners can see"
+    },
+    {
+      "signal": "Monthly payment focus obscures true cost of purchases",
+      "product_implication": "Total cost of ownership calculator triggered when detecting loan/financing discussions, showing real cost including interest"
+    },
+    {
+      "signal": "No saving habit - purchases made without saving up first",
+      "product_implication": "Goal-based savings buckets with visual progress and 'ready to buy' notifications when goal is reached"
+    },
+    {
+      "signal": "Multiple credit cards with balances across different stores",
+      "product_implication": "Unified debt dashboard showing all cards, promotional deadlines, suggested payoff order, and progress visualization"
+    },
+    {
+      "signal": "Emotional volatility not connected to actual financial state",
+      "product_implication": "Mood check-in feature that correlates emotional state with actual financial metrics to build reality-based confidence"
+    },
+    {
+      "signal": "Couple not aligned on financial picture despite one partner having bookkeeping skills",
+      "product_implication": "Couples financial onboarding that creates shared vocabulary and single source of truth both can access"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_29_I_never_know_when_spending_money_on_something_will_be_an_issue_with_him.txt",
+    "input_tokens": 11909,
+    "output_tokens": 2794,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

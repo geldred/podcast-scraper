@@ -1,0 +1,196 @@
+{
+  "episode_title": "We have a $1M trust - but a $30k budget (Part 1)",
+  "people": {
+    "names": [
+      "Kate",
+      "Keith",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Kate (45) and Keith (53), split time between Maine and Hawaii. Kate has Long COVID affecting her work capacity. Combined net worth ~$1.89M but annual income only ~$30k. Kate comes from wealthy family with trust fund, Keith filed bankruptcy after 2008 crash. They run two small businesses (wedding photography, handyman services)."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Keith completely disengages from finances, letting Kate handle everything to avoid confrontation and feelings of inadequacy about the wealth disparity",
+      "evidence": "Kate does the finances. She takes care of it, and I never understand how our finances work.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Parallel financial systems to avoid conflict",
+      "description": "Keith maintains separate 'side money' from occasional web development work to avoid asking Kate for permission on small purchases",
+      "evidence": "I will often go to that money before taking out of our money so that I don't have to ask for permission. I will tell her about it. I'm not being secretive or anything about it, but I'll just take from that money and do the things I want to do.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Control-then-correct sabotage",
+      "description": "Kate asks Keith to help with tasks but then criticizes his execution, leading him to withdraw from participation",
+      "evidence": "It looks like Kate letting go and letting me take care of it, and then not going in and fixing it after I've done it.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Conflict avoidance through retreat",
+      "description": "Both partners withdraw when money discussions become tense rather than resolving the issue",
+      "evidence": "I get defensive and closed in, and she senses that, and she gets defensive and closes in, and then we wrap up the conversation and wait till the dust settles.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Compulsive saving despite wealth",
+      "description": "Kate has accumulated significant savings while living minimally, unable to spend despite having resources",
+      "evidence": "I have always, before Keith, lived really minimally, and just stockpile.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Reactive decision-making on dining",
+      "description": "Eating out happens not from intentional planning but from failure to plan meals, leading to unintended spending",
+      "evidence": "A lot of the time that we end up eating out isn't because it's an intentional plan. It's because, oh, we didn't get around to figuring out what we're going to do, and now we're hungry.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Keith continues avoiding financial participation because that's how the relationship dynamic was established from day one",
+      "evidence": "There wasn't a decision. We didn't sit down and be like, 'Hey, who wants to be in charge of money?' We got together. We started living with each other, and Kate would make comments that would make me realize that I didn't want to have that kind of conversation."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Kate anchors to depression-era scarcity mindset passed down through generations, despite current wealth",
+      "evidence": "Being raised with depression era mentality left me feeling like if I don't save, I won't have, and that was scary."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Kate fears spending from savings even though it's a rational strategy given their asset base, treating any drawdown as dangerous",
+      "evidence": "I feel like it's scary because that's not a situation that has occurred to us before."
+    },
+    {
+      "bias": "Self-serving comparison (temporal)",
+      "manifestation": "Kate compares herself to her past self rather than objective standards to feel better about current financial behavior",
+      "evidence": "I think a version of myself from a few years ago would've felt really uncomfortable with that. And the version of myself today feels a lot more comfortable with it."
+    },
+    {
+      "bias": "Penny-wise pound-foolish optimization",
+      "manifestation": "Kate focuses on optimizing small discounts on travel bookings while missing the bigger picture of relationship dynamics and true wealth",
+      "evidence": "I'm not using the correct discount site or I'm not recognizing that there's fees for a particular thing, and we shouldn't be paying the fees for an extra bag."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame and unworthiness around inherited wealth",
+      "description": "Kate feels undeserving of her money because she didn't earn it through labor, leading to tears when confronting her net worth",
+      "trigger": "Looking at net worth numbers and acknowledging the privilege of parental support"
+    },
+    {
+      "dynamic": "Imposter syndrome in relationship",
+      "description": "Keith constantly worries about being perceived as a gold-digger despite no one accusing him of this",
+      "trigger": "Any financial decision or spending that involves Kate's inherited wealth"
+    },
+    {
+      "dynamic": "Defensive withdrawal pattern",
+      "description": "Keith interprets innocent questions about spending as attacks on his character, leading to emotional shutdown",
+      "trigger": "Kate asking 'why?' about any spending decision, even casually"
+    },
+    {
+      "dynamic": "Fear-based hoarding",
+      "description": "Kate saves compulsively out of fear rather than strategic planning, rooted in childhood anxiety",
+      "trigger": "Any situation that might require spending from savings"
+    },
+    {
+      "dynamic": "Health-related confidence loss",
+      "description": "Kate's Long COVID has created fear and uncertainty about her ability to engage in normal activities like travel",
+      "trigger": "Planning any activity that involves physical exertion or being away from familiar medical resources"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Trust fund has barely grown in 30 years (from ~$800k to ~$1M)",
+      "root_cause": "Likely poor investment allocation or excessive conservatism in the trust's management, possibly reflecting the same scarcity mindset affecting Kate",
+      "evidence": "The current value is a million... 20-plus years later? It's almost 30 years."
+    },
+    {
+      "misstep": "Holding $206,000 in savings rather than invested",
+      "root_cause": "Fear of investing and uncertainty about what to do with money leads to cash hoarding",
+      "evidence": "In part because we didn't know where to put it."
+    },
+    {
+      "misstep": "Taking on land debt for dream home then abandoning the project",
+      "root_cause": "Life circumstances (illness) derailed plans, but the debt remains as a monthly drag",
+      "evidence": "Right before I got sick, we purchased land that was going to be our future dream home. And then things got derailed. But we took a loan out for that."
+    },
+    {
+      "misstep": "Running two low-income businesses while sitting on nearly $2M in assets",
+      "root_cause": "Identity tied to working rather than strategic thinking about whether businesses serve their Rich Life",
+      "evidence": "We're talking about money, and I'm fine not running a handyman business. We can figure something else out."
+    }
+  ],
+  "money_scripts": [
+    "If I don't save, I won't have (scarcity)",
+    "I haven't earned it, so I don't deserve it",
+    "Wealthy people should hide their wealth",
+    "Taking from savings is dangerous and irresponsible",
+    "Asking for money is asking for permission",
+    "If I control the money, I'm safe",
+    "Men who marry wealthy women are suspected gold-diggers",
+    "Work should be for a paycheck, not for joy",
+    "Optimizing small amounts shows financial responsibility",
+    "Luck, not skill, creates wealth (so it can disappear)"
+  ],
+  "relationship_dynamics": [
+    "One partner (Kate) controls finances completely while other (Keith) disengages",
+    "Power imbalance from wealth disparity creates guilt on both sides",
+    "Keith maintains small separate money to preserve autonomy and avoid asking permission",
+    "Kate's controlling behavior mirrors her parents' dynamics",
+    "Both avoid conflict by retreating rather than resolving issues",
+    "Kate's illness shifted practical responsibilities to Keith but not financial ones",
+    "Keith feels like a 'passenger' in his own financial life",
+    "Mixed messages: Kate wants partnership but undermines Keith's attempts to participate"
+  ],
+  "breakthroughs_or_insights": [
+    "Kate realizes she's repeating her parents' controlling money patterns with Keith",
+    "Recognition that spending from savings is normal retiree behavior, not failure",
+    "Keith acknowledges his avoidance is a choice, not a necessity",
+    "Kate connects her control issues to making it 'unappealing for my partner to be partaking'",
+    "Both recognize the need to build financial partnership incrementally, starting with small wins",
+    "Realization that travel scripts don't have to follow conventional patterns",
+    "Understanding that neither has examined whether their businesses actually serve their Rich Life"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple has completely siloed financial roles with no visibility for one partner",
+      "product_implication": "Shared dashboard with role-based views that encourage passive partner participation through simple summaries"
+    },
+    {
+      "signal": "Inability to calculate gross vs net income due to variable freelance earnings",
+      "product_implication": "Automated income tracking and categorization for self-employed users with year-over-year comparisons"
+    },
+    {
+      "signal": "User doesn't know their own net worth until forced to calculate it",
+      "product_implication": "Automated net worth tracker with account aggregation that surfaces milestone achievements"
+    },
+    {
+      "signal": "Fear of spending from savings despite it being rational given assets",
+      "product_implication": "Safe withdrawal rate calculator showing sustainable spending levels based on total assets"
+    },
+    {
+      "signal": "Reactive spending (dining out when no plan exists) leads to guilt",
+      "product_implication": "Meal planning integration or spending intention-setter that distinguishes planned vs unplanned discretionary spending"
+    },
+    {
+      "signal": "Long-term investments poorly allocated without user awareness",
+      "product_implication": "Investment health check feature showing actual returns vs benchmark over time with alerts for underperformance"
+    },
+    {
+      "signal": "User maintains separate accounts to avoid money conversations",
+      "product_implication": "Guilt-free spending allocation feature with automatic funding that doesn't require partner approval"
+    },
+    {
+      "signal": "Large cash holdings sitting uninvested due to decision paralysis",
+      "product_implication": "Idle cash alerts with simple one-click options to move money into appropriate investment vehicles"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_213_We_have_a_1M_trust_-_but_a_30k_budget_Part_1.txt",
+    "input_tokens": 17102,
+    "output_tokens": 2785,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

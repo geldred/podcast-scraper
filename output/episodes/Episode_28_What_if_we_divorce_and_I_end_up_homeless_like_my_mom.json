@@ -1,0 +1,178 @@
+{
+  "episode_title": "What if we divorce and I end up homeless like my mom?",
+  "people": {
+    "names": [
+      "Katie",
+      "Shawn",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Katie (30) and Shawn (32), expecting first child. Combined income ~$460,000/year, net worth ~$2 million including real estate. Katie earns ~$100K, Shawn earns ~$360K. Katie's mother was left homeless by her father, creating deep financial trauma."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Obsessive research and comparison as control mechanism",
+      "description": "Katie creates extensive spreadsheets comparing products, watches YouTube reviews, and researches every purchase exhaustively before presenting recommendations to Shawn",
+      "evidence": "Because it gives me a sense of control over the situation. And I can't control your emotions, I can't control how much you work, I can't control how you feel about the situation, but I know I can control the dollar amount in my spreadsheet.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-denial of wants in favor of investments",
+      "description": "Katie denies herself discretionary purchases she's saved for, redirecting money to investments instead",
+      "evidence": "I wanted to buy this Craft Armoire thing, and it's like $4,000... I saved all the money for me to buy it for myself, but instead of buying it, I ended up investing it, and I did a backdoor Roth contribution.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Minimal verbal acknowledgment as relationship friction",
+      "description": "Shawn responds to Katie's extensive research with single-word responses like 'okay', causing her to feel unappreciated and disconnected",
+      "evidence": "Normally, Katie, what would have happened? He would have said, 'Okay'. That's not even a full word. It's two letters, O-K.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Proxy arguments over small purchases",
+      "description": "Couple has multiple arguments about a $600 Roomba when the real issues are about safety, appreciation, and control",
+      "evidence": "Five fights over a 600-dollar expenditure. You realize it's a decimal rounding error for your net worth?",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Secret exit calculation",
+      "description": "Katie maintains a mental number of what she could walk away with if the relationship ends",
+      "evidence": "Do you have a secret number where if something goes wrong, you know exactly how much you can walk out of this relationship with? Yes.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Hinting rather than direct communication",
+      "description": "Katie uses small purchase disagreements as a 'segue' to hint at deeper concerns rather than addressing them directly",
+      "evidence": "Because that's what he's comfortable talking about. And so, I try to have him understand why I have a problem with the Roomba by kind of having it be a segue into the other things that I'm concerned and worried about.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring to childhood trauma",
+      "manifestation": "Katie's financial decisions are anchored to her mother's experience of being left homeless, regardless of current financial reality",
+      "evidence": "I plan our lives around not just taking care of us, but then taking care of myself, too... I think I save too much."
+    },
+    {
+      "bias": "Goal post shifting",
+      "manifestation": "When one concern is addressed, Katie immediately shifts to another reason to feel financially insecure",
+      "evidence": "She said, 'Yeah, that's possible', and then she instantly pivoted to another reason that she doesn't feel good about money... she unconsciously shifts the goalposts to another problem."
+    },
+    {
+      "bias": "Money illusion / Lifestyle anchor",
+      "manifestation": "Despite earning ~$460K and having $2M net worth, Katie feels like they live paycheck to paycheck due to high savings rate",
+      "evidence": "It does feel like we live paycheck to paycheck, and I don't like going into our savings account in order to pay for things that I don't feel like we need."
+    },
+    {
+      "bias": "Projection of ownership",
+      "manifestation": "Katie doesn't feel the accumulated wealth is 'hers' because Shawn earns more",
+      "evidence": "I still don't see our money or the money that we have... it's not mine, it's Shawn's, because he makes more than 75% of the income."
+    },
+    {
+      "bias": "Present bias reversal (future over-weighting)",
+      "manifestation": "Katie over-prioritizes future retirement security at the expense of present quality of life",
+      "evidence": "I sacrifice some of the things that I want in order to save and invest."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Fear-driven hyper-vigilance around money",
+      "description": "Katie constantly plans for worst-case scenarios and maintains exit strategies",
+      "trigger": "Witnessing her mother being left homeless by her father"
+    },
+    {
+      "dynamic": "Feeling unappreciated for invisible labor",
+      "description": "Katie feels exhausted and resentful doing extensive research that Shawn dismisses with minimal acknowledgment",
+      "trigger": "Shawn's terse responses ('okay') to her detailed work"
+    },
+    {
+      "dynamic": "Discouragement from lifestyle stagnation",
+      "description": "Shawn feels discouraged that despite earning significantly more over time, their standard of living hasn't increased proportionately",
+      "trigger": "Katie's continued penny-pinching despite income growth"
+    },
+    {
+      "dynamic": "Wealth dissociation",
+      "description": "Katie cannot emotionally connect with their actual financial position - $100K income 'doesn't feel like a lot of money'",
+      "trigger": "Comparing current situation to internalized childhood poverty narrative"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Saving 45-50% of income while feeling financially stressed and depriving themselves",
+      "root_cause": "Katie's trauma-driven need for control and safety, not an actual financial need",
+      "evidence": "We save roughly 45 to 50% of our income every year. And so, it does feel like we live paycheck to paycheck."
+    },
+    {
+      "misstep": "Multiple arguments over a $600 purchase when it's a rounding error on their net worth",
+      "root_cause": "Using small purchases as proxy battles for deeper emotional needs around safety and appreciation",
+      "evidence": "Five fights over a 600-dollar expenditure. You realize it's a decimal rounding error for your net worth?"
+    },
+    {
+      "misstep": "Redirecting saved discretionary money to investments instead of enjoying it",
+      "root_cause": "Inability to give herself permission to spend; safety through accumulation",
+      "evidence": "I saved all the money for me to buy it for myself, but instead of buying it, I ended up investing it."
+    }
+  ],
+  "money_scripts": [
+    "Money is never truly safe - it can be taken away at any moment",
+    "I must be financially independent even within my marriage",
+    "Spending on wants is irresponsible when you could be saving",
+    "The money my partner earns isn't really mine",
+    "Early retirement = proof I've 'made it' and am safe",
+    "Every purchase needs to be justified by ROI",
+    "Planning for the worst is responsible behavior",
+    "Hard work should be rewarded with lifestyle improvements",
+    "If my partner doesn't engage with my financial planning, he doesn't care about our future"
+  ],
+  "relationship_dynamics": [
+    "One partner (Katie) handles all financial research and planning; other (Shawn) passively agrees",
+    "Different love languages causing disconnect: Katie needs words of affirmation, Shawn shows love through acts of service",
+    "Katie uses indirect communication (hinting through Roomba arguments) rather than stating real concerns",
+    "Shawn's efficiency-focused responses leave Katie feeling unheard and unappreciated",
+    "Katie maintains secret 'exit number' - planning for potential divorce despite stable marriage",
+    "Income disparity (75%/25%) creates perceived power imbalance for Katie"
+  ],
+  "breakthroughs_or_insights": [
+    "Katie realizes her spreadsheet obsession is about control and feeling safe, not actual financial optimization",
+    "Shawn recognizes that his minimal responses make Katie feel he doesn't care about their future",
+    "Both acknowledge that the Roomba argument was never about the Roomba",
+    "Shawn articulates for first time that he feels discouraged his hard work doesn't improve their lifestyle",
+    "Katie understands she's recreating her parents' dynamic in her mind despite completely different financial reality",
+    "Ramit demonstrates that with $1.2M invested, they reach $4.6M in 20 years with zero additional savings - retirement is already secured"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User doesn't feel ownership over shared household wealth despite legal access",
+      "product_implication": "Visualization of 'your contribution' to household wealth that includes non-monetary contributions; equity tracker showing individual stake in joint accounts"
+    },
+    {
+      "signal": "High savers who still feel paycheck-to-paycheck due to aggressive auto-transfers",
+      "product_implication": "Dashboard showing 'available to spend' vs 'total income' with positive framing; savings rate health indicator showing when savings might be excessive"
+    },
+    {
+      "signal": "Users need reassurance they're on track for long-term goals without obsessive monitoring",
+      "product_implication": "Retirement/goal projections showing 'you're already on track' with current trajectory; reduce anxiety by showing 'what if you saved $0 more'"
+    },
+    {
+      "signal": "Couples need shared visibility into financial planning work distribution",
+      "product_implication": "Activity log showing who researched what, time spent on financial tasks; acknowledgment/appreciation prompts for partner contributions"
+    },
+    {
+      "signal": "Users agonize over small purchases that are immaterial to their finances",
+      "product_implication": "Purchase context feature: 'This represents 0.03% of your net worth' or 'This is within your worry-free threshold'"
+    },
+    {
+      "signal": "Need for agreed-upon 'worry-free number' threshold for autonomous spending",
+      "product_implication": "Couples feature to set and track individual discretionary spending limits that don't require discussion"
+    },
+    {
+      "signal": "Trauma-informed users need help seeing current reality vs. past fears",
+      "product_implication": "Comparative visualization: 'Your situation vs. your fear scenario' showing concrete differences in safety metrics"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_28_What_if_we_divorce_and_I_end_up_homeless_like_my_mom.txt",
+    "input_tokens": 14489,
+    "output_tokens": 2732,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "episode_title": "I make 24K a year but my truck costs 1600 a month Part 2",
+  "people": {
+    "names": [
+      "Becki",
+      "Dustin",
+      "Ramit Sethi"
+    ],
+    "context": "Unmarried couple living together in North Carolina. Becki (42) is a healthcare provider making ~$100K. Dustin owns a pool installation business that grossed $499K last year with ~$150K net profit, though he only pays himself ~$2K/month. Becki moved across the country to live with Dustin. Key issues: separate finances, lack of proposal after years together, credit card debt, communication breakdown, and Dustin's truck purchase on seemingly low income."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial compartmentalization and avoidance",
+      "description": "Dustin keeps business and personal finances completely blurred, taking money 'as needed' without tracking, using company card for personal expenses",
+      "evidence": "I would just use the company card and just eat... Oh, it's been a fiasco.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Emotional spending as self-soothing",
+      "description": "Becki uses spending to fill emotional voids - loneliness, lack of identity, disconnection from partner",
+      "evidence": "It's probably the one thing or one thing that, I don't know, makes me feel good at the moment.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Try vs. Do mentality around financial commitments",
+      "description": "Becki frames debt payments as attempts rather than commitments, creating flexibility to fail",
+      "evidence": "I try, every paycheck, to put four or 500.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Underreporting expenses through selective accounting",
+      "description": "Becki only counted recurring monthly expenses, omitting trips, one-offs, and impulse purchases from her spending picture",
+      "evidence": "I guess when I was doing it, I was just thinking what comes regularly. I didn't even think to add up– holiday trips, anniversary vacation, one-off expenses, mistake fees",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial withholding as relationship protection",
+      "description": "Dustin refuses to fully merge finances or share financial details as a protective mechanism against perceived irresponsibility",
+      "evidence": "I'm not going to bring all of mine to the table to piss it away. I'm not going to wake up in two years and be like, oh, I wonder if we pissed my money away",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Conflict displacement onto finances",
+      "description": "Both partners use money discussions as a proxy for deeper relationship issues - trust, commitment, identity",
+      "evidence": "It feels like I am in a position where, one, I am having to prove myself that I'm worthy of being a partner, that I have to show him that I can be responsible with money in order for him to want to build a life with me.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Hedonic treadmill / Moving goalposts",
+      "manifestation": "Becki believes earning $120-150K would make her feel better about money despite making $99,996 and still feeling broke",
+      "evidence": "If I was closer to 120 or between 120 and 150, I think I would feel a little bit better... if I just made another one or two grand a month, it would just make such a huge difference."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Dustin refuses to invest in marketing or change business approach because 'I've never done anything to get to this point'",
+      "evidence": "I've never done anything to get to this point... I've never advertised. I've never spent money on any of that. So I just do what works."
+    },
+    {
+      "bias": "Mental accounting error",
+      "manifestation": "Dustin treats business profit as separate from personal income, creating artificial scarcity in personal finances while sitting on business funds",
+      "evidence": "I own the business, so yeah, I made it. It's my money at the end of the day... Some of it's probably still in the business."
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Becki removed automatic payments because she spent the money before payments hit, believing she'd manually pay instead",
+      "evidence": "When the payment was about to come, I didn't have the money. So I was like, I'll just do it when I get paid every payday."
+    },
+    {
+      "bias": "Fundamental attribution error",
+      "manifestation": "Both partners attribute the other's financial behavior to character flaws rather than systemic issues - Dustin sees Becki as irresponsible, Becki sees Dustin as withholding",
+      "evidence": "For two years, we've made $180,000, and we have nothing except you live with me in my world that I help facilitate"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around spending",
+      "description": "Becki engages in harsh self-criticism about spending that reinforces negative self-image without changing behavior",
+      "trigger": "Being asked to examine actual spending patterns or when paycheck arrives and debt balance is checked"
+    },
+    {
+      "dynamic": "Loneliness-driven consumption",
+      "description": "Becki spends to feel momentary pleasure while feeling disconnected from partner, family, and sense of self",
+      "trigger": "Feeling lost, disconnected from home/family, lack of emotional intimacy with Dustin"
+    },
+    {
+      "dynamic": "Defensive withdrawal",
+      "description": "Dustin emotionally withdraws and withholds (money, commitment, 'I love you') when he feels financially anxious or distrustful",
+      "trigger": "Perceiving that money is being 'pissed away' or seeing credit card debt increase"
+    },
+    {
+      "dynamic": "Anxiety-driven conflict initiation",
+      "description": "Becki picks fights when difficult emotions about identity and belonging surface",
+      "trigger": "Feelings of being lost, not knowing who she is, questioning if issues are her fault"
+    },
+    {
+      "dynamic": "Proving worthiness through financial behavior",
+      "description": "Becki feels she must demonstrate financial responsibility to earn commitment/marriage",
+      "trigger": "Dustin's comments about not wanting to combine finances, lack of proposal"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "No formal salary structure from business",
+      "root_cause": "Avoidance of financial clarity and entrepreneurial disorganization - easier to take money as needed than establish structure",
+      "evidence": "All I've done, it automatically drafts to 2,000 to cover my fixed expenses... I don't know [how much I took]."
+    },
+    {
+      "misstep": "Removing automated debt payments",
+      "root_cause": "Spending before debt obligations due to lack of paying-yourself-first mentality",
+      "evidence": "There's already one time where I was like, when the payment was about to come, I didn't have the money. So I was like, I'll just do it when I get paid every payday."
+    },
+    {
+      "misstep": "Complete financial opacity between partners",
+      "root_cause": "Trust issues and fear of confronting incompatibility preventing financial partnership",
+      "evidence": "I didn't know anything about how much he had. I didn't know his business made half as much money this year until five minutes ago."
+    },
+    {
+      "misstep": "Using business accounts for personal expenses",
+      "root_cause": "Blurred boundaries between business and personal finances, lack of financial structure",
+      "evidence": "I would just use the company card and just eat... Oh, it's been a fiasco [with bookkeeper]."
+    },
+    {
+      "misstep": "Fixed costs at 71% of income",
+      "root_cause": "Accumulated lifestyle creep and debt payments squeezing discretionary spending, leading to overspending anyway",
+      "evidence": "Your fixed costs are 71%, which is a lot. And that means, by the time we get down here to your guilt-free spending, you actually, according to the math, only have 500 bucks a month to spend."
+    }
+  ],
+  "money_scripts": [
+    "If I just made more money, I'd feel better about finances",
+    "I'm not good with money (self-fulfilling prophecy)",
+    "Money should be kept separate to protect yourself in relationships",
+    "Financial responsibility must be proven before commitment is deserved",
+    "Spending is a reward/comfort mechanism",
+    "More money means more problems",
+    "I should just hand over my money to someone else to manage",
+    "Being home early means you're not working hard enough",
+    "Past behavior (never marketing) justifies current behavior",
+    "Six figures should feel like a lot of money"
+  ],
+  "relationship_dynamics": [
+    "Financial gatekeeper dynamic - Dustin controls access to shared financial future",
+    "Trust testing through financial behavior - Dustin withholds commitment pending Becki's debt payoff",
+    "Parallel lives in same household - separate finances reflect emotional separation",
+    "Criticism-defensiveness cycle in money conversations",
+    "One partner (Becki) moved into other's established world, creating power imbalance",
+    "Delayed commitment markers - 4 years without saying 'I love you', no proposal",
+    "Secretive finances creating information asymmetry",
+    "Different work ethics creating resentment (Becki works full time, Dustin home at 3:30)"
+  ],
+  "breakthroughs_or_insights": [
+    "Becki realizes her dissatisfaction isn't about income level - she makes $99,996 but thought she needed $100K+ to feel good",
+    "Becki connects spending to loneliness: 'I'm lonely' - recognizes emotional root of financial behavior",
+    "Becki acknowledges she expected Ramit to be harder on Dustin, revealing she saw this as a way to fix him, not herself",
+    "Becki identifies that she doesn't know who she is and spending fills that void: 'I don't really know what really lights me up or brings me joy'",
+    "Both recognize current trajectory leads to separation: 'On your current state, if you keep going the same path... Not together'",
+    "Dustin realizes he's been failing to communicate positive feelings, only focusing on problems",
+    "Successful debt payoff plan automated in real-time - 7 months to debt freedom",
+    "Commitment to weekly money date on Wednesdays established through actual collaborative discussion",
+    "Dustin learns to separate business from personal income with market-rate salary concept"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User doesn't know actual spending because one-off expenses are mentally categorized differently than recurring",
+      "product_implication": "Spending summaries that prominently highlight non-recurring expenses and compare them to recurring baseline"
+    },
+    {
+      "signal": "Self-employed users blur business and personal finances, creating false scarcity or invisibility of actual income",
+      "product_implication": "Business/personal account linking with suggested owner's draw calculation based on profit margins"
+    },
+    {
+      "signal": "Users remove automation when they overspend, preferring manual (unreliable) payments",
+      "product_implication": "Protected debt payment automation that moves money immediately on deposit before discretionary spending can occur"
+    },
+    {
+      "signal": "Couples maintain separate finances with zero visibility into partner's situation",
+      "product_implication": "Opt-in household financial dashboard showing combined picture without requiring full account merger"
+    },
+    {
+      "signal": "User feels 'broke' despite high income because they lack awareness of where money goes",
+      "product_implication": "Reality-check feature showing income percentile and comparing subjective feelings to objective financial position"
+    },
+    {
+      "signal": "Debt payoff timeline unclear, creating anxiety and inconsistent payments",
+      "product_implication": "Interactive debt payoff calculator showing scenarios at different payment levels with countdown to debt-free date"
+    },
+    {
+      "signal": "Couples need structured time to discuss finances but don't have framework",
+      "product_implication": "Guided couples money meeting feature with prompts, shared dashboard, and calendar integration"
+    },
+    {
+      "signal": "Guilt-free spending amount feels restrictive, leading to overspending anyway",
+      "product_implication": "Real-time guilt-free spending tracker with visual budget remaining, celebrating when used intentionally"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_134_I_make_24K_a_year_but_my_truck_costs_1600_a_month_Part_2.txt",
+    "input_tokens": 16141,
+    "output_tokens": 3167,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "episode_title": "My wife wants to quit her job but I'm worried about money",
+  "people": {
+    "names": [
+      "John",
+      "Nicole",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, likely in their 30s. Combined income ~$650,000/year (John: $500,000, Nicole: $150,000). Net worth ~$2 million. Nicole wants to leave her tech job to start a company. John is the higher earner and feels unappreciated; Nicole feels like she'll never be 'enough' financially. Originally from Colombia, currently living somewhere with affordable domestic help."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Perpetual conversation deferral",
+      "description": "Couple repeatedly references needing to 'have the conversation' about major financial decisions but never actually has it, using the meta-discussion as a substitute for the actual discussion",
+      "evidence": "They keep talking about 'having the conversation,' but they never do.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Proportional contribution scorekeeping",
+      "description": "Higher earner tracks and reminds lower earner of contribution disparities, undermining gestures of appreciation",
+      "evidence": "yeah, but I'm the one buying Saturday and Sunday, and it's like the most expensive one",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Defensive financial independence assertion",
+      "description": "Lower earner responds to perceived financial criticism by asserting ability to self-fund, fragmenting the family unit",
+      "evidence": "if you don't want to support me, I can do it myself",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Anxiety escalation with wealth accumulation",
+      "description": "Despite increasing financial security, worry about money intensifies rather than decreases",
+      "evidence": "as I've gotten closer to that point of comfort, as you get closer to it, I found myself thinking more about money and having more anxiety about money",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "CEO-of-household mental load imbalance",
+      "description": "One partner carries the cognitive burden of household management and resents it, while the other is unaware of its weight",
+      "evidence": "I'm the CEO of a house, if I don't say, this has to get done this day and this happens this day, it doesn't",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Loss aversion / Scarcity mindset",
+      "manifestation": "John's financial decisions are driven by fear of losing what he has, not by optimizing for gain, despite having won the 'money game'",
+      "evidence": "what happens if, I don't know, the next few years are very bad and it just doesn't compound at that rate?"
+    },
+    {
+      "bias": "Anchoring to childhood trauma",
+      "manifestation": "John's financial anxiety is anchored to his father's job loss during Latin American economic crisis, causing him to over-prepare for unlikely scenarios",
+      "evidence": "our lives changed and his life changed from that point, because he had to readjust his standards. And so, I think internally, I said, that's never going to happen to me"
+    },
+    {
+      "bias": "Self-serving bias in contribution assessment",
+      "manifestation": "Both partners overestimate their own contributions to shared expenses and household duties",
+      "evidence": "I paid for our Christmas trip, and then he said, I paid for it, and I was like, no, I paid for the tickets, I paid for the hotel"
+    },
+    {
+      "bias": "Goal gradient neglect",
+      "manifestation": "Despite being mathematically certain to reach financial goals, John cannot recognize or celebrate progress already made",
+      "evidence": "I don't think you realize that you've won the game, the game that you were trying to play... You won. It's over. It's done."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Inadequacy spiral from income disparity",
+      "description": "Lower earner internalizes financial gap as personal inadequacy, regardless of absolute contribution",
+      "trigger": "Any comparison or reminder of the income/contribution gap"
+    },
+    {
+      "dynamic": "Provider resentment without recognition",
+      "description": "Higher earner feels unappreciated for financial contribution, leading to passive-aggressive reminders of disparity",
+      "trigger": "Perceiving that financial contributions are being taken for granted or not acknowledged"
+    },
+    {
+      "dynamic": "Preemptive defensiveness",
+      "description": "Nicole anticipates criticism before it comes, making it hard to receive genuine appreciation",
+      "trigger": "John's qualifying statements after praise (e.g., 'thanks, but...')"
+    },
+    {
+      "dynamic": "Inherited financial anxiety",
+      "description": "Traumatic financial memory from childhood creates permanent vigilance regardless of current circumstances",
+      "trigger": "Any discussion of financial risk or uncertainty"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Nicole planning to quit job without explicit agreement on financial plan",
+      "root_cause": "Assumed alignment from casual encouragement rather than structured financial planning conversation",
+      "evidence": "I was planning on having the conversation with my boss, and then John told me like, we haven't had the proper conversation"
+    },
+    {
+      "misstep": "Percentage-based expense splitting creating power imbalance",
+      "root_cause": "Transactional approach to shared finances reinforces income disparity as relationship dynamic",
+      "evidence": "The way we've approached kind of expenses and all that is kind of divide by just the percentage of whoever brings in"
+    },
+    {
+      "misstep": "Operating as 'economic individuals' rather than family unit",
+      "root_cause": "Lack of shared financial identity and goals; defensive protection of individual financial autonomy",
+      "evidence": "we're not aligned about, how do we not operate as economic individuals, but as a family unit economically"
+    }
+  ],
+  "money_scripts": [
+    "Financial contribution equals relationship value",
+    "The higher earner has more decision-making power",
+    "Security comes from accumulating enough money to never need to depend on anyone",
+    "I must never have to adjust my lifestyle downward",
+    "If I can't contribute equally, I'm not good enough",
+    "Past financial trauma will repeat unless I'm constantly vigilant",
+    "Money should be divided proportionally to income"
+  ],
+  "relationship_dynamics": [
+    "Higher earner holds implicit veto power over major financial decisions",
+    "Appreciation is transactional rather than unconditional",
+    "Mismatched love languages (acts of service vs. words of affirmation) cause both to feel unappreciated",
+    "Conversations about money substitute for having actual money conversations",
+    "One partner's career flexibility is structurally constrained by income disparity",
+    "Joking used to express serious financial concerns without accountability"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognizing that the real problem isn't entrepreneurship decision but deeper communication and appreciation patterns",
+    "John realizing his love language is acts of service, not words",
+    "Understanding that more money won't solve anxiety that was never about money",
+    "Ramit reframing: 'You've won the game. It's over. It's done.'",
+    "Shifting from 'playing defense' (scarcity) to 'playing offense' (rich life vision)",
+    "Both partners realizing they feel unappreciated but express it through different languages",
+    "John articulating vivid rich life vision when prompted (house, kids, travel, slow living abroad)"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No shared visibility into who paid for what, leading to disputes",
+      "product_implication": "Joint expense tracking with attribution and category breakdown showing both partners' contributions"
+    },
+    {
+      "signal": "Percentage-based splitting feels transactional and creates resentment",
+      "product_implication": "Alternative expense sharing models (equal split, needs-based, pooled) with simulation tools"
+    },
+    {
+      "signal": "Couple cannot quantify or visualize their financial security",
+      "product_implication": "Future projection calculator showing 'you're on track' milestones with Monte Carlo simulations for downside scenarios"
+    },
+    {
+      "signal": "Major life decision (career change) discussed without financial modeling",
+      "product_implication": "Scenario planning tool: 'What if one income drops to $0 for 2 years?' with runway visualization"
+    },
+    {
+      "signal": "Anxiety persists despite objective financial security",
+      "product_implication": "'Financial wellness' dashboard that highlights security milestones achieved, not just gaps"
+    },
+    {
+      "signal": "No shared rich life vision documented or tracked",
+      "product_implication": "Couples goal-setting feature with shared vision boards, timelines, and progress toward lifestyle goals"
+    },
+    {
+      "signal": "Household management burden invisible and unacknowledged",
+      "product_implication": "Non-financial contribution tracker or 'household equity' feature recognizing time/labor investments"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_11_My_wife_wants_to_quit_her_job_but_Im_worried_about_money.txt",
+    "input_tokens": 9356,
+    "output_tokens": 2294,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

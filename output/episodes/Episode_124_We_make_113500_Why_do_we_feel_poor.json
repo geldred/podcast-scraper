@@ -1,0 +1,202 @@
+{
+  "episode_title": "We make $113,500. Why do we feel poor?",
+  "people": {
+    "names": [
+      "Bebe",
+      "Paul",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Bebe is 37 and Paul is 40. Two children: Liam (11, autistic) and Pearl (8). Combined income $113,445. Have moved approximately 10 times due to family circumstances including caring for dying parents. Currently late on rent every month despite what they consider 'decent money.'"
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Short-term financial decision making",
+      "description": "Consistently making immediate purchases or financial decisions without considering long-term consequences, then dealing with compounding negative effects",
+      "evidence": "Everything is now. Everything is in the now for us.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Predatory loan usage as emergency response",
+      "description": "Using high-interest payday loans and credit advances to cover immediate needs, creating debt spirals",
+      "evidence": "I Googled, I don't even remember what it was, but it was like, in five minutes, a loan. How much money can I get right now? Signed up for $750... The total amount that we end up paying off... will be $3,500.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Cyclical budget conversations without action",
+      "description": "Regularly having discussions about needing to change finances but never following through",
+      "evidence": "We've been in this cycle of conversation. We do it every few months. We have this cyclical conversation. We've got to change. We've got to figure out our budget.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial monitoring avoidance",
+      "description": "Failing to track or review bank account activity despite having only one account",
+      "evidence": "I didn't notice it, and we have one bank account. So that's on me too... There are people with such more complicated situations with multiple bank accounts, with investments that they keep up with and everything, and we have one bank account. And if we can't keep up with that, then that's on us.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Subscription creep and forgotten charges",
+      "description": "Accumulating recurring charges for unused services without awareness",
+      "evidence": "I made a list recently of charges that we were being charged for an embarrassing amount of time for things that we're not even using... I think I recovered 450 bucks just doing that.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Inability to say no to children",
+      "description": "Giving in to children's requests despite financial constraints, undermining budget discipline",
+      "evidence": "If you say no, she begs. And then most of the time, just to get her to shut up, it's like, fine.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias",
+      "manifestation": "Consistently prioritizing immediate wants over future financial stability, unable to delay gratification",
+      "evidence": "We do the things we want to do before the things that we have to do, and then we get to the things that we have to do, and we don't have the money to do those things."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Using outdated reference points for what constitutes financial success",
+      "evidence": "$100,000 was a mark for so long... I remember in 1997, my dad had a 3,500 square foot house with a pool and everything, and he paid $1,500 a month. And so I kept that mentality of, oh, once I'm able to pay $1,500 a month– I made it."
+    },
+    {
+      "bias": "Self-serving bias / Identity protection",
+      "manifestation": "Maintaining 'simple people' narrative despite evidence of spending beyond means",
+      "evidence": "We're not extravagant people, and we don't spend on frivolous things... We're very simple. We don't require much."
+    },
+    {
+      "bias": "Social comparison bias",
+      "manifestation": "Measuring financial adequacy against neighbors and children's peers rather than actual budget constraints",
+      "evidence": "In comparison to everyone else around us, and our peers, and our children's friends, we are the poor people."
+    },
+    {
+      "bias": "Helplessness bias / Learned helplessness",
+      "manifestation": "Believing they are incapable of understanding money without external intervention",
+      "evidence": "We are so bottom line basic when it comes to finances that you have to talk to us like toddlers... We have no clue."
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Minimizing severity of financial difficulties using reframing",
+      "evidence": "We were on food stamps. We had our electricity turned off, all of that, but it was worth the time with my dad... There's never been any evictions or anything dramatic like that."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around financial decisions",
+      "description": "Deep embarrassment about their financial situation given their age and income, leading to avoidance rather than action",
+      "trigger": "Confronting the reality of their spending patterns or comparing themselves to peers"
+    },
+    {
+      "dynamic": "Guilt-driven impulsive spending",
+      "description": "Making financially harmful decisions out of love or guilt, particularly for children or family",
+      "trigger": "Seeing children miss experiences that peers have, or wanting to help loved ones in perceived distress"
+    },
+    {
+      "dynamic": "Exhaustion and resignation",
+      "description": "Feeling too tired and overwhelmed to make changes, preferring the familiar rut over the effort of climbing out",
+      "trigger": "The prospect of having to analyze finances, make difficult decisions, or sustain long-term behavioral changes"
+    },
+    {
+      "dynamic": "Jealousy and inadequacy",
+      "description": "Feeling inferior when comparing their children's experiences to those of peers",
+      "trigger": "School vacations, summer camps, activities that other families can afford"
+    },
+    {
+      "dynamic": "Fear of money conversations with children",
+      "description": "Shielding children from financial reality due to belief that money talk is inherently negative",
+      "trigger": "Any situation where finances might need to be discussed in front of children"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Taking out $750 payday loan at 680% APR, ultimately paying $3,500",
+      "root_cause": "Impulsive emotional decision driven by guilt about family's immediate needs while traveling for work, without understanding loan terms",
+      "evidence": "I looked at the interest rate, and I want to say it was something like 650%... The total amount that we end up paying off... will be $3,500."
+    },
+    {
+      "misstep": "Using MoneyLion cash advances charging 8% per transaction",
+      "root_cause": "Chronic cash flow management failure requiring repeated high-cost borrowing for basic expenses",
+      "evidence": "For every $100, it's $8. So if I take out $870, yeah, it's a lot... I don't remember the last month that we haven't had to use it."
+    },
+    {
+      "misstep": "Financing mattress with store credit card while already in debt",
+      "root_cause": "Inability to delay purchases until saved, combined with rationalization that it's 'midline' spending",
+      "evidence": "We need a new mattress, so we went to mattress firm, got approved for a credit card, got a midline mattress... $2,200... Knowing that we couldn't pay cash for it."
+    },
+    {
+      "misstep": "Opening multiple store credit cards (Lowe's, Home Depot) for home purchases",
+      "root_cause": "Treating credit approval as permission to spend rather than recognizing accumulating debt",
+      "evidence": "He can say the same for the credit cards that I have... All these tiny things building up, all these credit cards that he and I have building up, and before we realize it, all of these monthly payments are his entire paycheck."
+    },
+    {
+      "misstep": "Paying late fees on rent every month despite having income",
+      "root_cause": "Cash flow mismanagement and prioritizing discretionary spending over fixed obligations",
+      "evidence": "It's late every month... we pay late fees every month. So that's money down the drain."
+    }
+  ],
+  "money_scripts": [
+    "We're simple people who don't spend on frivolous things",
+    "We don't know anything about money and need someone to teach us like toddlers",
+    "Making $100K means you've made it and life should be easy",
+    "We can't deprive our children of things their peers have",
+    "Money talk should be hidden from children because it's always negative",
+    "We've always struggled with money - it's just who we are",
+    "We need external authority to scold us into changing",
+    "Climbing out of the rut is harder than staying in it",
+    "If we can't pay cash, getting approved for credit means we can afford it",
+    "Other people have some secret knowledge about money that we don't have access to"
+  ],
+  "relationship_dynamics": [
+    "Both partners enable each other's spending without accountability",
+    "Neither partner monitors the shared bank account, allowing problems to compound",
+    "Unilateral financial decisions made without partner communication (Paul's payday loan)",
+    "Shared narrative of helplessness prevents either from taking initiative",
+    "Mutual agreement on avoiding difficult financial conversations with children",
+    "Partner guilt prevents holding each other accountable for spending"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognizing they are not actually 'simple people' - they spend well above their means on technology, subscriptions, and convenience",
+    "Understanding the parallel between Paul's mom co-signing his student loan and Paul taking the predatory payday loan - both impulsive decisions from love with devastating long-term consequences",
+    "Realizing their fixed costs are 94% (not the 82% they initially calculated), explaining why they feel constantly broke",
+    "Connecting Bebe's wealthy but chaotic childhood to her current financial avoidance and fear of children feeling 'less than'",
+    "Acknowledging that wanting to do better is not enough - they need a compelling vision and actual behavioral changes"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No awareness of fixed cost percentage relative to income",
+      "product_implication": "Automatic fixed cost ratio calculator with alerts when exceeding healthy thresholds (50-60%)"
+    },
+    {
+      "signal": "Forgotten and unused recurring subscriptions accumulating charges",
+      "product_implication": "Subscription detection and management tool that identifies recurring charges and prompts for cancellation review"
+    },
+    {
+      "signal": "Using predatory lending products without understanding true cost",
+      "product_implication": "Alternative emergency fund builder with 'cash advance' warning system that shows true APR costs and safer alternatives"
+    },
+    {
+      "signal": "No visibility into spending patterns leading to end-of-month cash shortfalls",
+      "product_implication": "Cash flow forecasting that predicts when account will hit zero based on spending velocity and upcoming bills"
+    },
+    {
+      "signal": "Cyclical budget conversations without follow-through",
+      "product_implication": "Goal commitment system with check-ins, progress tracking, and accountability reminders for financial goals"
+    },
+    {
+      "signal": "Late payment fees due to timing mismatch between income and bills",
+      "product_implication": "Bill payment timing optimizer that suggests due date changes or automatic payment scheduling aligned to paycheck dates"
+    },
+    {
+      "signal": "No joint financial visibility despite shared account",
+      "product_implication": "Partner spending notifications and weekly joint financial summary for couples"
+    },
+    {
+      "signal": "Unable to answer 'where does the money go?' question",
+      "product_implication": "Plain-language spending summaries with visual breakdowns showing exactly where each paycheck went"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_124_We_make_113500_Why_do_we_feel_poor.txt",
+    "input_tokens": 22464,
+    "output_tokens": 3042,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

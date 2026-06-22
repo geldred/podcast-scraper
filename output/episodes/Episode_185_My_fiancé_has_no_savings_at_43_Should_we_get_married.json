@@ -1,0 +1,225 @@
+{
+  "episode_title": "My fiancé has no savings at 43 — Should we get married?",
+  "people": {
+    "names": [
+      "Dawn",
+      "Richard",
+      "Ramit Sethi"
+    ],
+    "context": "Engaged couple, not yet married. Dawn is 48, Richard is 43. They live in upstate New York in a rent-to-own house. Combined gross income ~$123,000 (Dawn makes ~$80k, Richard ~$42k). Dawn has three children (ages 25, 22, 12) and 10 grandchildren. Richard has no children. Dawn declared bankruptcy 8 years ago after her second divorce. Richard lost significant assets in a previous relationship including a home, business, and 401k. They struggle to combine finances and have postponed their wedding due to money issues."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through hypervigilance",
+      "description": "Dawn obsessively checks her bank account multiple times daily but takes no meaningful action to change her situation, creating a false sense of control through monitoring rather than actual financial management.",
+      "evidence": "I have it on my phone, right on the screen... Does it get you anything? No. Stress, that's what it gets me.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Week-to-week financial thinking",
+      "description": "Both partners operate on a weekly financial timeframe, unable to conceptualize longer-term planning, which prevents any strategic financial decisions.",
+      "evidence": "I don't talk to anybody about week, ever. That's like saying, let's go for a walk. Let's walk 2,520 inches. Why would I talk in that term of measure?",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Compulsive generosity despite financial insecurity",
+      "description": "Dawn continues to spend on family members (vacations, phones, gifts) even when it directly threatens her own financial stability, driven by guilt and fear of disappointing others.",
+      "evidence": "We went on vacation... I brought the whole family. I'd say probably 6,000.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Financial passivity and delegation",
+      "description": "Richard adopts a passive role in finances, giving money when asked without understanding where it goes or taking ownership of the household financial picture.",
+      "evidence": "The money I give her, I don't know where it goes. I'll just say bills.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Impulsive large purchases justified by windfall mentality",
+      "description": "Dawn makes major financial decisions (camper, basement renovation, vacation) when she has savings, without considering the opportunity cost or long-term implications.",
+      "evidence": "Well, at the time I'm just looking at, oh, I have 100,000. That's not something I normally have in my bank account. So it was like, it's not that big of a deal.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Debt collector identity in relationships",
+      "description": "Dawn has positioned herself as the person constantly requesting money from others (partner, children), creating transactional dynamics and ongoing stress.",
+      "evidence": "You are a debt collector. That's the role you've given yourself.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Adapting to partner's financial framework rather than advocating for self",
+      "description": "Richard consistently adapts to what others want financially rather than asserting his own needs, including not prioritizing his own retirement savings.",
+      "evidence": "I would say my case was just adapting to it. I'm big on adapting and fitting in.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias",
+      "manifestation": "Both partners consistently prioritize immediate wants (camper, vacations, gifts for kids) over long-term financial security, despite knowing they have insufficient retirement savings.",
+      "evidence": "Because I wanted a camper."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Dawn anchors to having $100,000 as 'a lot of money' and makes spending decisions based on that anchor rather than her actual financial needs.",
+      "evidence": "Well, at the time I'm just looking at, oh, I have 100,000. That's not something I normally have in my bank account."
+    },
+    {
+      "bias": "Social comparison bias",
+      "manifestation": "Dawn compares herself unfavorably to others on social media and to her brother, creating dissatisfaction and justifying spending to 'keep up.'",
+      "evidence": "Facebook's horrible because I see all these vacations and people are in Italy, Spain, and Caribbean. And I'm like, 'I want to go.' I work really hard. I want to go."
+    },
+    {
+      "bias": "Learned helplessness",
+      "manifestation": "Both partners exhibit a belief that financial outcomes happen to them rather than being within their control, leading to passive financial behavior.",
+      "evidence": "I don't know what's going to happen this Christmas... So by saying, I don't know what happens, life is out of control for me."
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Dawn believes that combining finances will automatically solve her inability to say no to her son, despite no evidence this would change her behavior.",
+      "evidence": "So you believe that when you have more money at your disposal, you're going to stop saying yes to your son. Yeah. Doesn't strike me as true."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Richard has been financially passive for years, accepting his low income situation without actively pursuing change, citing rebuilding from past trauma.",
+      "evidence": "Just trying to rebuild after things."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Guilt-driven spending on children",
+      "description": "Dawn spends compulsively on her children and grandchildren out of guilt for past divorces and feeling she 'failed' them financially, creating a cycle where guilt drives overspending which creates more financial stress.",
+      "trigger": "Requests from children, perception that she didn't provide enough (college, etc.), son's tantrums"
+    },
+    {
+      "dynamic": "Financial hypervigilance masking anxiety",
+      "description": "Dawn's constant checking of bank accounts provides temporary relief from financial anxiety but perpetuates the stress cycle without creating actual financial improvement.",
+      "trigger": "General financial stress, uncertainty about making it through the week"
+    },
+    {
+      "dynamic": "Fear-based financial paralysis",
+      "description": "Richard's past financial trauma with his ex-fiancé has created deep fear around money, making him reluctant to invest, combine finances, or take financial risks.",
+      "trigger": "Any situation resembling his past relationship dynamics, requests to combine finances"
+    },
+    {
+      "dynamic": "Emotional breakdown around setting boundaries",
+      "description": "Dawn becomes deeply emotional when asked to set even minor financial boundaries with her children, revealing that financial giving is tied to her identity as a mother.",
+      "trigger": "Being asked to stop subsidizing adult children's expenses"
+    },
+    {
+      "dynamic": "Resentment accumulation from unequal contribution",
+      "description": "Dawn feels resentment that all financial stress falls on her while Richard contributes inconsistently, though she struggles to articulate or enforce boundaries.",
+      "trigger": "Inconsistent payments from Richard, feeling like a landlord rather than a partner"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Taking a loan from 401k to buy a camper",
+      "root_cause": "Impulsive desire fulfillment pattern learned in childhood ('I wanted a Barbie house, I got it'), combined with windfall mentality when seeing large savings balance",
+      "evidence": "I took out the rest for the camper... Because I wanted a camper."
+    },
+    {
+      "misstep": "Spending $32,000 from house savings on non-essential items",
+      "root_cause": "Lack of financial vision and boundaries, treating savings as available spending money rather than earmarked funds",
+      "evidence": "It was 100,000 when I started the process. But that's slowly dwindling down."
+    },
+    {
+      "misstep": "Investing $9,000 renovating a basement in a rental property",
+      "root_cause": "Prioritizing family accommodation over financial security, not understanding the risk of improving a property she doesn't own",
+      "evidence": "We redid the basement, so she had an apartment down there."
+    },
+    {
+      "misstep": "Richard cashing out 401k to cover partner's debts",
+      "root_cause": "Lack of financial boundaries in relationship, allowing partner to control finances, not understanding the long-term cost of early 401k withdrawal",
+      "evidence": "There was a house in foreclosure. My car got repossessed. A credit card debt... She didn't pay anything. She just took the money."
+    },
+    {
+      "misstep": "Zero investment contributions despite earning $123k combined",
+      "root_cause": "Lack of financial education about compound interest and time value of money, living week-to-week mentally even when income allows for saving",
+      "evidence": "Investments are at zero. Huge problem."
+    },
+    {
+      "misstep": "Continuing to pay for adult children's phone plans while running 100% fixed costs",
+      "root_cause": "Inability to set boundaries with family, conflating financial support with love and maternal identity",
+      "evidence": "I pay for my children and then they pay me... Well, they didn't used to."
+    }
+  ],
+  "money_scripts": [
+    "Money is for making it through this week, not for building a future",
+    "If I don't give my children money, I'm failing as a mother",
+    "Having a large sum means I can spend freely because it's more than I usually have",
+    "I can lose everything at any moment, so why bother building wealth",
+    "My low income prevents me from saving (even when combined household income is $123k)",
+    "I need to say yes to my children to make up for past failures",
+    "You can't take money with you, so you might as well spend it",
+    "Checking my account constantly means I'm being responsible with money",
+    "Combining finances leads to financial devastation (learned from past relationships)",
+    "Working hard entitles me to spend on wants, even if I can't afford them"
+  ],
+  "relationship_dynamics": [
+    "Landlord-tenant dynamic: Dawn feels Richard pays 'rent' rather than contributing as a partner, creating emotional distance and resentment",
+    "Inconsistent contribution creating trust issues: Richard's sporadic payments early in cohabitation damaged Dawn's sense of financial security",
+    "Parallel finances instead of combined: They maintain completely separate financial lives despite being engaged for 3 years",
+    "Trauma bonding over financial hardship: Both experienced financial devastation in past relationships, which brought them together but also perpetuates unhealthy patterns",
+    "Different financial priorities creating tension: Dawn prioritizes supporting her children; Richard prioritizes protecting himself from another financial loss",
+    "Unequal labor recognition: Richard contributes significant non-financial value through home renovation and maintenance, but this isn't fully credited in financial discussions",
+    "Dawn as sole financial manager: All household financial stress falls on Dawn; Richard is disconnected from the financial picture"
+  ],
+  "breakthroughs_or_insights": [
+    "Dawn realizes her weekly financial thinking keeps her trapped and prevents future planning",
+    "Richard acknowledges he's been passive with money and needs to take ownership",
+    "Dawn connects her pattern of never saying no to her son directly to how her mother treated her",
+    "Discovery that their combined income ($123k) is double the median income in their area shifts their perspective from scarcity to poor management",
+    "Dawn sends text to daughters about phone plan, breaking a long-standing pattern of subsidizing them - this was emotionally very difficult but represents putting herself first",
+    "Dawn realizes her constant checking of bank accounts is a 'blankie' that provides false comfort without actual control",
+    "Seeing the retirement projections showing she cannot live on current trajectory creates genuine alarm and motivation",
+    "Richard decides to start contributing to his 401k (mentioned in follow-up)"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User obsessively checks account balance multiple times daily without taking action",
+      "product_implication": "Replace passive balance-checking with action-oriented insights: 'You've checked your balance 14 times this week. Here's one thing you could do today to improve it.'"
+    },
+    {
+      "signal": "Couple cannot visualize retirement trajectory or understand compound growth",
+      "product_implication": "Retirement projection calculator that shows different scenarios based on contribution changes, with clear 'if you do X, here's what happens' comparisons"
+    },
+    {
+      "signal": "No visibility into how partner spending affects household when finances are separate",
+      "product_implication": "Optional 'household view' that shows combined spending/saving picture without requiring fully joint accounts"
+    },
+    {
+      "signal": "User lives week-to-week mentally despite having monthly/annual income that could support longer-term planning",
+      "product_implication": "Help users shift from weekly to monthly view with visualizations that show 'zoom out' of their financial picture and project forward"
+    },
+    {
+      "signal": "Savings treated as spending money rather than earmarked for specific goals",
+      "product_implication": "Goal-based savings buckets with friction/warnings when withdrawing for non-designated purposes: 'This will delay your home purchase by X months'"
+    },
+    {
+      "signal": "User doesn't understand how fixed costs percentage relates to financial health",
+      "product_implication": "Simple dashboard showing fixed costs as percentage with benchmarks and clear guidance on what percentage is healthy"
+    },
+    {
+      "signal": "Recurring transfers to family members create resentment and debt-collector feelings",
+      "product_implication": "Automated shared expense tracking with family members, removing the manual 'asking for money' dynamic"
+    },
+    {
+      "signal": "Windfall money (large savings balance) triggers spending rather than strategic deployment",
+      "product_implication": "Windfall guidance feature: when account balance exceeds threshold, prompt user with recommended allocation rather than leaving as liquid cash"
+    },
+    {
+      "signal": "User doesn't connect current spending decisions to retirement outcomes",
+      "product_implication": "Show real-time retirement impact of discretionary purchases: 'This $6,000 vacation = $X less in retirement at 65'"
+    },
+    {
+      "signal": "Inconsistent contributions from partner create relationship stress",
+      "product_implication": "Shared commitment tracking: both partners can see contribution history with gentle accountability without confrontation"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_185_My_fiancé_has_no_savings_at_43_Should_we_get_married.txt",
+    "input_tokens": 29573,
+    "output_tokens": 3651,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

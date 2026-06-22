@@ -1,0 +1,226 @@
+{
+  "episode_title": "He's so cheap it's killing our joy",
+  "people": {
+    "names": [
+      "Angela",
+      "Brian",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, both 52 years old, together since high school (17-18), married 28 years. Four children, two still at home, becoming empty nesters soon. Combined income $188K, net worth $1.57M. Brian earns roughly double Angela's income. Angela is a teacher, Brian's occupation not specified. Key situation: Brian's extreme frugality and fear-based money mindset is preventing them from enjoying life despite having sufficient wealth."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Anchoring to an arbitrary retirement number",
+      "description": "Brian has organized his entire financial life around a single number ($1 million) that he heard casually from his father-in-law at age 18, never questioning or updating it despite having 50% more than that amount.",
+      "evidence": "Years ago my father-in-law said, 'We need a million dollars to retire.' I don't even know where that number came from. I'm still trying to figure that out... I have believed that number since he told me probably when I was 18.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Reflexive no as default response",
+      "description": "Brian automatically declines any spending request or experience suggestion, requiring his wife to justify and convince him for even minor expenses.",
+      "evidence": "He just says no all the time. We have food here at home.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Stockpiling/hoarding through bargain shopping",
+      "description": "Angela buys excessive quantities of items when on sale, framing it as savings but accumulating far more than the household can consume.",
+      "evidence": "So he'll say, 'Why do we need eight jars of peanut butter?' And I'll say, 'Because they were a $1.99.' And he'll say, 'But we don't need eight.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Performative frugality arguments (sitcom dynamic)",
+      "description": "Both partners engage in repetitive, scripted arguments about small purchases that feel like rehearsed performances rather than genuine problem-solving.",
+      "evidence": "How often do you talk about this? Almost every day. Every day almost.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Financial avoidance despite being the 'decider'",
+      "description": "Brian positions himself as the final authority on financial decisions but actively avoids looking at actual financial data or understanding their true position.",
+      "evidence": "I don't want to see them as much, the numbers... I didn't even want to look at it because I knew with the market, it was just crashing.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Immediate goal-post moving after achievement",
+      "description": "Upon learning they exceeded their target net worth by 50%, Brian immediately dismisses the accomplishment and maintains his scarcity mindset.",
+      "evidence": "It looks good on paper. Is it real?",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "One-and-done mentality for experiences",
+      "description": "Brian treats any experience Angela wants as a single item to check off rather than an ongoing part of their life.",
+      "evidence": "And then when we left, he said, 'Okay, that's off your bucket list now, right? Check. Mark that off.'",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Brian's entire financial worldview is anchored to a $1 million retirement figure mentioned casually 30+ years ago, which he never updated or questioned.",
+      "evidence": "I have believed that number since he told me probably when I was 18. I've been dating her since I've been 17, 18."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Brian experiences disproportionate emotional pain from potential losses (market drops, any spending) compared to gains, leading to paralysis around spending.",
+      "evidence": "I just cried the other day... I teared inside because it had lost 50,000. I didn't even want to look at it."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Both partners acknowledge their patterns aren't working but resist changing their established roles and behaviors because they're familiar.",
+      "evidence": "Likely improbable... Anything's possible, to be honest with you."
+    },
+    {
+      "bias": "Mental accounting error",
+      "manifestation": "Brian views every small expense as directly competing with gas or retirement savings, failing to see the insignificance of small amounts relative to their wealth.",
+      "evidence": "That's a dollar out of my gas tank. That's a dollar that I'm not funding something."
+    },
+    {
+      "bias": "Scarcity mindset despite abundance",
+      "manifestation": "Despite having $1.57M net worth, Brian maintains a poverty-oriented worldview where they can never afford discretionary spending.",
+      "evidence": "He always thinks we are poor... Is this all we have? We don't have enough? How the hell are we going to do this?"
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Brian selectively focuses on evidence that supports his belief they need to save more (market losses) while dismissing evidence of financial security (net worth exceeding goals).",
+      "evidence": "It looks good on paper. Is it real?"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Justifier-Decider power imbalance",
+      "description": "Angela must constantly justify and plead her case for any spending, while Brian holds unilateral veto power over all financial decisions.",
+      "trigger": "Any request for discretionary spending or experiences"
+    },
+    {
+      "dynamic": "Anxiety-driven financial paralysis",
+      "description": "Brian experiences intense anxiety when confronting financial numbers or spending decisions, leading to avoidance and reflexive rejection.",
+      "trigger": "Looking at account balances, market fluctuations, any spending request"
+    },
+    {
+      "dynamic": "Resignation and adaptation",
+      "description": "Angela has progressively lowered her expectations and adapted to Brian's restrictions, doing activities alone or with others instead of pushing for connection.",
+      "trigger": "Repeated rejections over years leading to learned helplessness"
+    },
+    {
+      "dynamic": "Sadness about partner's self-denial",
+      "description": "Angela feels genuine grief that Brian won't allow himself simple pleasures like a $2 coffee.",
+      "trigger": "Observing Brian's excitement about free things he could easily afford"
+    },
+    {
+      "dynamic": "Emotional distance masked by humor",
+      "description": "The couple uses joking and bickering as a defense mechanism to avoid confronting the genuine disconnection in their relationship.",
+      "trigger": "Serious conversations about money or relationship"
+    },
+    {
+      "dynamic": "Unworthiness and self-denial",
+      "description": "Brian doesn't believe he deserves enjoyment or treats, only 'needs' like light bulbs or equipment.",
+      "trigger": "Any opportunity for personal enjoyment or indulgence"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Following outdated financial advice from an unqualified source",
+      "root_cause": "Authority bias combined with never questioning inherited beliefs about money",
+      "evidence": "What I said to Brian this morning was, why are you even thinking about his financial advice when he keeps his money under his mattress?"
+    },
+    {
+      "misstep": "Paying percentage-based fees to a financial advisor (0.8-0.9%)",
+      "root_cause": "Trusting an advisor who targeted teachers through her school district without understanding fee structures",
+      "evidence": "So he charges me 0.8%, and he charges 0.9% to Brian because he doesn't have as much money in that I do."
+    },
+    {
+      "misstep": "Attempting to time the market",
+      "root_cause": "Following advisor's recommendation to dump savings into market during a dip",
+      "evidence": "So he just said, because the numbers dipped, why don't we just max it out? So we took 6,600 plus 6,600 out of our checking account."
+    },
+    {
+      "misstep": "Maintaining only 2 months of emergency savings",
+      "root_cause": "Directing all excess to investments without proper emergency fund, then depleting it for Roth contributions",
+      "evidence": "If one or both of you got laid off, you have two months' worth of savings. That's risky."
+    },
+    {
+      "misstep": "Using CDs for savings instead of better vehicles",
+      "root_cause": "Following outdated advice from Angela's father",
+      "evidence": "Sometimes if our account gets high, high, we'll take some out and throw it into a CD... Who taught you that? My dad."
+    }
+  ],
+  "money_scripts": [
+    "You need exactly $1 million to retire",
+    "Every dollar spent is a dollar stolen from the future",
+    "I don't deserve to spend money on myself unless it's a 'need'",
+    "Enjoyment must be earned or justified",
+    "Looking at the numbers will only bring bad news",
+    "Being frugal is a moral virtue and identity",
+    "We can enjoy life later, after retirement",
+    "Saying yes to spending means losing control",
+    "Free or discounted things are the only acceptable pleasures",
+    "My role is to be responsible by saving; his role is to be responsible by controlling"
+  ],
+  "relationship_dynamics": [
+    "Decider vs. Justifier roles - Brian holds veto power, Angela must build cases for spending",
+    "Performative bickering that masks deeper disconnection",
+    "Gradual emotional drift acknowledged by both parties",
+    "Angela adapting by doing activities with friends/kids instead of fighting for connection",
+    "Brian positioning as 'victim' of having to spend time with wife",
+    "Parallel financial lives - she handles all money details, he makes final decisions without knowledge",
+    "Mother-child dynamic where Angela reassures Brian about money",
+    "Score-keeping around sacrifices ('that's off your bucket list now')"
+  ],
+  "breakthroughs_or_insights": [
+    "Brian seeing their actual net worth ($1.57M) for the first time and realizing they exceeded his goal by 50%",
+    "Brian admitting 'I think we've just grown apart over the years' - acknowledging the real problem",
+    "Recognition that their arguments are 'performances' and 'characters' rather than productive communication",
+    "Brian acknowledging 'I need to control, and that's what it comes down to'",
+    "Understanding that reassuring with numbers doesn't work when the issue isn't actually about money",
+    "Brian realizing his concerns are 'insignificant' in the grand scheme and his 'angst, anger, rage is all for nothing'",
+    "Angela questioning whether their not going out is actually a problem or just who they are as 'simple people'",
+    "Both committing to specific scheduled connection activities (Wednesday walks, Tuesday date)"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User didn't know their own net worth despite tracking expenses closely",
+      "product_implication": "Prominent net worth dashboard that auto-calculates and displays total financial picture, not just transaction tracking"
+    },
+    {
+      "signal": "Anchoring to arbitrary retirement number without understanding if it's sufficient",
+      "product_implication": "Retirement readiness calculator that shows projected income at different retirement ages with personalized scenarios"
+    },
+    {
+      "signal": "Fixed costs percentage (72%) too high without realizing it",
+      "product_implication": "Automatic categorization with benchmarks showing how user compares to recommended ratios with actionable suggestions"
+    },
+    {
+      "signal": "Couple has different financial worldviews but no structured way to discuss",
+      "product_implication": "Couples financial alignment tool - shared goals setting, joint net worth view, and scheduled money date prompts"
+    },
+    {
+      "signal": "Paying high advisory fees without understanding the cost",
+      "product_implication": "Fee analyzer that shows total fees paid annually and projected lifetime cost of current advisor arrangement"
+    },
+    {
+      "signal": "Emergency fund depleted below safe level without awareness",
+      "product_implication": "Emergency fund health indicator with alerts when balance drops below 3-6 months of expenses"
+    },
+    {
+      "signal": "No guilt-free spending category despite having capacity",
+      "product_implication": "Automatic 'fun money' allocation that shows available discretionary spending without guilt"
+    },
+    {
+      "signal": "Difficulty understanding when 'enough is enough' for retirement",
+      "product_implication": "Visual retirement countdown showing 'years until optional retirement' based on current trajectory with different lifestyle scenarios"
+    },
+    {
+      "signal": "Market losses causing emotional distress and avoidance",
+      "product_implication": "Long-term investment view that emphasizes time horizon and historical recovery patterns rather than daily fluctuations"
+    },
+    {
+      "signal": "Spouse unaware of the other's emotional experience with money",
+      "product_implication": "Money mindset assessment for couples that surfaces underlying beliefs and creates conversation prompts"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_219_Hes_so_cheap_its_killing_our_joy.txt",
+    "input_tokens": 28413,
+    "output_tokens": 3349,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

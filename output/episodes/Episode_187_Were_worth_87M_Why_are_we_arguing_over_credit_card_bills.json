@@ -1,0 +1,210 @@
+{
+  "episode_title": "We're worth $87M. Why are we arguing over credit card bills?",
+  "people": {
+    "names": [
+      "David",
+      "Victoria",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple (2 years), both 35-36, immigrant entrepreneurs on work visas. Victoria owns an $80M+ skincare business generating $20M annually plus influencer income (~$350K/year salary). David is a startup founder with ~$1.4M revenue, pays himself ~$120K. Combined net worth ~$87M, but most is illiquid business valuation. They keep finances largely separate and Venmo each other for shared expenses."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial compartmentalization despite marriage",
+      "description": "Married couple maintains almost entirely separate finances, splitting expenses 50-50 regardless of income disparity, using Venmo transactions as if they were roommates",
+      "evidence": "We feel like we're just roommates sharing joint expenses on groceries and utilities.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Checking account myopia",
+      "description": "Evaluating financial security based solely on checking account balance while ignoring millions in investments and assets",
+      "evidence": "There's been times where she's requested a Venmo from me, and I'm like, 'Crap, I don't have that in my checking account.'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Optimization addiction over convenience",
+      "description": "Compulsively seeking deals and using points systems even when cash spending would be negligible relative to wealth",
+      "evidence": "I don't feel super comfortable spending over 1,000 or $2,000 a night for four seasons in Hawaii if it is just pure cash. I do feel like I'm missing out if I don't utilize that system enough.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Delayed expense reconciliation causing conflict",
+      "description": "Putting off financial admin tasks leads to accumulated surprise expenses and emotional reactions",
+      "evidence": "David doesn't really check his Venmo account that often, which is why he is getting shocked by accumulated amount of requests of three months of the joint credit card bills.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Under-paying self as founder martyr behavior",
+      "description": "Paying oneself below market rate despite owning highly profitable business, comparing to other martyr founders",
+      "evidence": "But for me to take that as a founder, it does feel like I'm taking advantage of my own company for some reason.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Spending as reward-only behavior",
+      "description": "Only allowing spending after achieving something or enduring hardship, not as baseline self-care",
+      "evidence": "I only get to spend money if I had a really tough year or if I had a really stressful period. Then I can reward myself with a fancy vacation or something else.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Continuing 50-50 expense split from pre-marriage days despite vastly different income levels and combined wealth",
+      "evidence": "The reason why it's 50-50 split is that I've never wanted to take advantage of my wife's success."
+    },
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Treating business valuation as 'not real money' while obsessing over small checking account balances; treating investments as untouchable nest egg separate from usable wealth",
+      "evidence": "It doesn't feel real. It feels like a virtual number because the company hasn't been sold. There wasn't a transaction at all."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Anchored to past financial struggles and scarcity despite current wealth, using old reference points for financial decisions",
+      "evidence": "I'm still living the trauma of just focusing on the salary of what's incoming right now that I can see and forgetting about all this great investing that I did in the past."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Fear of business failing prevents enjoyment of current success; hoarding rather than utilizing accumulated wealth",
+      "evidence": "There's always this fear that tomorrow may not come or tomorrow may not have what we have today."
+    },
+    {
+      "bias": "Social comparison (downward)",
+      "manifestation": "Comparing salary to other founders who pay themselves less rather than those who pay themselves appropriately",
+      "evidence": "I know there are a lot of other founder friends who take way, way, way less."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Resentment from unequal labor distribution",
+      "description": "Victoria feels resentful when she plans vacations and handles financial logistics only to be questioned about line items",
+      "trigger": "David questioning expenses on trips Victoria planned"
+    },
+    {
+      "dynamic": "Shame around wealth display",
+      "description": "Both feel uncomfortable being seen as wealthy, leading to identity concealment and reluctance to enjoy success",
+      "trigger": "Any situation requiring acknowledgment of financial success publicly"
+    },
+    {
+      "dynamic": "Guilt about spending on self",
+      "description": "Victoria cannot allow herself wellness and self-care despite running a wellness brand",
+      "trigger": "Any discretionary spending that feels indulgent"
+    },
+    {
+      "dynamic": "Defensive reaction to financial questioning",
+      "description": "Victoria feels attacked and offended when David asks about specific transactions",
+      "trigger": "David reviewing and questioning credit card line items"
+    },
+    {
+      "dynamic": "Inadequacy despite success",
+      "description": "David feels uncomfortable with Victoria contributing more, tied to traditional provider role expectations",
+      "trigger": "Any situation where Victoria's higher income becomes visible"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Flying different classes on same flight (business vs coach) as married couple",
+      "root_cause": "Over-optimization mindset preventing shared experiences; inability to see combined resources",
+      "evidence": "She actually flew business class whilst I flew coach... I literally walk past her and then wave."
+    },
+    {
+      "misstep": "Keeping only ~$1,000 in checking account causing recurring stress",
+      "root_cause": "Extreme optimization mentality prioritizing theoretical interest gains over practical convenience and relationship harmony",
+      "evidence": "I've optimized my accounts and then suddenly I have to pay $1,000 in a month. And I'm like, 'Crap, I don't have that in my checking account.'"
+    },
+    {
+      "misstep": "No prenup/postnup despite $80M+ business and complex assets",
+      "root_cause": "Avoidance of difficult money conversations; using 'lack of time' as excuse despite ability to hire help",
+      "evidence": "It just hasn't come up, I guess, as we're still pretty nascent in our financial communication journey together."
+    },
+    {
+      "misstep": "Victoria not maxing retirement accounts due to uncertain residency",
+      "root_cause": "Using visa uncertainty as blanket excuse rather than seeking financial advice on options",
+      "evidence": "We're both on a work visa in US. We don't know if we're going to retire in the US, so I am not really sure if I should be putting money into retirement."
+    },
+    {
+      "misstep": "Never taking distributions from $20M revenue company",
+      "root_cause": "Martyr founder mindset; not wanting to 'take advantage' of own company",
+      "evidence": "I have never taken any distribution out of my company. And only started taking salary in the past four years."
+    }
+  ],
+  "money_scripts": [
+    "Money must be earned through suffering before it can be spent",
+    "My checking account balance determines my financial status, not total net worth",
+    "Taking money from my successful business is taking advantage",
+    "Men should provide equally regardless of actual income",
+    "Wealth can disappear overnight like it did for my grandparents",
+    "Getting a deal is more important than the experience itself",
+    "Success should be hidden to maintain relatability",
+    "If money can solve a problem, it's not a real problem",
+    "Investments and assets are untouchable nest eggs, not usable wealth",
+    "Being frugal is a core part of my identity"
+  ],
+  "relationship_dynamics": [
+    "50-50 expense splitting maintaining artificial equality despite 3x income disparity",
+    "Transactional Venmo-based relationship rather than unified financial partnership",
+    "One partner (Victoria) handles all planning while other (David) questions decisions",
+    "Unspoken resentments building from lack of financial communication",
+    "Both avoiding money conversations to prevent conflict",
+    "Gender role confusion - Victoria expects care but also earns 3x more",
+    "Separate financial identities preventing 'us' mentality",
+    "Using 'assumptions' rather than explicit agreements about money"
+  ],
+  "breakthroughs_or_insights": [
+    "Realizing they've been operating as financial roommates rather than married partners",
+    "David recognizing his checking account fixation is 'delusional' given his actual wealth",
+    "Victoria articulating that combining finances would build trust and feel connective",
+    "Understanding that their $1,000 worry-free threshold is absurdly low for their net worth",
+    "Victoria visualizing her 'non-frugal self' and realizing she wants to be that person",
+    "David acknowledging his 50-50 insistence may be holding Victoria back",
+    "Both recognizing immigrant trauma patterns are limiting their present-day lives",
+    "Victoria connecting that she runs a wellness brand but doesn't practice wellness herself"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couples Venmoing each other creates transactional friction and delayed reconciliation",
+      "product_implication": "Joint expense tracking with automatic splitting/settlement within the app, eliminating need for external Venmo transactions"
+    },
+    {
+      "signal": "No visibility into combined household financial picture",
+      "product_implication": "Unified net worth dashboard showing both partners' assets, investments, and liabilities in one view with drill-down capability"
+    },
+    {
+      "signal": "Checking account balance creates false perception of financial health",
+      "product_implication": "Contextual wealth indicator that shows checking balance alongside total liquid assets and net worth to prevent checking account myopia"
+    },
+    {
+      "signal": "Accumulated expense requests cause surprise and conflict",
+      "product_implication": "Real-time shared expense notifications and running balance visibility for both partners"
+    },
+    {
+      "signal": "No worry-free spending threshold established",
+      "product_implication": "Configurable 'no-approval-needed' spending limit that auto-categorizes transactions below threshold as pre-approved"
+    },
+    {
+      "signal": "Rich Life goals exist but aren't connected to savings behavior",
+      "product_implication": "Goal-based savings buckets with progress tracking, visual representation, and automatic funding from joint accounts"
+    },
+    {
+      "signal": "No regular money conversation rhythm established",
+      "product_implication": "Monthly money meeting scheduler with pre-built agenda, discussion prompts, and automatic report generation of key metrics"
+    },
+    {
+      "signal": "Proportional contribution vs 50-50 split confusion",
+      "product_implication": "Flexible expense allocation calculator showing different split scenarios (50-50 vs proportional to income) with one-click switching"
+    },
+    {
+      "signal": "Illiquid assets create distorted view of spendable wealth",
+      "product_implication": "Liquidity-adjusted net worth view separating readily accessible cash from illiquid holdings like business equity"
+    },
+    {
+      "signal": "Points optimization creates decision paralysis and missed experiences",
+      "product_implication": "Points vs cash comparison tool showing actual dollar value tradeoffs to reduce over-optimization behavior"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_187_Were_worth_87M_Why_are_we_arguing_over_credit_card_bills.txt",
+    "input_tokens": 21596,
+    "output_tokens": 2990,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

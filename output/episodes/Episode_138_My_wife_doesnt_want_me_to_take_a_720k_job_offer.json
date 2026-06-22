@@ -1,0 +1,171 @@
+{
+  "episode_title": "My wife doesn't want me to take a $720k job offer",
+  "people": {
+    "names": [
+      "Mel",
+      "Babu",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, both 33-year-old physicians, together since high school (age 14). Babu is completing medical training, Mel is a full-time physician. Combined current income ~$270k, about to increase to $500-720k+. Both children of immigrants who worked multiple jobs. Have faced health challenges including Mel's appendicitis in Mexico and other diagnoses. Deciding between high-paying job near family vs. lower-paying job where Mel loves her current position."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Obsessive financial monitoring as anxiety management",
+      "description": "Spending 3-4 hours daily consuming financial media, texting about brokerage accounts, updating spreadsheets weekly",
+      "evidence": "From the time that we wake up until the time that we get home. And we text each other throughout the day about how our brokerage accounts are doing... At least three to four hours per day.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Emotional suppression through objectivity framing",
+      "description": "Defaulting to 'logical and objective' decision-making as a way to avoid processing feelings about major life choices",
+      "evidence": "I personally would have to take all of my own feelings and emotion out of it and look at everything from a very logical and, I guess, objective perspective... It's the nature of our jobs to be as objective as possible, and so it's pretty easy for us to flip the emotional switch on and off.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Moving goalposts on security thresholds",
+      "description": "Continuously raising the 'enough' number without experiencing relief when reaching previous targets",
+      "evidence": "The number initially... the number used to be 30,000. Now the number now that we've had more things happen... the number minimum in our savings is a 100,000.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Conflict avoidance through delegation",
+      "description": "When disagreements become too heated, one partner abdicates decision-making entirely rather than working through conflict",
+      "evidence": "I just got so frustrated. I told Babu just to make a decision, and I'll just go with it.",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Risky investment behavior during crisis",
+      "description": "Making impulsive, high-risk investments (meme stocks, crypto) during stressful life events despite being otherwise disciplined",
+      "evidence": "This happened when we were in Cancun and my wife had had surgery... I decided to buy a bunch of GameStop, about $15,000 worth... I did most of it with my Roth IRA initially, which I know should be the safest funds.",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Lifestyle maintenance discipline",
+      "description": "Consciously choosing to maintain current lifestyle despite massive income increases to accelerate financial goals",
+      "evidence": "Part of the plan that we've come up with is that when Babu takes on this higher paying job, we are going to continue living how we currently are for at least two or three years until all the loans are done.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Mel's anxiety about losing her role as financial contributor to the household, despite massive overall gains",
+      "evidence": "What makes it difficult to accept is that I can never make that amount of money ever... I could never, ever again be the one that supports the house financially."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Fixating on arbitrary $10 million retirement goal as the benchmark for all decisions, even when math shows they'll far exceed it",
+      "evidence": "We feel like we would feel comfortable if we could retire with 10 million... If you do a safe withdrawal rate of 4%, that's $400,000 basically per year."
+    },
+    {
+      "bias": "Availability heuristic",
+      "manifestation": "Overweighting worst-case scenarios due to professional exposure to rare medical conditions and personal health scares",
+      "evidence": "We see the worst of the worst. We know all of the rare complications, the rare diseases that can happen. And in fact, both of us have been diagnosed with very rare issues."
+    },
+    {
+      "bias": "Zero-sum thinking",
+      "manifestation": "Viewing Babu's earning more as Mel 'losing' her contribution, rather than seeing household gains as shared wins",
+      "evidence": "It means that I would be depending on Babu for all of our finances, for basic living... it's hard to shake the feeling of I will never be able to, I guess, win again."
+    },
+    {
+      "bias": "Present bias (inverted)",
+      "manifestation": "Over-indexing on future security at the expense of present enjoyment, driven by catastrophic thinking",
+      "evidence": "I don't think there's anything that can take away the anxiety... even though the numbers look great on paper, life happens. I think that's why we feel so much pressure to get to our goal as quickly as possible."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Anxiety disguised as optimization",
+      "description": "Deep financial anxiety manifests as endless spreadsheet updates and goal recalculation rather than being acknowledged as fear",
+      "trigger": "Unpredictable life events (health scares, COVID, appendicitis) that shattered sense of control"
+    },
+    {
+      "dynamic": "Identity threat from role reversal",
+      "description": "Mel experiences existential distress at losing her identity as household provider, rooted in intergenerational messaging from her mother",
+      "trigger": "Babu's impending massive income increase that will permanently shift earning dynamics"
+    },
+    {
+      "dynamic": "Guilt-gratitude conflict",
+      "description": "Babu feels guilty about prioritizing higher income when Mel finally found job satisfaction after years of sacrifice",
+      "trigger": "Mel's acknowledgment of what she's sacrificed following him across the country"
+    },
+    {
+      "dynamic": "Emotional overwhelm when bypassing logic",
+      "description": "Mel becomes tearful when forced to connect with feelings rather than analyze numbers",
+      "trigger": "Babu expressing how much he cares about her wellbeing and acknowledging her sacrifices"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Investing $15k in meme stocks (GameStop) using Roth IRA funds",
+      "root_cause": "FOMO combined with stress during wife's medical emergency; desire to 'catch up' faster despite high earning potential",
+      "evidence": "I had a discussion with a friend, and they were saying this is essentially a market abnormality. And so I decided to buy a bunch of GameStop... I did most of it with my Roth IRA initially."
+    },
+    {
+      "misstep": "Holding onto losing positions hoping for recovery",
+      "root_cause": "Sunk cost fallacy and inability to admit mistake",
+      "evidence": "I have now sold all of, even though I held onto it for a long time, hoping that one day something would change."
+    }
+  ],
+  "money_scripts": [
+    "Financial independence means never depending on anyone",
+    "Being the breadwinner equals having value and power in the relationship",
+    "Money anxiety can only be solved by having more money",
+    "Tomorrow isn't guaranteed, so security must come before enjoyment",
+    "We haven't earned the right to feel good about money yet",
+    "Planning for the worst is how successful people stay successful",
+    "Our parents sacrificed everything, so we owe them financial payback",
+    "Maximizing income is the responsible choice"
+  ],
+  "relationship_dynamics": [
+    "Mel has followed Babu geographically for his career for years, building resentment about unacknowledged sacrifice",
+    "Babu tends to prioritize optimization; Mel wants emotional acknowledgment before discussing logistics",
+    "Both use shared spreadsheet obsession as bonding but also as avoidance of deeper emotional conversations",
+    "Power dynamic shifting as Babu becomes primary earner, threatening Mel's sense of equality",
+    "High school sweethearts with deeply intertwined identities - know each other's GPAs to the decimal"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognition that the security number keeps moving and more money won't solve the underlying anxiety",
+    "Realization that they can hit their $10M goal regardless of which job is chosen",
+    "Mel acknowledging that her resistance stems from fear of losing independence, not actual financial concerns",
+    "Understanding that spreadsheet optimization cannot create a rich life",
+    "Connecting Mel's money fears to her mother's teachings about her grandmother asking her grandfather for money",
+    "Both realizing they need to allocate money to 'buy time together' rather than just maximize savings"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Excessive time spent monitoring accounts without clear decision benefit",
+      "product_implication": "Automated alerts and summary dashboards that reduce need for constant checking while providing security; 'financial health score' that stays stable to reduce anxiety-driven monitoring"
+    },
+    {
+      "signal": "Emergency fund threshold that keeps moving without providing psychological relief",
+      "product_implication": "Visual 'security meter' that shows coverage for specific scenarios (6 months expenses, health emergency, etc.) rather than arbitrary dollar amounts"
+    },
+    {
+      "signal": "Difficulty making unstructured life decisions that involve trade-offs beyond pure numbers",
+      "product_implication": "Decision-support tools that incorporate non-financial factors (quality of life, relationship satisfaction) alongside financial projections"
+    },
+    {
+      "signal": "Need to model multiple income scenarios for career decisions",
+      "product_implication": "Scenario planning feature showing long-term wealth trajectory under different income paths, demonstrating when 'enough is enough'"
+    },
+    {
+      "signal": "Compound interest calculations creating breakthroughs in understanding",
+      "product_implication": "Interactive wealth projection tools that let users see impact of different contribution levels and timeframes, with milestone celebrations"
+    },
+    {
+      "signal": "Guilt-free spending is under-allocated even when finances allow more",
+      "product_implication": "Spending 'permission slips' - automatic allocation to guilt-free categories that encourages spending within healthy boundaries"
+    },
+    {
+      "signal": "Wanting to support aging parents financially",
+      "product_implication": "Family financial planning features that include parent care scenarios and gifting strategies"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_138_My_wife_doesnt_want_me_to_take_a_720k_job_offer.txt",
+    "input_tokens": 20721,
+    "output_tokens": 2679,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

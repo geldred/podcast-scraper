@@ -1,0 +1,200 @@
+{
+  "episode_title": "We only have $2k in savings but she can't stop going to the mall",
+  "people": {
+    "names": [
+      "Kevin",
+      "April",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple in mid-30s, together 12 years, two kids (ages 10 and 7). Combined income ~$139k. Kevin recently got financially educated and discovered their precarious situation. April is a 3rd grade teacher, Kevin works in management. They lived with April's parents for years with minimal expenses before buying a house. Currently have only $2k in savings and are breaking even or going negative monthly due to overspending."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through emotional shutdown",
+      "description": "When confronted with financial discussions, April completely disengages - going silent, crying, or refusing to participate in money conversations",
+      "evidence": "Kevin: 'That April completely closes down... There is no really reaction, and at some point there are emotions coming in from her.' April: 'I cry... just seeing it.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-blame as conversation termination strategy",
+      "description": "April immediately accepts blame and says 'I know I need to change' to end uncomfortable money conversations without actually changing behavior",
+      "evidence": "Ramit: 'When Kevin comes to you and he talks about money, and then you instantly go, I know I need to save more. I know it's my fault. What does it get you?' April: 'I guess he doesn't force it or tries to go past it or avoids it for next month.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Swipe and forget spending",
+      "description": "Using credit cards to disconnect the act of spending from awareness of accumulating costs",
+      "evidence": "April: 'It was just like a swipe and forget about it, until we come back. I didn't even think about anything to be honest. I was just shopping and going places.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Intergenerational shopping ritual",
+      "description": "Weekly mall trips with mother that recreate childhood bonding patterns, making spending deeply tied to emotional connection and identity",
+      "evidence": "April: 'She's my go-to shopper once a week... Same places. Yes. Sometimes she buys me stuff and other times I buy it myself.'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Delegation of financial responsibility",
+      "description": "Complete outsourcing of financial awareness and management to partner",
+      "evidence": "April: 'I don't know what company we're on with the electricity or internet. I don't know any of that, and I don't care about that, and so I don't see how much we're spending.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Treating earned income as permission to spend",
+      "description": "Directly linking work effort to spending entitlement without regard to overall financial picture",
+      "evidence": "April: 'Work hard, so you could spend hard.' Ramit: 'You have that sign in your classroom?' April: 'Yes... Work hard so you can shop harder.'",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias / Hyperbolic discounting",
+      "manifestation": "Strong preference for immediate gratification (shopping) over delayed rewards (vacations, savings), despite stated preference for long-term goals",
+      "evidence": "April: 'It's like the instant gratification rather than thinking about the bigger picture.'"
+    },
+    {
+      "bias": "Mental accounting error",
+      "manifestation": "Viewing small individual purchases as insignificant while failing to account for cumulative impact",
+      "evidence": "April: 'I say that it's not a lot, but then it accumulates and then we're unhappy... let's say I buy a top for 20 bucks but then I have to get jeans and something that matches... Shoes.'"
+    },
+    {
+      "bias": "Lifestyle inflation blindness",
+      "manifestation": "Spending increased proportionally with income without recognizing the pattern or adjusting savings",
+      "evidence": "Ramit: 'Your household income increases a lot, but your expenses went up... something about your spending, April.' April: 'My spending increased... Because I was making more... It means being able to swipe it and not think about it.'"
+    },
+    {
+      "bias": "Relative deprivation / Social comparison",
+      "manifestation": "Defining 'poor' based on inability to spend freely rather than actual financial metrics",
+      "evidence": "April: 'For me, I feel like you're poor if you have to check price tags or not being able to go out.'"
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Resistance to changing established routines (shopping with mom, grocery ordering) despite clear benefits",
+      "evidence": "April: 'We already have everything saved on our Walmart account, and so we buy everything, and so we get the same stuff instead of like with the meal plan.'"
+    },
+    {
+      "bias": "Optimism bias / 'I'll do it later' trap",
+      "manifestation": "Believing future self will be better at saving without any concrete plan",
+      "evidence": "Kevin describing April's mindset: 'I can do it later. I can start later.'"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral leading to avoidance",
+      "description": "Financial conversations trigger shame, which leads to crying and withdrawal, which prevents engagement, which perpetuates the problem",
+      "trigger": "Kevin presenting financial data via spreadsheets or direct conversations about spending"
+    },
+    {
+      "dynamic": "Shopping as emotional regulation and love language",
+      "description": "Buying things provides feelings of happiness, connection to mother, and self-worth that are difficult to replace",
+      "trigger": "Weekly mall visits with mother; looking at closet full of clothes creates feelings of 'happiness' and 'memories'"
+    },
+    {
+      "dynamic": "Defeat and isolation in the financially-aware partner",
+      "description": "Kevin feels alone and hopeless because his attempts to engage April are consistently rejected",
+      "trigger": "Kevin: 'Defeated. I'm going to say defeated, just feeling alone... I feel alone in there.'"
+    },
+    {
+      "dynamic": "Defensive anticipation of judgment",
+      "description": "April preemptively defends against criticism that hasn't been made, suggesting internalized shame",
+      "trigger": "Ramit: 'I get the feeling you think I'm going to judge you for buying an outfit.' April: 'Because it's multiple outfits and that's the reason why we're here.'"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Taking an extended European vacation without a budget or savings",
+      "root_cause": "Entitlement mindset ('I deserved it after graduating') combined with credit card disconnection from real money",
+      "evidence": "April: 'Since that was like my first year teaching, I felt like I deserved the entire sacrificing nights and graduating at 30 with two kids. I decided to go to Europe with the kids for the summer... What part did money play in the planning of this trip? Not much. It was just like a swipe and forget about it.'"
+    },
+    {
+      "misstep": "Buying a house without budgeting for furnishing costs",
+      "root_cause": "Lack of financial planning skills developed during years of being subsidized by parents",
+      "evidence": "Ramit: 'Did you not have money set aside for that?' April: 'No, not– no.'"
+    },
+    {
+      "misstep": "Repeatedly exceeding agreed spending limits",
+      "root_cause": "Agreements made without emotional buy-in or accountability systems",
+      "evidence": "April: '1,000 more from what we agreed that I was going to spend... Which was 500.'"
+    },
+    {
+      "misstep": "Accumulating $10k in credit card debt, paying it off, then immediately beginning the cycle again",
+      "root_cause": "Treating debt payoff as permission to restart spending rather than as a behavioral wake-up call",
+      "evidence": "Kevin: 'We've been debt free, truly no credit card going month after month for the past nine months now.' Yet they're back in credit card debt."
+    }
+  ],
+  "money_scripts": [
+    "Work hard so you can spend hard - earning money is permission to spend it",
+    "You're poor if you have to check price tags",
+    "I don't deserve to be restricted - I worked hard for this",
+    "More things = more happiness / love",
+    "I'll save later - there's always time",
+    "Money conversations are painful and should be avoided",
+    "My spending is the problem (but I can't/won't change it)",
+    "Saying no to children breaks their hearts",
+    "Buying things for my kids is how I show love",
+    "If there's money in the account, it's available to spend"
+  ],
+  "relationship_dynamics": [
+    "Pursuer-distancer pattern: Kevin pushes for financial engagement, April withdraws",
+    "Knowledge imbalance creating power struggle: Kevin's financial education makes him the 'authority' April resists",
+    "One partner as financial 'parent' giving the other a 'piece of paper' to figure it out",
+    "Unilateral decisions: Kevin learned about finances and expects April to follow without her own journey",
+    "Intergenerational loyalty conflict: April's bond with her mother through shopping conflicts with marital financial goals",
+    "Weaponized incompetence: April's claimed ignorance ('I don't know any of that, and I don't care') enables avoidance"
+  ],
+  "breakthroughs_or_insights": [
+    "April connecting her instant gratification spending to childhood shopping trips with her mom: 'That things that I took from my childhood was the instant gratification rather than the whole vacation'",
+    "Recognition that spoiling her kids will create the same patterns: 'They're probably going to go through the cycle that I've been through'",
+    "April finding intrinsic motivation through vacation savings thermometer concept rather than restriction",
+    "April connecting her driving confidence to potential money confidence: planning ahead, not panicking when things go wrong",
+    "Kevin realizing he would have ignored the book if given to him 5 years ago - understanding April's resistance"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "One partner completely disengaged from financial visibility",
+      "product_implication": "Onboarding flow that starts with values/goals before showing numbers; 'gentle' entry points for avoider partners"
+    },
+    {
+      "signal": "Credit card spending disconnected from awareness of total spend",
+      "product_implication": "Real-time spending notifications with running monthly total; 'budget burn rate' visualization"
+    },
+    {
+      "signal": "Small purchases accumulate without awareness",
+      "product_implication": "Category rollup alerts: 'You've spent $400 on clothing this month across 12 transactions'"
+    },
+    {
+      "signal": "Agreed spending limits not enforced or tracked",
+      "product_implication": "Shared spending limits with real-time progress bars; optional alerts at 50%, 75%, 90% of limit"
+    },
+    {
+      "signal": "Motivation comes from positive goals (vacation thermometer) not restriction",
+      "product_implication": "Visual goal trackers that show progress toward aspirational purchases; gamified savings toward specific dreams"
+    },
+    {
+      "signal": "Cash spending as friction against overspending",
+      "product_implication": "Virtual envelope system; ability to 'lock' cards for certain categories while allowing others"
+    },
+    {
+      "signal": "Grocery spending includes significant waste (buying too much, throwing away)",
+      "product_implication": "Grocery spend tracking with comparison to household benchmarks; meal planning integration"
+    },
+    {
+      "signal": "Need for shared visibility without one partner being the 'authority'",
+      "product_implication": "Equal-access joint dashboards; neutral third-party presentation of data (vs. one partner showing the other)"
+    },
+    {
+      "signal": "Purchases tied to emotional moments and memories",
+      "product_implication": "Transaction tagging that captures emotional context; patterns analysis showing emotional spending triggers"
+    },
+    {
+      "signal": "Financial education resources get ignored when partner pushes them",
+      "product_implication": "In-app micro-learning that meets user where they are; content triggered by specific behaviors not external pressure"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_141_We_only_have_2k_in_savings_but_she_cant_stop_going_to_the_mall.txt",
+    "input_tokens": 24519,
+    "output_tokens": 3148,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

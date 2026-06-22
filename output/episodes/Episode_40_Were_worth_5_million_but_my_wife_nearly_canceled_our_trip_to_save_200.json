@@ -1,0 +1,192 @@
+{
+  "episode_title": "We're worth $5 million but my wife nearly canceled our trip to save $200",
+  "people": {
+    "names": [
+      "Jack",
+      "Rachel",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple in their mid-50s, household income ~$150K, net worth over $5 million accumulated through consistent index fund investing. Rachel recently left a $117K job and now works part-time at minimum wage on an urban farm. Jack earns $156K. They own their home outright and drive a 2003 Toyota Camry inherited from Rachel's mother."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Compulsive price optimization at the expense of experience",
+      "description": "Rachel cannot book anything without exhaustively researching all pricing options, even when the savings are trivial relative to net worth",
+      "evidence": "it seems like Rachel is never satisfied until she's exhausted all pricing options, so that always becomes a point of frustration",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Set-and-forget investing without psychological integration",
+      "description": "Automated contributions for decades without ever reviewing accounts or internalizing the wealth being built",
+      "evidence": "up until a couple of years ago, we probably rarely looked at it",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Switching costs accepted to avoid perceived high prices",
+      "description": "Willing to endure significant inconvenience (changing hotels mid-trip) to save relatively small amounts",
+      "evidence": "I ended up booking something else and we had to change rooms halfway through the trip, hotels... Probably $200, maybe",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Panic-driven financial decision making",
+      "description": "Immediate emotional response to prices that exceed mental anchors, leading to irrational choices",
+      "evidence": "Panic. When he showed me the rate for the Saturday night, it was 397, I was like, forget it, it's not worth going, I can't do it",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Using discount systems despite wealth",
+      "description": "Planning to use services designed for budget-conscious consumers even with millions in assets",
+      "evidence": "I'm going to go to the last minute ticket booth and see if we can get into something tonight",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Refusing to cash gifts from family",
+      "description": "Hoarding mentality extended to not accepting money from family members out of concern for their future needs",
+      "evidence": "She would give us what we considered large sums of money... we never cashed one of the checks",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Rachel has a fixed mental price anchor for what hotels 'should' cost, causing distress when prices exceed this anchor regardless of actual affordability",
+      "evidence": "it was at 397 in my head that I couldn't do"
+    },
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Investment accounts feel completely separate and inaccessible from daily spending money, despite being liquid assets",
+      "evidence": "I don't feel like I can spend it, I don't feel like I can enjoy it, I don't feel like it's there"
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Fear of losing accumulated wealth outweighs the potential enjoyment from spending, even when mathematically impossible to deplete",
+      "evidence": "I still have this unexplainable fear of it running out, that we haven't done enough"
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Continuing aggressive saving behavior long after it's necessary because it's become automatic and comfortable",
+      "evidence": "that whole heads down approach, even the money we've earned has never felt like ours"
+    },
+    {
+      "bias": "Availability heuristic",
+      "manifestation": "Depression-era stories from father create vivid fear of financial collapse that overrides present reality",
+      "evidence": "my dad grew up in the Depression, so I grew up always hearing, save what you can"
+    },
+    {
+      "bias": "Identity-based resistance",
+      "manifestation": "Rachel has internalized being a saver as core to her identity, making spending feel like a threat to self",
+      "evidence": "she's internalized saving money as part of her identity"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Identity conflict around wealth",
+      "description": "Deep discomfort with being 'rich' because of negative associations with wealthy people from childhood",
+      "trigger": "Being confronted with the actual dollar amount of net worth or being asked to acknowledge wealth"
+    },
+    {
+      "dynamic": "Contribution anxiety",
+      "description": "After leaving high-paying job, feels unsafe because not contributing income despite massive accumulated wealth",
+      "trigger": "Not working full-time and earning significantly less than before"
+    },
+    {
+      "dynamic": "Shame spiral around spending",
+      "description": "Knows intellectually that behavior is irrational, calls herself 'an idiot,' but cannot change the emotional response",
+      "trigger": "Reflecting on past decisions to save small amounts at significant cost to experience"
+    },
+    {
+      "dynamic": "Physical distress when considering spending",
+      "description": "Experiences visible pain and discomfort when asked to plan spending without restrictions",
+      "trigger": "Being asked to describe desired experiences without cost constraints"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Switching hotels mid-trip in Manhattan to save $200",
+      "root_cause": "Price anchor for hotel rooms is frozen from earlier life stage; cannot recalibrate to current wealth level",
+      "evidence": "we had to change rooms halfway through the trip... Probably $200, maybe"
+    },
+    {
+      "misstep": "Nearly canceling entire New York trip over one night's hotel rate",
+      "root_cause": "Single price point triggers panic response that overrides desire for experience",
+      "evidence": "it almost got to the point where I said, forget it, it's not worth going, you go on the business trip, I'll stay home"
+    },
+    {
+      "misstep": "Never reviewing investment accounts for years",
+      "root_cause": "Avoidance behavior masked as 'set it and forget it' discipline; prevents psychological integration of wealth",
+      "evidence": "How often did you review your numbers? Never... Like for a long time, never"
+    },
+    {
+      "misstep": "Driving a 20-year-old inherited car despite being multimillionaires",
+      "root_cause": "Optimization mindset ('the car just runs too well') overrides quality of life considerations",
+      "evidence": "It is a Toyota that we inherited from Rachel's mom when she passed. 2003"
+    }
+  ],
+  "money_scripts": [
+    "Money can disappear at any moment with one wrong move",
+    "Rich people are assholes with ostentatious lifestyles",
+    "I don't deserve to spend on myself if I'm not contributing income",
+    "Saving is virtuous; spending is wasteful",
+    "If I spend money, I might become someone I don't want to be",
+    "The money isn't really there - it could all collapse",
+    "I must have missed something; this success can't be real",
+    "Work for what you have and never be spoiled",
+    "Acknowledging wealth makes you a bad person"
+  ],
+  "relationship_dynamics": [
+    "Jack initiates spending opportunities; Rachel blocks or downgrades them",
+    "Jack adapts to Rachel's restrictions rather than pushing back strongly",
+    "Rachel controls all financial decisions despite claiming to want change",
+    "Jack expresses excitement about possibilities; Rachel responds with fear",
+    "Both partners never developed shared rich life vision together",
+    "Jack sees 'spark' in Rachel occasionally around restaurants - rare permission zone"
+  ],
+  "breakthroughs_or_insights": [
+    "Rachel realizes that every time she says no, it builds 'another brick in the wall' making future spending harder",
+    "Reframing spending as generosity (to service workers, to hypothetical families at ticket booth) resonates more than self-indulgence framing",
+    "Understanding that compound growth means wealth will grow faster than they could possibly spend it",
+    "Recognizing that dialing back automatic investments into spendable income feels more accessible than 'unlocking' investment accounts",
+    "Rachel acknowledges she's been playing small: 'just saying yes' feels magical when it should be baseline",
+    "Connection that not spending is actually selfish - taking resources from others who need them more"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No psychological connection between account balances and spending power",
+      "product_implication": "Visualizations that translate net worth into tangible experiences ('Your portfolio earned enough for 47 hotel nights this month')"
+    },
+    {
+      "signal": "Frozen price anchors from decades ago don't adjust to current wealth",
+      "product_implication": "Dynamic 'affordability reframing' that shows prices as percentage of net worth or monthly investment returns"
+    },
+    {
+      "signal": "Set-and-forget investing leads to psychological disconnection from wealth",
+      "product_implication": "Periodic 'wealth acknowledgment' prompts that celebrate milestones and contextualize growth"
+    },
+    {
+      "signal": "Panic response to prices exceeding mental thresholds",
+      "product_implication": "Pre-booking budget confidence tool that shows how planned expense compares to passive income generated"
+    },
+    {
+      "signal": "Difficulty transitioning from accumulation phase to spending phase",
+      "product_implication": "Guided 'spending allocation' feature that automatically routes portion of income to designated guilt-free spending account"
+    },
+    {
+      "signal": "Cannot conceptualize compound growth intuitively",
+      "product_implication": "Future projection calculator showing wealth at various ages with and without additional contributions"
+    },
+    {
+      "signal": "Generosity framing motivates spending when self-indulgence doesn't",
+      "product_implication": "Tipping and donation tracking that highlights positive community impact of spending"
+    },
+    {
+      "signal": "Identity conflict between 'saver self' and 'wealthy self'",
+      "product_implication": "Gradual exposure spending challenges that build spending muscle without threatening identity"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_40_Were_worth_5_million_but_my_wife_nearly_canceled_our_trip_to_save_200.txt",
+    "input_tokens": 27341,
+    "output_tokens": 2618,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

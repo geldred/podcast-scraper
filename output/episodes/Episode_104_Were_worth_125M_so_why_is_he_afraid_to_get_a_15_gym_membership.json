@@ -1,0 +1,191 @@
+{
+  "episode_title": "We're worth $1.25M so why is he afraid to get a $15 gym membership",
+  "people": {
+    "names": [
+      "Stacey",
+      "Jesse",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, together 18 years, married 11. Stacey is 37, Jesse is 38, living in Canada. Combined income $238,000/year (Stacey earns ~5x Jesse's income). Net worth $1.25M. Jesse recently started a music rehearsal studio business after leaving retail. Both raised by immigrant mothers in lower middle class households."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Jesse has completely outsourced all financial decision-making, planning, and tracking to Stacey, creating a learned helplessness around money management",
+      "evidence": "I find finance discussions intimidating and threatening, almost, at times, awkward. I'm very avoidant to the conversations.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Hyper-control masquerading as partnership",
+      "description": "Stacey creates systems and makes decisions unilaterally while using 'we' language, believing she's being collaborative",
+      "evidence": "Part of what I do, I had an old boss that said the art of what I do is facilitation, which is I facilitate, but I'm really manipulating people around decision.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Deprivation despite abundance",
+      "description": "Jesse agonizes over trivial purchases ($15 gym membership) despite household net worth of $1.25M, creating friction and missed opportunities",
+      "evidence": "I don't even like spending money on public transit. If it's within tens of kilometers, maybe I'll bike. It doesn't matter weather or anything. And that's just to save myself six bucks.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Over-tracking without actionable purpose",
+      "description": "Stacey tracks spending across 32 categories for 10+ years, creating a sense of control but not driving better financial outcomes",
+      "evidence": "One Google spreadsheet, but it probably has 20 hidden tabs over the last 10 years... Thirty two [categories].",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Goal displacement onto retirement",
+      "description": "Stacey focuses obsessively on retirement savings as a proxy for security, while underspending on current life experiences",
+      "evidence": "Because when I look at our numbers, I think we're behind on saving for retirement. So I want to focus more money towards retirement than travel.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Problem-solving instead of listening",
+      "description": "When Jesse vents about work problems, Stacey immediately jumps to solutions rather than providing emotional support",
+      "evidence": "Stacey: 'Have you tried–' Ramit: 'Oh. That's all I need. Thank you very much.'",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring to past financial state",
+      "manifestation": "Jesse's spending decisions are anchored to their early-20s poverty, despite current $1.25M net worth",
+      "evidence": "He still thinks that threshold for what we can spend was the same when we were in our early 20s."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite recognizing the dysfunction, both partners have maintained the same financial dynamic for 18 years",
+      "evidence": "Imagine that someone shoves you one time, 10 times. Imagine they shove you for 18 years. At a certain point, it becomes hard enough to even remember how to walk on your own."
+    },
+    {
+      "bias": "Illusion of control",
+      "manifestation": "Stacey believes detailed tracking and planning provides safety, when it actually prevents partnership and enjoyment",
+      "evidence": "I'm obsessed about it from a sense of security. And I want to just make sure there's enough, not just to survive, but to be able to retire comfortably."
+    },
+    {
+      "bias": "Self-limiting beliefs",
+      "manifestation": "Jesse caps his business aspirations at $4-6k/month without exploring if more is possible",
+      "evidence": "The way I've structured my business, it likely will never grow beyond a certain point... probably not much more than 4 to 6k a month."
+    },
+    {
+      "bias": "Hedonic treadmill anticipation",
+      "manifestation": "Stacey intellectually knows more money won't bring satisfaction but continues the same behaviors",
+      "evidence": "If I was richer, I'd be like the folks you have on the podcast who have five million in their 30s, and would still be crazy."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Anxiety-driven financial vigilance",
+      "description": "Stacey operates in constant 'flight or fight mode' around money, always planning contingencies",
+      "trigger": "Childhood observation of parents being passive and 'having life happen to them'"
+    },
+    {
+      "dynamic": "Financial intimidation and shame",
+      "description": "Jesse feels threatened and anxious during money conversations, leading to avoidance and use of 'buzzwords' to appear competent",
+      "trigger": "Being excluded from financial decisions for 18 years, creating lack of financial self-efficacy"
+    },
+    {
+      "dynamic": "Self-blame and guilt upon realization",
+      "description": "Stacey experiences intense guilt when she realizes her systems have disempowered Jesse",
+      "trigger": "Ramit pointing out that Jesse has 'no fingerprints on your finances at all'"
+    },
+    {
+      "dynamic": "Relief at permission to 'fail'",
+      "description": "Jesse experiences emotional release when Stacey explicitly states his income level is acceptable",
+      "trigger": "Stacey saying directly that $4k/month is fine and she can support them"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Systematic exclusion of one partner from financial participation",
+      "root_cause": "Type-A personality taking control combined with conflict-avoidant partner creating reinforcing dynamic over 18 years",
+      "evidence": "I've created this dependent relationship. It's not sustainable."
+    },
+    {
+      "misstep": "Severe under-spending on experiences despite financial abundance",
+      "root_cause": "Scarcity mindset from childhood poverty anchoring spending behavior",
+      "evidence": "We don't even do that [one trip per year]... Because when I look at our numbers, I think we're behind on saving for retirement."
+    },
+    {
+      "misstep": "Over-optimization of savings at expense of current life quality",
+      "root_cause": "Conflating money accumulation with security and self-worth",
+      "evidence": "I want to double that number [21% investment rate]... And if you double it, you will certainly achieve your goals faster, and you will be miserable."
+    },
+    {
+      "misstep": "Delaying gym membership for health needs over $15/month cost",
+      "root_cause": "Disconnect between perceived household finances and actual financial position due to lack of financial visibility",
+      "evidence": "It's like 15 bucks a month, and he hemmed and hawed about whether we could afford it... it still took him two weeks to actually buy the gym membership."
+    }
+  ],
+  "money_scripts": [
+    "Money is scarce and must be hoarded",
+    "I control my own destiny through financial vigilance",
+    "If I'm not earning more, I don't deserve to spend",
+    "The higher earner should make financial decisions",
+    "We're not really as wealthy as the numbers say",
+    "There will never be enough for security",
+    "Enjoying money now means sacrificing retirement",
+    "Being careful with money is virtuous",
+    "Financial tracking equals financial success",
+    "Life happens to passive people, so I must be proactive"
+  ],
+  "relationship_dynamics": [
+    "Higher earner controls all financial decisions while claiming partnership",
+    "One partner creates systems with no room for other's participation",
+    "Use of 'we' language to describe unilateral decisions",
+    "Lower earner becomes financially dependent and helpless",
+    "Conflict avoidance prevents honest money conversations",
+    "Problem-solving response to emotional sharing creates distance",
+    "Mixed messages about income expectations creating confusion",
+    "Identity of 'type A' vs 'fly by the seat of pants' becomes self-fulfilling prophecy"
+  ],
+  "breakthroughs_or_insights": [
+    "Stacey realizing she designed a system that produces exactly what she claims not to want: a disengaged partner",
+    "Recognition that being uncomfortable with money doesn't mean you can't be good at it (Jesse's stage fright analogy)",
+    "Understanding that tracking 32 categories provides false sense of control without real benefit",
+    "Stacey seeing that 'helping' Jesse by solving his problems actually disempowers him",
+    "Jesse realizing he has 'no fingerprints' on their finances despite 18-year relationship",
+    "Both recognizing that more money won't solve their relationship dynamic issues",
+    "Stacey understanding she needs to give actual ownership, not just involve Jesse in her decisions"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "One partner tracks obsessively while other has no visibility into household finances",
+      "product_implication": "Dual-view dashboard with role-based access that shows different levels of detail while ensuring both partners see key numbers"
+    },
+    {
+      "signal": "User believes they can't afford small purchases despite significant wealth",
+      "product_implication": "Context-aware spending confidence indicator showing how a purchase relates to overall financial health ('This $15/month represents 0.006% of your income')"
+    },
+    {
+      "signal": "Tracking 32 categories creates complexity without insight",
+      "product_implication": "Smart category consolidation that auto-groups spending into 4-6 meaningful categories with ability to drill down only when needed"
+    },
+    {
+      "signal": "Disconnect between net worth and daily spending psychology",
+      "product_implication": "Periodic net worth milestone celebrations and contextual reminders ('Your net worth has grown 12% this year - you can afford this purchase')"
+    },
+    {
+      "signal": "Need for one partner to have defined financial ownership without total handoff",
+      "product_implication": "Task/area ownership feature where specific financial domains (travel budget, household supplies) can be assigned to one partner with spending authority"
+    },
+    {
+      "signal": "Couple skips money meetings despite setting them",
+      "product_implication": "Structured money date feature with agenda templates, calendar integration, and gentle accountability nudges"
+    },
+    {
+      "signal": "Rich life goals exist but aren't connected to current spending",
+      "product_implication": "Goal visualization tool that shows progress toward specific dreams (trips, experiences) alongside standard savings goals"
+    },
+    {
+      "signal": "Fear of running out of money despite strong retirement projections",
+      "product_implication": "Future self simulator showing retirement trajectory with confidence bands to address anxiety about 'enough'"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_104_Were_worth_125M_so_why_is_he_afraid_to_get_a_15_gym_membership.txt",
+    "input_tokens": 18906,
+    "output_tokens": 2831,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

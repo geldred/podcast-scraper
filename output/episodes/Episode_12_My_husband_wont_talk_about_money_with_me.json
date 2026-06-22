@@ -1,0 +1,187 @@
+{
+  "episode_title": "My husband won't talk about money with me",
+  "people": {
+    "names": [
+      "Laura",
+      "Greg",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple from Canada, early 30s, combined income ~$150,000 CAD. Greg bought a small house before they met; Laura moved in and wants renovations. They have minimal debt, good pensions, but limited investing. Core tension: Laura wants to improve their home and lifestyle, Greg resists spending and won't engage in money conversations."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial disengagement and one-word answers",
+      "description": "Greg consistently responds to financial questions with minimal engagement, deflecting with 'I don't know' or brief non-committal answers",
+      "evidence": "\"I don't know, save it.\" \"I don't know. I've never really thought about that, to be honest with you, right?\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Default to savings as identity rather than strategy",
+      "description": "Greg treats putting money in savings as an end goal rather than a means to an end, with no vision for what the savings accomplish",
+      "evidence": "\"I guess I was just kind of been like an old-fashioned guy who just puts money in the bank, and then that's it, right?\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Avoidance through 'we don't need to' framing",
+      "description": "Greg deflects spending conversations by reframing wants as needs, then dismissing them since they're not essential",
+      "evidence": "\"We can go tomorrow like if we wanted to, right? But I don't know, do we need to go like one of those things?\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Proactive budgeting to gain partner buy-in",
+      "description": "Laura created detailed expense tracking and budgets to demonstrate affordability and build a rational case for spending",
+      "evidence": "\"So, we could say, okay, we have like this much money extra, and we can put this much money into our savings, and we can put this much money towards home improvement like every month, right?\"",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Late disclosure of important conversations",
+      "description": "Laura only told Greg about appearing on the podcast right before the call, suggesting pattern of avoiding direct confrontation about money",
+      "evidence": "\"She only told Greg that she applied to be on the show right before we got on the call together.\"",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Assumption-based financial decisions",
+      "description": "Greg makes financial decisions based on assumptions rather than research, leading to uninformed resistance",
+      "evidence": "\"I just assumed that it would cost quite a bit of money, right?\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Greg's strong preference for keeping money exactly where it is, resisting any change to spending or investing patterns",
+      "evidence": "\"If we don't change anything? Like I think it'll be fine, like I think we'll live comfortably. That's basically how I was raised, right?\""
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Greg focuses on potential losses from investing or spending rather than potential gains, seeing risk everywhere",
+      "evidence": "\"Could that happen? Sure could, right? But you could also like lose your shit, too, right?\""
+    },
+    {
+      "bias": "Anchoring to negative examples",
+      "manifestation": "Greg's entire view of investing is anchored to coworkers who day trade poorly, unable to see other approaches",
+      "evidence": "\"I have friends and coworkers that day trade and stuff, and like it seems to me like these guys have their head in the clouds\""
+    },
+    {
+      "bias": "Sunk cost fallacy (inverted)",
+      "manifestation": "Greg resists investing in the house because they'll eventually leave, ignoring current quality of life",
+      "evidence": "\"Why do you want to spend so much money when you're just going to leave?\""
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Greg selectively attends to examples that confirm his belief that investing/spending is risky while ignoring cost of inaction",
+      "evidence": "\"I just don't have a lot of trust in certain things. Like for a lot of reasons, right?\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Learned helplessness around dreaming",
+      "description": "Greg has completely lost the ability to envision what he wants, even in hypothetical scenarios",
+      "trigger": "Any question asking what he wants for the future or what would make him happy"
+    },
+    {
+      "dynamic": "Frustration from asymmetric engagement",
+      "description": "Laura feels increasingly frustrated that she's the only one trying to engage on finances and improve their situation",
+      "trigger": "Greg's repeated 'I don't know' responses and resistance to planning"
+    },
+    {
+      "dynamic": "Comfort as emotional ceiling",
+      "description": "Greg uses 'fine' as both a goal and a defense mechanism - if things are fine, there's no need to change or engage",
+      "trigger": "Any suggestion that they could have more than a 'fine' life"
+    },
+    {
+      "dynamic": "Displacement of home dissatisfaction",
+      "description": "Laura's push for renovation reflects deeper feeling of not belonging in a space that was purchased without her input",
+      "trigger": "Living in Greg's 'bachelor pad' that doesn't feel like their shared home"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Holding $50,000+ in cash savings with no investment strategy",
+      "root_cause": "Distrust of investing based on limited knowledge and negative examples from day-trading coworkers",
+      "evidence": "\"I don't really know much about it, to be honest, investing. I never really researched it or looked into it, so yeah.\""
+    },
+    {
+      "misstep": "Buying a house without understanding true costs or timeline requirements",
+      "root_cause": "Following conventional wisdom ('build equity', 'don't pay someone else's mortgage') without analyzing whether it applied to his situation",
+      "evidence": "\"You don't build equity if you move out after two to three years. A good rule of thumb is to live in the same house for at least 10 years.\""
+    },
+    {
+      "misstep": "Minimal retirement investing despite good income",
+      "root_cause": "No vision or plan for the money, combined with assumption that pension alone is sufficient",
+      "evidence": "\"$50 every other week, that goes, which is not a lot, I know that.\" \"I would say probably three to 400 a month.\" - both describing savings, not investments"
+    },
+    {
+      "misstep": "Believing home renovations always add equivalent value",
+      "root_cause": "Common misconception used to justify emotional spending decisions",
+      "evidence": "\"We should be adding to the value of the home, so when it is time for us to sell\""
+    }
+  ],
+  "money_scripts": [
+    "Money should just be saved, not spent or invested",
+    "If it's 'fine,' there's no need to improve",
+    "Investing is basically gambling and you'll lose everything",
+    "Spending money on yourself is reckless or unnecessary",
+    "You don't 'need' things that bring joy - needs are only essentials",
+    "Renting is throwing money away; owning is always better",
+    "Home renovations are investments that pay you back",
+    "Thinking about money or the future is uncomfortable and unnecessary",
+    "People like us don't do things like go to the Super Bowl",
+    "150K isn't really that much money"
+  ],
+  "relationship_dynamics": [
+    "One partner (Laura) initiates all money conversations while the other (Greg) stonewalls",
+    "Laura uses data and logic to try to convince Greg, but Greg's resistance is emotional not logical",
+    "Power imbalance from Greg owning the house before they met - 'his house' vs 'our home'",
+    "Laura avoids direct confrontation (late disclosure about podcast appearance)",
+    "Greg's passivity forces Laura into the role of the 'pushy' one who wants to spend",
+    "Different money lenses: Laura values comfort and experience, Greg values security and inaction",
+    "No shared vision or rich life conversation has ever happened between them"
+  ],
+  "breakthroughs_or_insights": [
+    "Laura articulating that 'fine' isn't good enough: \"We don't want our lives to be just fine though, right? We want to be better than fine.\"",
+    "Greg briefly engaging with the Super Bowl example - revealing he does have dreams, just suppressed ones",
+    "Recognition that bathroom argument is a symptom, not the real problem",
+    "Greg acknowledging he knows people who save endlessly with no purpose: \"I think I know a lot of people like that.\""
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User has significant cash savings but no investment knowledge or plan",
+      "product_implication": "Educational investment onboarding with simple, non-intimidating first steps; show cost of inaction over time"
+    },
+    {
+      "signal": "Couple has never discussed or documented a shared financial vision",
+      "product_implication": "Guided 'rich life' visioning exercises for couples; prompted conversations about goals beyond just budgeting"
+    },
+    {
+      "signal": "One partner tracks spending carefully while other is disengaged",
+      "product_implication": "Engagement features that don't require both partners to be equally active; gentle prompts for the less-engaged partner"
+    },
+    {
+      "signal": "User makes assumptions about costs without research",
+      "product_implication": "Cost estimation tools for common expenses (renovations, travel, major purchases) to ground conversations in reality"
+    },
+    {
+      "signal": "Savings happening but no categorization into purpose-specific buckets",
+      "product_implication": "Goal-based savings buckets with visual progress tracking (e.g., 'Super Bowl fund', 'Canada travel fund')"
+    },
+    {
+      "signal": "Fear of investing based on misconceptions (day trading = all investing)",
+      "product_implication": "Educational content distinguishing passive index investing from active trading; risk visualization tools"
+    },
+    {
+      "signal": "Couple argues about specific expenses without seeing full financial picture",
+      "product_implication": "Scenario modeling showing how specific expenses (e.g., $1,000 renovation) fit into overall financial health"
+    },
+    {
+      "signal": "No projection of future wealth or understanding of compound growth",
+      "product_implication": "Simple retirement/wealth projection calculators showing different scenarios based on current behavior"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_12_My_husband_wont_talk_about_money_with_me.txt",
+    "input_tokens": 13969,
+    "output_tokens": 2742,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

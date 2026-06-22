@@ -1,0 +1,197 @@
+{
+  "episode_title": "We have a $2.3M net worth but we cut coupons",
+  "people": {
+    "names": [
+      "Brian",
+      "Rachel",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, 8 years. Brian (56) and Rachel (51) are both lawyers with combined income of $270K/year and $2.3M net worth. Brian's second marriage, has 22-year-old twin daughters. Brian wants to retire in 1-2 years which triggered Rachel's financial anxiety. They've kept finances completely separate throughout marriage."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial compartmentalization in marriage",
+      "description": "Keeping finances completely separate for 8 years, leading to neither partner knowing the other's income, expenses, or overall household financial picture",
+      "evidence": "\"Since I don't know anything about his income, I don't know if we're prepared.\" and \"Not at all\" when asked if they know each other's income/expenses",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Protective financial secrecy",
+      "description": "Brian minimizes financial stress to shield Rachel from worry, leading to hidden anxiety and delayed conversations",
+      "evidence": "\"I try to have this demeanor where, you know what? It is going to be, okay. We'll figure it out... I hate when she worries. I hate when she's upset.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Statement avoidance after financial trauma",
+      "description": "Avoiding looking at investment accounts for years following a negative financial experience",
+      "evidence": "\"Actually, after I lost all that money, I didn't look at my accounts until a couple of weeks ago to prepare for the show.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Wealth-incongruent frugality",
+      "description": "Engaging in extreme frugality behaviors (coupon clipping) despite having significant wealth",
+      "evidence": "\"Actually, Brian's the one that cuts coupons.\" - while having $2.3M net worth and $270K household income",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Open-ended financial support to adult children",
+      "description": "Continuing financial support without clear end dates or tapering plans",
+      "evidence": "\"I'm still paying about three quarters of her rent and helping her a little bit with the bill... I don't know that the 700 is sustainable. We haven't talked about increasing it yet.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Aggressive mortgage prepayment at expense of investing",
+      "description": "Paying $2,500/month extra on a 2.25% mortgage while reducing retirement contributions from 20% to 10%",
+      "evidence": "\"I used to contribute 20% until we made the decision to blitz the mortgage the way we did.\"",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Rachel anchored to a traumatic near-foreclosure experience from 25+ years ago, letting it drive current financial decisions despite drastically different circumstances",
+      "evidence": "\"I almost lost a house... And I know that that creates a lot of my fear.\" and \"I know that it shouldn't. I know that that is something that happened in a different situation with a different person.\""
+    },
+    {
+      "bias": "Present bias / Loss aversion",
+      "manifestation": "Prioritizing the immediate emotional relief of mortgage payoff over the long-term mathematical benefit of investing ($800K+ opportunity cost)",
+      "evidence": "\"I hate it. I just want to get rid of it... the fear of not being able to afford a mortgage just terrifies me, which is actually really ridiculous because we have a second home that's completely paid off.\""
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Maintaining separate finances for 8 years because 'that's how we started' rather than evaluating if it still serves them",
+      "evidence": "\"From my perspective, I think it was just something we were both used to.\""
+    },
+    {
+      "bias": "Availability heuristic",
+      "manifestation": "Rachel's vivid memory of her financial advisor's deception makes her hyper-vigilant about fees while potentially blind to other financial inefficiencies",
+      "evidence": "\"It made me mad too because I always thought that I would be able to recognize somebody that didn't have my best interest in mind.\""
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Brian assuming everything will work out financially without running the numbers or having concrete plans",
+      "evidence": "\"Every time I've tried to talk to him about it since, he's been like, oh, we're fine. Everything's fine.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Paralysis and breathlessness around financial uncertainty",
+      "description": "Rachel experiences physical anxiety symptoms when confronted with financial unknowns, particularly around retirement planning",
+      "trigger": "Brian mentioning he wants to retire early without Rachel having visibility into their combined financial picture"
+    },
+    {
+      "dynamic": "Pride-based conflict avoidance",
+      "description": "Brian's 'old Italian pride' about being the bill-payer creates barriers to honest financial conversations",
+      "trigger": "Rachel offering to help with bills or questioning financial stability"
+    },
+    {
+      "dynamic": "Protective minimization",
+      "description": "Brian downplays financial stress to protect Rachel from worry, creating an information asymmetry that ultimately increases her anxiety",
+      "trigger": "Any indication that Rachel might worry about their financial situation"
+    },
+    {
+      "dynamic": "Shame and self-blame after financial exploitation",
+      "description": "Rachel feels angry, confused, and taken advantage of after realizing her financial advisor cost her money over 12 years",
+      "trigger": "Reviewing old financial statements and discovering the truth about her investments"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Lost money with a predatory financial advisor over 12 years, ending with less than she contributed ($60K became $56K)",
+      "root_cause": "Trusting authority figures, not understanding fee structures, looking at 'plus signs' on statements without calculating actual returns",
+      "evidence": "\"I had a $60,000 contribution had decreased to 56,000 and some dollars. I not only lost any money that I would've gained in that account, I actually lost part of my full contribution.\""
+    },
+    {
+      "misstep": "Reducing retirement contributions from 20% to 10% to prepay a 2.25% mortgage",
+      "root_cause": "Emotional need to eliminate debt overriding mathematical optimization",
+      "evidence": "\"I used to contribute 20% until we made the decision to blitz the mortgage the way we did.\""
+    },
+    {
+      "misstep": "Brian's fixed costs at 79% of his income, causing chronic financial stress",
+      "root_cause": "Combination of paying for adult children's expenses ($1,220/month), extra mortgage payments, and generous gift spending without visibility into the cumulative impact",
+      "evidence": "\"It was literally a smack in the face when we were doing the CSP, to see that number.\""
+    },
+    {
+      "misstep": "Adult daughter expecting remaining college fund because she finished early",
+      "root_cause": "Unclear expectations and boundaries around financial support, generational pattern of financial enabling",
+      "evidence": "\"Well, you planned for four years. I only went two. So where's the rest?\""
+    }
+  ],
+  "money_scripts": [
+    "You work and save until retirement, then you wait (and keep working)",
+    "Debt is dangerous and must be eliminated as quickly as possible",
+    "The man should be the primary bill-payer and provider",
+    "If you take a vacation when money is tight, you don't deserve help",
+    "Keeping money separate protects you from a partner's financial problems",
+    "Having a paid-off house equals financial security",
+    "Good parents continue supporting adult children indefinitely",
+    "Worrying about money is the responsible thing to do",
+    "You can't trust financial professionals with your money"
+  ],
+  "relationship_dynamics": [
+    "Protective secrecy - Brian hides financial stress to shield Rachel from worry",
+    "Separate financial lives despite marriage - no joint accounts, no shared visibility",
+    "Different risk tolerances creating tension - Rachel wants security through debt elimination, Brian more comfortable with leverage",
+    "Generational financial patterns - Brian's father supported him, Brian supports daughters, pattern continues",
+    "Gender role expectations around bill-paying causing Brian's 'pride' issues",
+    "Rachel entered marriage with financial skepticism due to Brian's ex-wife's money problems",
+    "Love expressed through financial protection rather than transparency"
+  ],
+  "breakthroughs_or_insights": [
+    "Rachel realizing her near-foreclosure trauma was about the relationship, not the finances: \"that experience had a lot more to do with the relationship that I was in at the time versus the financial position we were in\"",
+    "Brian acknowledging the $800K opportunity cost of mortgage prepayment: \"What we would potentially be giving up to do that is wow. It's just sobering.\"",
+    "Rachel discovering they make $100K more than she thought ($270K vs $175K estimated)",
+    "Brian admitting his pride gets in the way of financial conversations",
+    "Both realizing that talking about money 'is not nearly as hard as we thought it was'",
+    "Rachel seeing her Vanguard account grow from $60K to $230K with zero effort after leaving her advisor",
+    "Recognition that the numbers on the page are 'totally uncorrelated' with how Rachel feels about money"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple has no visibility into combined household finances despite 8 years of marriage",
+      "product_implication": "Household financial dashboard that shows combined net worth, income, and spending while respecting individual account ownership; 'partner view' feature with permission controls"
+    },
+    {
+      "signal": "User didn't look at investment accounts for years due to past trauma",
+      "product_implication": "Gentle, non-judgmental account check-in prompts; celebration of growth milestones; 'good news only' notification mode for anxious users"
+    },
+    {
+      "signal": "Couple didn't know their combined income was $270K (thought it was $175K)",
+      "product_implication": "Annual household income summary with year-over-year comparison; 'do you know your household makes $X?' awareness prompts"
+    },
+    {
+      "signal": "Brian's fixed costs at 79% without realizing it until forced to calculate",
+      "product_implication": "Automatic fixed cost percentage calculator with alerts when exceeding healthy thresholds (50-60%); breakdown by household member for separate-finance couples"
+    },
+    {
+      "signal": "Rachel was fooled by 'plus signs' on statements without understanding actual returns",
+      "product_implication": "Clear percentage returns displayed prominently; comparison to benchmark indices; 'your $60K would be worth $X in a simple index fund' counterfactual display"
+    },
+    {
+      "signal": "No visibility into total fees paid to financial advisor",
+      "product_implication": "Fee transparency tool showing all fees paid (AUM, load fees, expense ratios) in dollar terms annually; 'you paid $X in fees this year' summary"
+    },
+    {
+      "signal": "Open-ended financial support to adult children without tracking total cost",
+      "product_implication": "Family support tracking feature showing cumulative support given, with optional end-date planning and tapering schedules"
+    },
+    {
+      "signal": "Opportunity cost of mortgage prepayment vs investing not understood",
+      "product_implication": "Scenario comparison tool: 'prepay mortgage vs invest' calculator showing projected outcomes over 10-20 years based on actual interest rates"
+    },
+    {
+      "signal": "Brian has $150K in baseball cards as an untracked asset",
+      "product_implication": "Collectibles and alternative asset tracking; liquidation planning tools showing optimal selling timelines"
+    },
+    {
+      "signal": "Couple needed external intervention (podcast) to have productive money conversations",
+      "product_implication": "Guided couple money conversations with prompts and structure; 'money date' feature with suggested topics and exercises"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_142_We_have_a_23M_net_worthbut_we_cut_coupons.txt",
+    "input_tokens": 23024,
+    "output_tokens": 3102,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

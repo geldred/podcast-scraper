@@ -1,0 +1,214 @@
+{
+  "episode_title": "I don't trust him with spending: Do we have a future?",
+  "people": {
+    "names": [
+      "Alisa",
+      "Jesse",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, 10 years together, no children, living in Portland. Alisa is 38, Jesse is 42. Both are independent fitness trainers earning roughly $62,000 each (~$125k combined). Alisa carries anxiety about their financial future, influenced heavily by family shame and comparison. Jesse has a laissez-faire attitude toward money inherited from his upbringing. Combined net worth is -$44,000 with $96k in debt."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Micromanaging partner's spending as anxiety management",
+      "description": "Alisa monitors and controls Jesse's small purchases (restaurant orders, coffee) despite the money being from his separate account, using it as a proxy for feeling financially secure",
+      "evidence": "\"I was like, Jesse, that's ridiculous. I was like, that's so expensive for what you're going to get. You could get this same thing, and it's basically the same meal, and it's 17.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial avoidance through 'easy come, easy go' mindset",
+      "description": "Jesse rationalizes minimal saving and investing by adopting his father's philosophy that money is meant to be spent, not accumulated",
+      "evidence": "\"You can't take it with you. Money is meant to be spent, and you're going to die anyways, so might as well spend it on stuff or spending it on things that you love.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Stonewalling during money conversations",
+      "description": "Jesse shuts down and withdraws when money discussions become uncomfortable, preventing productive dialogue",
+      "evidence": "\"Alisa has mentioned in this conversation, and to me many times, that I tend to shut down or stonewall when we have money conversations, and it's because it's unpleasant.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Hiding financial behaviors from family",
+      "description": "The couple has developed elaborate systems to conceal spending and travel from Alisa's parents to avoid shame and judgment",
+      "evidence": "\"Even Instagram or Facebook. You have to block your sister and anybody because you don't want them to see your stories, because if we post anything, they'll see your stories, and they'll know that you're in Hawaii\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-sabotage through pessimistic relationship framing",
+      "description": "Jesse has mentally checked out of financial improvement because he believes the relationship may end, creating a self-fulfilling prophecy",
+      "evidence": "\"What it's done to me is it's made me not try financially for myself to do better at my own business... to really not invest any more of my money, energy, and time here. Because I don't see a future with Alisa and I.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Separate finances as emotional protection",
+      "description": "Despite 10 years of marriage, they maintain completely separate finances, allowing each to avoid full accountability while enabling judgment of the other",
+      "evidence": "\"Are your finances combined? No.\"",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Alisa has anchored on $30,000 as the threshold for financial success and parental approval, which appeared repeatedly (sister's savings, investments needed)",
+      "evidence": "\"She's got over $30,000 that she's just saved up... And I've heard my dad say, I'm really proud of that girl.\""
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Jesse prioritizes immediate enjoyment over long-term financial security, viewing savings as money 'locked away' rather than future freedom",
+      "evidence": "\"To save money means that you're saving for something to spend it on. You're saving up for a shiny something, in that way. If you can pay your bills, you're doing all right.\""
+    },
+    {
+      "bias": "Scarcity mindset",
+      "manifestation": "Alisa experiences constant anxiety about money 'going away' or not being enough, even when actual numbers don't support catastrophic thinking",
+      "evidence": "\"I guess I would add that I get scared it's going to go away. There's not going to be enough.\""
+    },
+    {
+      "bias": "Hyperbolic discounting",
+      "manifestation": "The timeshare purchase prioritized immediate vacation fantasy over the 17.9% interest rate compounding over years",
+      "evidence": "\"I think I got emotionally sucked in, and then I was like, oh, we should do it.\""
+    },
+    {
+      "bias": "Mental accounting",
+      "manifestation": "Alisa treats Jesse's money as requiring her oversight while keeping her own finances separate, creating inconsistent rules for the same household",
+      "evidence": "\"So what it is for me is knowing how much debt Jesse has... When I see that extra money being spent on things unnecessarily... it makes me angry.\""
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Alisa considers raising her rates by only $5 (6%) despite completing an $11,000 certification, defaulting to minimal change",
+      "evidence": "\"I was thinking of 90. I don't know if that's high enough.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around financial inadequacy",
+      "description": "Alisa internalizes her mother's disapproval as evidence of personal failure, which intensifies her monitoring of Jesse and creates constant anxiety",
+      "trigger": "Any communication from parents about money, comparing herself to siblings, seeing Jesse spend on 'non-essentials'"
+    },
+    {
+      "dynamic": "Control as anxiety regulation",
+      "description": "When Alisa feels financially unsafe, she attempts to control Jesse's spending choices, which provides temporary relief but damages the relationship",
+      "trigger": "Any discretionary spending by Jesse, seeing debt balances, thinking about future"
+    },
+    {
+      "dynamic": "Withdrawal as self-protection",
+      "description": "Jesse retreats emotionally when money conversations feel critical, reinforcing Alisa's sense that she's alone in caring about their finances",
+      "trigger": "Alisa expressing worry, criticism of spending, pressure to earn more"
+    },
+    {
+      "dynamic": "Hopelessness leading to self-sabotage",
+      "description": "Jesse's belief that he's not 'good enough on paper' leads him to disinvest from both the relationship and financial improvement",
+      "trigger": "Alisa's persistent anxiety and monitoring, comparing himself to what Alisa 'deserves'"
+    },
+    {
+      "dynamic": "Childhood financial trauma re-activation",
+      "description": "Alisa's experience of her father's layoffs and family stress gets triggered by current financial uncertainty, amplifying fear beyond what current circumstances warrant",
+      "trigger": "Variable income as contractors, lack of savings buffer, any financial setback"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Purchasing a timeshare at 17.9% interest before marriage",
+      "root_cause": "Emotional selling tactics combined with lack of financial literacy about interest rates; desire to feel 'fancy' overcame rational analysis",
+      "evidence": "\"Five hours later, we were talking to buying a timeshare. They came up with this biannual plan for us to make it more affordable.\""
+    },
+    {
+      "misstep": "Maintaining separate finances for 10 years of marriage",
+      "root_cause": "Avoiding vulnerability and difficult conversations; allows each person to maintain judgment of the other without shared accountability",
+      "evidence": "\"Are your finances combined? No.\""
+    },
+    {
+      "misstep": "Investing $11,000 in certification with no clear ROI plan",
+      "root_cause": "Prioritizing personal development and hope over business strategy; unclear connection between investment and income increase",
+      "evidence": "\"It was a lot of really good personal development work that I got out of it... I was thinking of [raising rates to] 90.\""
+    },
+    {
+      "misstep": "Not knowing combined household income ($125k annually)",
+      "root_cause": "Only viewing money through monthly lens; lack of financial communication and joint planning",
+      "evidence": "\"Did you know that the two of you make $124,000 a year? No.\""
+    },
+    {
+      "misstep": "Fixed costs at 72% of income (should be 50-60%)",
+      "root_cause": "No shared vision or budget creating constraints; expenses grew without intentional planning",
+      "evidence": "\"72%... It's too high.\""
+    }
+  ],
+  "money_scripts": [
+    "Money is scarce and can disappear at any time",
+    "You can't take it with you - money is meant to be spent",
+    "If you can pay your bills, you're doing all right",
+    "Saving money means locking it away forever",
+    "My worth as a person is measured by my net worth",
+    "Parents' approval requires hitting specific financial milestones ($30k)",
+    "I don't deserve nice things if I have debt",
+    "Playing small is safer than risking failure",
+    "My partner's financial choices reflect on me",
+    "Financial stability requires controlling others' spending"
+  ],
+  "relationship_dynamics": [
+    "Pursuer-withdrawer pattern: Alisa pushes for financial action, Jesse shuts down",
+    "Asymmetric financial transparency: Alisa monitors Jesse's finances while keeping hers separate",
+    "Parental triangulation: Alisa's parents' opinions heavily influence the couple's financial stress",
+    "Compensatory criticism: Alisa criticizes Jesse's small purchases while having her own debt",
+    "Unilateral decision-making: Alisa applied for the podcast without telling Jesse",
+    "Shared deception: Both participate in hiding lifestyle from family, creating complicity",
+    "Conditional commitment: Jesse questions whether relationship should continue based on financial compatibility"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognizing that $125k annual income provides more options than monthly thinking allows",
+    "Jesse acknowledging he 'plays small' and finds safety in limited expectations",
+    "Alisa realizing her control attempts don't actually create safety",
+    "Both independently wanting weekly money meetings but never having voiced it",
+    "Understanding that lack of shared vision is driving lack of saving/investing",
+    "Alisa recognizing the unconscious anchor of '$30,000 = parental approval'",
+    "Jesse connecting his financial passivity to relationship hopelessness",
+    "Post-call: Alisa uncovering deeper childhood money traumas (drained college fund, parents' debt shame)"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple doesn't know their combined annual income despite earning similar amounts",
+      "product_implication": "Household income dashboard that automatically aggregates accounts and shows annual, not just monthly, view"
+    },
+    {
+      "signal": "No shared financial vision or goals despite 10-year marriage",
+      "product_implication": "Guided goal-setting feature for couples that facilitates vision conversations and tracks progress together"
+    },
+    {
+      "signal": "Fixed costs too high (72%) but no visibility into what's driving it",
+      "product_implication": "Automated expense categorization with percentage breakdowns and alerts when fixed costs exceed healthy thresholds"
+    },
+    {
+      "signal": "Money conversations are avoided because they're always negative",
+      "product_implication": "Positive money milestone celebrations and 'wins' notifications to reframe money conversations"
+    },
+    {
+      "signal": "Micromanaging partner's small purchases creates relationship friction",
+      "product_implication": "Personal spending allowances with privacy - each partner sees their 'guilt-free' spending without needing approval"
+    },
+    {
+      "signal": "No regular cadence for money check-ins",
+      "product_implication": "Scheduled money date reminders with pre-populated talking points and shared agenda"
+    },
+    {
+      "signal": "Debt payoff feels abstract and overwhelming",
+      "product_implication": "Debt payoff visualizer showing specific payoff dates and interest saved with different payment scenarios"
+    },
+    {
+      "signal": "Professional certification investment with no ROI tracking",
+      "product_implication": "Career investment tracker that connects education/certification costs to income changes over time"
+    },
+    {
+      "signal": "Anxiety about 'not having enough' without knowing what 'enough' is",
+      "product_implication": "Personalized 'enough number' calculator based on lifestyle goals with progress tracking"
+    },
+    {
+      "signal": "Variable contractor income creates uncertainty",
+      "product_implication": "Income smoothing feature that shows average monthly income over time and projects cash flow for variable earners"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_130_I_dont_trust_him_with_spending_Do_we_have_a_future.txt",
+    "input_tokens": 20669,
+    "output_tokens": 3258,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

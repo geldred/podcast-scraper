@@ -1,0 +1,189 @@
+{
+  "episode_title": "It could cost us 50k to have a baby. Can we afford it?",
+  "people": {
+    "names": [
+      "Kait",
+      "Em",
+      "Ramit Sethi"
+    ],
+    "context": "Married same-sex couple, Kait is 36 and Em is 35, living in Boston. Em is a VP at a tech company earning ~$338k annually, Kait runs a small business that's not yet profitable. Combined net worth of $671k. Currently pursuing IVF to start a family, dealing with HELOC debt and prior wedding credit card debt."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through shutdown",
+      "description": "Em disengages and shuts down when confronted with financial details she doesn't understand or feels unprepared for, rather than engaging or asking questions",
+      "evidence": "I guess I don't care about it because I feel unprepared, and then I shut down.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Hypervigilant financial monitoring",
+      "description": "Kait obsessively checks accounts and transactions daily, creating anxiety rather than reducing it",
+      "evidence": "I put so much importance, and I want so badly for money not to cause anxiety that I actually make it cause more anxiety.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Indirect communication about money desires",
+      "description": "Em uses hypothetical or tangential questions to gauge spending possibilities rather than asking directly",
+      "evidence": "I said something like, hey, if I were to buy you like a diamond ring someday, how would I do that?",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Conversation abandonment without resolution",
+      "description": "Money conversations get started but don't reach conclusions, leaving decisions unmade",
+      "evidence": "I don't know. We didn't close the loop on that trip.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Spontaneity suppression through financial lens filtering",
+      "description": "Kait automatically evaluates every experience suggestion through a financial cost-benefit analysis, blocking enjoyment",
+      "evidence": "I see things through a financial lens first. I would love not to do that. I would love to go to my sister. I'd love to go out to dinner when she asks me to.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Value contribution through role substitution",
+      "description": "Kait compensates for not earning income by taking on the financial strategist role as a way to add value",
+      "evidence": "I also think that because I'm not bringing in income, it feels like I can add value in that way.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Em assumed the HELOC terms would remain unchanged forever, leading to shock when interest rates changed",
+      "evidence": "I just assume that when I opened the HELOC, what was true that day would just stay true throughout its entirety."
+    },
+    {
+      "bias": "Social comparison bias",
+      "manifestation": "Em evaluates their $671k net worth as 'bad' by comparing to older siblings rather than age-appropriate benchmarks",
+      "evidence": "It's that compare mentality... You're comparing yourself to your 25-year-older siblings."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Em anchored to a 2% interest rate assumption for the HELOC when it was actually 17-18%",
+      "evidence": "Do you know how much the interest rate is on our HELOC loan? I don't know, probably 2%. It's more like 17 or 18%."
+    },
+    {
+      "bias": "Present bias / temporal discounting",
+      "manifestation": "Em focuses on immediate spending enjoyment while avoiding engagement with longer-term financial planning",
+      "evidence": "When does money feel fun to you? When I'm spending it."
+    },
+    {
+      "bias": "Scarcity mindset despite abundance",
+      "manifestation": "Despite $671k net worth and $338k income, Kait experiences guilt over $80-250 dinner purchases",
+      "evidence": "Should we be doing that? I feel guilty."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Guilt spiral around discretionary spending",
+      "description": "Kait experiences automatic guilt when considering spending on enjoyment, even when financially able",
+      "trigger": "Spontaneous suggestions for dinners, trips, or experiences from Em"
+    },
+    {
+      "dynamic": "Deflation and withdrawal in response to financial filtering",
+      "description": "Em feels deflated when excitement about experiences gets immediately translated into financial concerns",
+      "trigger": "When Kait responds to fun suggestions with cost/budget analysis"
+    },
+    {
+      "dynamic": "Feeling alone and burdened",
+      "description": "Kait feels like she's rowing alone in managing finances while Em remains disengaged",
+      "trigger": "Em's shutdown responses and delegation of financial responsibility"
+    },
+    {
+      "dynamic": "Heaviness and overwhelm around financial tasks",
+      "description": "Em experiences financial tasks as heavy burdens requiring too much time and energy",
+      "trigger": "Being asked to find account information, understand interest rates, or participate in financial planning"
+    },
+    {
+      "dynamic": "Pendulum swing avoidance",
+      "description": "Em has overcorrected from pushing Kait into spending to now avoiding suggestions entirely",
+      "trigger": "Awareness that previous coaxing behavior felt 'icky'"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Put $50,000 wedding expenses on credit cards",
+      "root_cause": "Desire for experience without having savings to cover it; belief that they could handle it later",
+      "evidence": "I think we put about $50,000 on credit cards. For our wedding."
+    },
+    {
+      "misstep": "Took HELOC based on realtor/broker advice without understanding variable rates",
+      "root_cause": "Trusted parties with conflicting incentives; didn't investigate terms independently; assumed static conditions",
+      "evidence": "They were like, tack it on to your mortgage, and then you just make one payment a month."
+    },
+    {
+      "misstep": "Em remained completely disengaged from account details and interest rates",
+      "root_cause": "Delegation of responsibility combined with avoidance of 'heavy' financial topics",
+      "evidence": "There were loans that we had... the money was going into her bank account and not doing much after that."
+    }
+  ],
+  "money_scripts": [
+    "Money conversations should only happen when things are good and we're making money",
+    "If I don't understand something about money, I should shut down rather than engage",
+    "I will always be upper middle class",
+    "Spending money on experiences is only acceptable after all financial obligations are perfectly managed",
+    "If I'm not earning income, I must add value in other ways to justify myself",
+    "Financial planning is heavy, time-consuming work",
+    "Women don't need to understand investing - someone else will handle it",
+    "As long as checking account has money, everything is fine",
+    "Saving more is always better than spending"
+  ],
+  "relationship_dynamics": [
+    "Higher earner delegates all financial management to lower-earning partner",
+    "One partner proposes fun/experiences, other partner filters through financial anxiety",
+    "Financial discussions start but don't reach resolution - pattern of avoidance",
+    "Strong communication skills in all areas except money",
+    "Pendulum swings in behavior - from pushing to complete avoidance",
+    "Role compensation - non-earner takes on strategic role to prove value",
+    "One partner feels alone in financial responsibility while other feels overwhelmed by it"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognition that their communication superpower doesn't extend to money conversations",
+    "Kait's awareness that her frantic energy around money actually creates more anxiety",
+    "Understanding that their $671k net worth and $338k income means small spending decisions are mathematically insignificant",
+    "Em realizing she needs to 'participate in her own rescue' rather than fully delegating",
+    "Shift from finding comfort in checking account to understanding portfolio as the true 'moat'",
+    "Recognition that feeling good about money is possible even with debt",
+    "Understanding that consistency in investing matters more than small spending optimizations"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "One partner completely disengaged from financial details and account access",
+      "product_implication": "Shared dashboard with simplified views for less-engaged partners; automatic notifications that don't require logging in"
+    },
+    {
+      "signal": "Money conversations start but don't reach resolution",
+      "product_implication": "Decision tracking feature that flags open financial discussions and prompts for resolution"
+    },
+    {
+      "signal": "Variable rate debt (HELOC) went unmonitored with rate increasing from assumed 2% to 17%",
+      "product_implication": "Proactive alerts when variable rate debt terms change; rate monitoring dashboard"
+    },
+    {
+      "signal": "Hypervigilant daily transaction checking creating anxiety",
+      "product_implication": "Configurable check-in frequency with 'quiet mode' options; weekly/monthly summaries instead of transaction-level notifications"
+    },
+    {
+      "signal": "Difficulty understanding if net worth and spending are 'good' relative to benchmarks",
+      "product_implication": "Peer comparison tools showing anonymous age/income cohort benchmarks"
+    },
+    {
+      "signal": "Long-term investment growth not emotionally connected to daily decisions",
+      "product_implication": "Future value projections tied to current spending decisions; 'what your portfolio will be' prominently displayed"
+    },
+    {
+      "signal": "Named savings goals worked well for IVF planning",
+      "product_implication": "Goal-based savings buckets with visual progress tracking and milestone celebrations"
+    },
+    {
+      "signal": "Guilt around discretionary spending despite having budget room",
+      "product_implication": "Guilt-free spending zone indicator showing when spending is within healthy ranges; permission-granting features"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_135_It_could_cost_us_50k_to_have_a_baby_Can_we_afford_it.txt",
+    "input_tokens": 20278,
+    "output_tokens": 2571,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

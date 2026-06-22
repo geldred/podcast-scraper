@@ -1,0 +1,190 @@
+{
+  "episode_title": "My wife is spending too much money",
+  "people": {
+    "names": [
+      "Natalia",
+      "Andres",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple with a 1-year-8-month-old son named Alejandro. Previously lived in Chile, now in Mexico. Combined household income approximately $300,000. Natalia works for an airline (income down 35%), Andres is the primary earner. Both originally from South America - Natalia from Colombia, Andres has family connections to Australia and Colombia."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Reactive money conversations only during conflict",
+      "description": "The couple only discusses finances in heated moments rather than proactively planning together",
+      "evidence": "Not in this way, I have to be honest, because we always talk about it when we're in the heat of the moment, and that's not a good conversation to rely on.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-labeling as justification for behavior",
+      "description": "Both partners use labels (emotional/rational, spender/worrier) that excuse their behaviors and create fixed roles",
+      "evidence": "So, he's more rational, I'm more emotional.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Data bombardment as persuasion strategy",
+      "description": "Andres repeatedly tries to convince Natalia through spreadsheets and numbers, which consistently fails",
+      "evidence": "I've tried different hammers on the same nail, and I wasn't getting through... I tried this version of Google spreadsheet, then you tried Microsoft Excel, and then some investment chart. Nothing has worked.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Emotional spending bypasses budget consideration",
+      "description": "Natalia makes purchases framed as family/emotional needs without consulting their financial plan",
+      "evidence": "I don't care about the numbers if I want to visit my family or if it's Andres's mother's 65 birthday. So, I know that we have the money, it's probably $500 that I know that we have, and it's priceless to visit our own family.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Vulnerability to fear-based sales tactics",
+      "description": "Natalia, who typically avoids financial planning, becomes urgently committed when fear is triggered by external sales pitches",
+      "evidence": "For most of the time, you don't want to look at any of the numbers. But suddenly, you're worried about what could go wrong, because of a random lady trying to sell you insurance. And here you are like, we got to do this particular thing.",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Competence avoidance in unfamiliar domains",
+      "description": "Natalia avoids engaging with finances because she dislikes being bad at things, creating a self-reinforcing knowledge gap",
+      "evidence": "Because I'm so bad to upset when I'm not good at something.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias",
+      "manifestation": "Natalia prioritizes immediate family experiences over future financial security, consistently choosing present gratification",
+      "evidence": "I don't care about the numbers if I want to visit my family... it's priceless to visit our own family and have some time together."
+    },
+    {
+      "bias": "Loss aversion (asymmetric)",
+      "manifestation": "Andres has extreme fear of losing financial security based on past deprivation; Natalia has extreme fear of losing life experiences",
+      "evidence": "It's that feeling of, I don't have enough to just pay for lunch. I had a business like 10 years ago where I made enough money just to pay my basic expenses... it's a feeling that I really don't want to have again."
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Natalia believes they will always figure things out regardless of circumstances, even after experiencing near job loss during pandemic",
+      "evidence": "If I'm not selling tickets, I will sell shoes, but I'm so good at that that I know that I can provide... I know that it doesn't matter if we lose our job, we'll sort it out."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Andres anchors financial security to his past experience of poverty rather than their current $300K income reality",
+      "evidence": "I understand that fear, but you have a household income of around $300,000."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite recognizing the problem, Natalia maintains her spending patterns and avoidance because change feels uncomfortable",
+      "evidence": "I don't know. Right now, that's the first thing that I thought, it's because of ego. That's what I thought."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around financial incompetence",
+      "description": "Natalia feels embarrassed about not understanding finances at her partner's level, which causes her to avoid the topic entirely rather than learn",
+      "trigger": "When Andres presents data or when she's confronted with the knowledge gap between them"
+    },
+    {
+      "dynamic": "Frustration-resentment cycle",
+      "description": "Andres builds internal resentment because he knows Natalia is capable (she got him a job across 3 countries) but won't apply that resolve to finances",
+      "trigger": "When Natalia dismisses or avoids financial conversations despite demonstrating competence in other areas"
+    },
+    {
+      "dynamic": "Defensive withdrawal from negative framing",
+      "description": "Natalia shuts down when money conversations focus on worst-case scenarios, interpreting them as attacks on her values",
+      "trigger": "When Andres frames discussions around scarcity, restrictions, or potential negative outcomes"
+    },
+    {
+      "dynamic": "Fear-based paralysis vs. action",
+      "description": "Both partners operate from fear but manifest it differently - Andres over-plans, Natalia avoids planning entirely",
+      "trigger": "Any conversation about financial future or security"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Lost $100,000 investment in family restaurant during pandemic",
+      "root_cause": "Concentration risk in illiquid family business investment, possibly driven by emotional/family obligations over sound investment principles",
+      "evidence": "I did an investment on a family business two years or three years ago. It was 100,000-dollar investment, and unfortunately, we lost it in the pandemic. It was a restaurant that had to close."
+    },
+    {
+      "misstep": "Only 1-5% savings rate on $300,000 household income",
+      "root_cause": "Lack of shared financial vision and proactive planning; lifestyle spending absorbs income without intentional allocation",
+      "evidence": "When I realized that we earn $300,000 and we just saved less than around 1%, 2%, 5%, which is nothing, I got nervous about it."
+    },
+    {
+      "misstep": "Only 1.5-2 months of emergency savings despite high income",
+      "root_cause": "Reactive rather than proactive financial management; no systematic savings automation",
+      "evidence": "I can cover expenses for, right now, two months or a-month-and-a-half, but after that, I'm screwed, and that's what concerns me."
+    },
+    {
+      "misstep": "Near-purchase of likely scam insurance product",
+      "root_cause": "Fear-based decision making triggered by external sales pitch exploiting parental anxiety",
+      "evidence": "I talked to a lady that she has this insurance thing... There is an industry specific to cater to those fears, and that's what they're doing. They're selling to the fear of loss."
+    }
+  ],
+  "money_scripts": [
+    "If you're a good person, money will work out",
+    "We'll always figure it out somehow",
+    "Experiences with family are priceless and shouldn't be subject to budget constraints",
+    "The person who earns more has more say in financial decisions",
+    "Being emotional about money is a character flaw",
+    "Being rational about money means focusing on worst-case scenarios",
+    "Not having enough money means personal failure",
+    "Planning for the worst is pessimistic and uncomfortable",
+    "Credit cards are not real money that needs to be paid back",
+    "Men should provide financial security for the family"
+  ],
+  "relationship_dynamics": [
+    "Polarized roles: spender vs. worrier that reinforce each other",
+    "One partner (Andres) holds financial knowledge power, creating imbalance",
+    "Unresolved conflicts get shelved rather than resolved, accumulating tension",
+    "Different communication styles: data vs. emotion create missed connections",
+    "Income disparity creates power imbalance and guilt/resentment dynamics",
+    "Cultural differences in family obligation expectations create spending friction",
+    "Positive qualities that attracted them (her optimism, his stability) become sources of conflict"
+  ],
+  "breakthroughs_or_insights": [
+    "Realizing they both approach money from fear, just manifesting differently",
+    "Natalia connecting her motherhood learning journey to potential finance learning",
+    "Andres recognizing his scarcity-based communication approach doesn't work",
+    "Understanding that Natalia's avoidance stems from ego/competence fears, not inability",
+    "Recognizing the need to approach money conversations from joy and possibility rather than restriction",
+    "Natalia making her first 'no' decision on a trip, demonstrating she can engage when properly motivated",
+    "Andres articulating for the first time (not in conflict) his deep fear about providing"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple only discusses money during conflict, not proactively",
+      "product_implication": "Scheduled 'money date' feature with guided positive conversation starters and celebration of wins"
+    },
+    {
+      "signal": "No visibility into true savings rate relative to income",
+      "product_implication": "Dashboard showing savings rate as percentage of income with benchmarks and trend over time"
+    },
+    {
+      "signal": "Trip spending exceeds initial estimates due to ancillary costs",
+      "product_implication": "Trip budget planner that includes categories for meals, shopping, activities beyond just flights/hotels"
+    },
+    {
+      "signal": "Fear-based purchases triggered by external sales pitches",
+      "product_implication": "Cooling-off period feature for large purchases with prompts to discuss with partner first"
+    },
+    {
+      "signal": "Emergency fund inadequate despite high income",
+      "product_implication": "Automated emergency fund builder with progress visualization toward 6-month goal"
+    },
+    {
+      "signal": "One partner avoids finances due to knowledge gap",
+      "product_implication": "Progressive financial literacy content tailored to user's comfort level, with partner discussion guides"
+    },
+    {
+      "signal": "Different spending values (experiences vs. security) not reconciled",
+      "product_implication": "Shared goal-setting feature that allocates to both security goals AND experience goals simultaneously"
+    },
+    {
+      "signal": "Credit card spending feels disconnected from budget reality",
+      "product_implication": "Real-time credit card spending alerts that show remaining monthly budget in specific categories"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_8_My_wife_is_spending_too_much_money.txt",
+    "input_tokens": 10877,
+    "output_tokens": 2843,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

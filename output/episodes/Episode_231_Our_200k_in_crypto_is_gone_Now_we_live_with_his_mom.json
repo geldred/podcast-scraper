@@ -1,0 +1,215 @@
+{
+  "episode_title": "Our $200k in Crypto is Gone. Now We Live with His Mom",
+  "people": {
+    "names": [
+      "Angela",
+      "David",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple in early 30s (Angela 31, David 34) with a 5-year-old daughter, living rent-free in David's mom's 2-bedroom house for 9 months. Combined income ~$118k/year. David works in car sales, Angela is a birth doula earning ~$36k. They have $4k in savings, ~$35k car debt, and blew through $200k in crypto. David's mom is now $90k in credit card debt partly from supporting them."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Improvisation as default financial strategy",
+      "description": "Making major life and financial decisions without concrete plans, budgets, or timelines - treating wishes as plans",
+      "evidence": "We're improvising everything. We don't know anything. We're just improvising.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-deception about spending habits",
+      "description": "Dramatically underestimating actual spending when asked, particularly around eating out",
+      "evidence": "David initially said they eat out 'once a week' together, but when pressed, it was actually 11 times per week total (5x David at work, 4x Angela, 1x together, 1x daughter)",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Treating investments as income",
+      "description": "Withdrawing from investment accounts to cover living expenses rather than earning active income",
+      "evidence": "I went through $200,000 of cryptocurrency, and I treated it as income instead of going out and finding a job because my head was in the clouds.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Get-rich-quick approach to debt",
+      "description": "Seeking shortcuts to eliminate debt rather than creating a payoff plan - bankruptcy, debt consolidation, settlement",
+      "evidence": "We'll just file for bankruptcy. That was the plan... It wasn't just bankruptcy that we were considering. It was debt consolidation. It was debt settlement.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Compulsive course/retreat consumption",
+      "description": "Repeatedly purchasing educational courses, conferences, and retreats without applying the learning or seeing financial return",
+      "evidence": "I'm only going to do this one, and then there's always going to be another one that's going to come up that's going to feel like it's the one that I want to take... I think it's like 15,000... I have gotten new skills, but I'm not actually using them.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Unilateral financial decisions",
+      "description": "One partner making spending decisions without joint agreement or consideration of shared financial reality",
+      "evidence": "We didn't get to an agreement. I just said I was going to do it.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Avoidance of financial tracking",
+      "description": "Starting tracking with good intentions but abandoning it, leading to complete lack of awareness of actual spending",
+      "evidence": "So I start the month with the intention of tracking it, but I just forget and don't do it.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Optimism bias",
+      "manifestation": "David consistently overestimates income potential and underestimates expenses - thought they were making $150k when it was $118k",
+      "evidence": "In David's head, it was around 150... David thought that you were making 150 together. Turns out it's 118."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing immediate comfort (eating out, courses, avoiding difficult conversations) over long-term financial security",
+      "evidence": "Time. I'm exhausted when I get home from work, emotionally, mentally... I just want to come home and I just want to decompress."
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Angela seeking reasons why she can't increase income rather than solutions, filtering information to support limiting beliefs",
+      "evidence": "I don't know other doulas that have kids that are little and that are making that income... I can't see it."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Anchoring housing expectations to aspirational amounts ($2,500 for 3-bedroom) rather than what they can actually afford",
+      "evidence": "We've actually revisited the idea of renting in Colorado... it's most likely 2,500, is what the average is going to be."
+    },
+    {
+      "bias": "Sunk cost fallacy (inverted)",
+      "manifestation": "Continuing to invest in crypto despite massive losses, believing it will compound and recover",
+      "evidence": "To compound that money, I guess, is my thought. I see the vision behind it."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Asymmetric stress perception",
+      "description": "Angela experiences maximum stress (10/10) while David reports minimal stress (2-3/10) about the same living situation",
+      "trigger": "Living in cramped quarters with mother-in-law, lack of personal space and autonomy"
+    },
+    {
+      "dynamic": "Shame spiral around financial failure",
+      "description": "Deep emotional pain when confronting the gap between aspirations and reality, particularly around providing for daughter",
+      "trigger": "Thinking about potentially not affording daughter's private school - 'It feels like the biggest failure to me. It stresses me out. It gives me anxiety.'"
+    },
+    {
+      "dynamic": "Defensive self-soothing through reassurance",
+      "description": "David masks actual financial stress by telling Angela everything is fine, mirroring what Angela's mother did",
+      "trigger": "When Angela expresses anxiety about finances"
+    },
+    {
+      "dynamic": "Fear of disappointment leading to inaction",
+      "description": "Angela avoids taking action because she fears failing and disappointing herself",
+      "trigger": "Being asked to commit to income-generating activities - 'I feel scared because I've allowed myself to be in this position for so long that I'm scared of maybe disappointing myself.'"
+    },
+    {
+      "dynamic": "Rescue dependency",
+      "description": "Relying on external figures (grandmother, mother-in-law) to bail them out of financial crises rather than solving problems themselves",
+      "trigger": "Financial emergencies or shortfalls"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Cashed out $200k in crypto over time to fund lifestyle without working",
+      "root_cause": "Dreamer mentality - believing investments would sustain them indefinitely without earned income",
+      "evidence": "I went through $200,000 of cryptocurrency, and I treated it as income instead of going out and finding a job because my head was in the clouds."
+    },
+    {
+      "misstep": "Paid six months rent upfront from investment withdrawals",
+      "root_cause": "No distinction between investment principal and income; treating windfall as permanent",
+      "evidence": "We paid six months of our rent upfront."
+    },
+    {
+      "misstep": "Spent $15,000 on courses/conferences without financial return",
+      "root_cause": "Using education as procrastination and avoidance of actual income-generating work",
+      "evidence": "I think it's like 15,000... I have gotten new skills, but I'm not actually using them."
+    },
+    {
+      "misstep": "Allowing mother-in-law to go $90k into debt supporting them",
+      "root_cause": "Passive acceptance of financial support without accountability or plan to repay",
+      "evidence": "For the entirety of last year, my mother was paying all of our expenses. She's supported us so much to the point where she's put herself in a financially difficult position."
+    },
+    {
+      "misstep": "Planning to declare bankruptcy to avoid $40k debt",
+      "root_cause": "Get-rich-quick mentality applied to debt - seeking shortcuts rather than payoff plans",
+      "evidence": "We'll just file for bankruptcy. That was the plan."
+    }
+  ],
+  "money_scripts": [
+    "Money is something stressful that you pretend is fine",
+    "Someone will always rescue us when things get bad",
+    "I don't deserve to spend on myself (but I'll do it anyway)",
+    "If I just learn one more thing, then I'll be successful",
+    "Numbers and budgets are not for people like me",
+    "A house equals success and security",
+    "Men should be the provider and grounder",
+    "Being exhausted is a valid reason not to earn more",
+    "The next investment/opportunity will fix everything",
+    "I'm not good enough to charge what I'm worth"
+  ],
+  "relationship_dynamics": [
+    "Parent-child dynamic: David as grounder/permission-giver, Angela asking for approval to spend",
+    "One partner avoids numbers entirely while the other claims to handle them (but doesn't actually track)",
+    "Encouragement met with resistance: David encourages Angela's earning potential, she lists reasons she can't",
+    "Circular arguments without resolution: debates about spending that never reach agreement",
+    "Stress absorption asymmetry: Angela absorbs all the stress, David compartmentalizes/avoids",
+    "Unilateral decision-making: Angela decides on purchases without true joint agreement",
+    "Intergenerational pattern repetition: Both recreating their parents' financial dynamics"
+  ],
+  "breakthroughs_or_insights": [
+    "Angela recognizing that courses/retreats are a form of self-sabotage and expensive procrastination",
+    "David catching himself in the lie about eating out frequency (1-2x vs 11x per week)",
+    "Both acknowledging 'Our vision isn't aligned to our actions' and 'There's no coherence between what we say we want and what we're actually doing'",
+    "Angela connecting her stress around daughter's schooling to being pulled out of school as a child",
+    "Agreement to rent a smaller apartment ($1,800 vs $2,500) - major flexibility shift",
+    "Angela deciding to cancel the $3,000 retreat she was planning",
+    "Both recognizing they've 'never created a plan' for anything financial",
+    "David seeing himself in the role of Angela's mother - masking stress and self-soothing"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Complete lack of spending awareness - massive gap between perceived and actual spending",
+      "product_implication": "Automatic spending categorization with reality-check alerts (e.g., 'You've eaten out 8 times this week - your estimate was 2')"
+    },
+    {
+      "signal": "Good intentions to track spending that quickly fail",
+      "product_implication": "Zero-effort passive tracking that doesn't require manual input; weekly auto-generated spending summaries"
+    },
+    {
+      "signal": "No shared financial visibility between partners",
+      "product_implication": "Couples dashboard showing both partners' spending in real-time with shared category budgets"
+    },
+    {
+      "signal": "Wishes treated as plans without concrete numbers or timelines",
+      "product_implication": "Goal-setting feature that requires specific amounts, dates, and auto-calculates required monthly savings"
+    },
+    {
+      "signal": "Housing affordability completely unknown before searching",
+      "product_implication": "Rent/mortgage affordability calculator integrated into goal planning that shows impact on overall budget"
+    },
+    {
+      "signal": "No emergency fund buffer awareness",
+      "product_implication": "Emergency fund tracker showing months of expenses covered with target recommendations"
+    },
+    {
+      "signal": "Recurring subscriptions adding up without awareness",
+      "product_implication": "Subscription audit tool that surfaces all recurring charges and calculates annual cost"
+    },
+    {
+      "signal": "Supporting family member financially with no visibility into impact",
+      "product_implication": "Family financial support tracking - shows total given over time and impact on own finances"
+    },
+    {
+      "signal": "Variable income (doula) makes planning difficult",
+      "product_implication": "Variable income smoothing tool that helps budget based on minimum expected income with surplus allocation rules"
+    },
+    {
+      "signal": "Guilt-free spending bucket undefined, leading to conflict",
+      "product_implication": "Individual and shared spending buckets with clear boundaries - each partner sees their available discretionary amount"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_231_Our_200k_in_crypto_is_gone_Now_we_live_with_his_mom.txt",
+    "input_tokens": 31487,
+    "output_tokens": 3148,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

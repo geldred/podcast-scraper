@@ -1,0 +1,182 @@
+{
+  "episode_title": "I make 10x my husband's income. Will we ever feel like equals?",
+  "people": {
+    "names": [
+      "Geena",
+      "James",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, 9 years together, no children, living in Brooklyn. Geena is 44, corporate attorney making ~$555k/year. James is 39, freelance musician making ~$60k/year. 10x income disparity. They keep finances completely separate despite marriage."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial caretaking as identity",
+      "description": "Geena assumes responsibility for all financial oversight, planning, and even tracking James's personal needs (sneakers, groceries, detergent) while simultaneously resenting it",
+      "evidence": "I'm kind of the mom. It's something I create and do. I have this tendency to not want him to take on any additional expenses. If I can see he needs sneakers or he needs something, I help him pay his studio rent.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Rescue-then-resent cycle",
+      "description": "Geena repeatedly steps in to solve James's financial problems (credit card debt, studio rent, fixed costs), then feels resentful about lack of partnership",
+      "evidence": "I recently helped him pay off a credit card because it had been for a long time, but I just want to feel like we're in it together and saving and investing together.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Avoidance of financial specifics",
+      "description": "James is unaware of basic household financial details like combined annual income, relying on vague approximations",
+      "evidence": "Not exactly. No. I feel like when we do taxes and we look at the gross and then we look at how the numbers boil down, it's always just a bit of a whirlwind, and it ends up being what it is.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Playing small as default mode",
+      "description": "James consistently underestimates his capability and sets excessively long timelines for improvement (5 years to 3x income)",
+      "evidence": "I would like to be earning about three times what I'm earning by the time I'm Geena's age, hopefully.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Secret spending surveillance",
+      "description": "James notices Geena's surprise trip planning through shared airline app but doesn't communicate about it directly",
+      "evidence": "I noticed on my American Airlines app that some flights had popped up. I know. And I'm not supposed to know that, but these flights have popped up and I can see that Geena's planning something big and crazy.",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "High-income spending without investment discipline",
+      "description": "Despite $615k combined income, investments are disproportionately low (14% of gross) while discretionary spending is 59%",
+      "evidence": "The last couple of months, I have not been hitting those numbers, the last two months, I would say because as I mentioned, I do not like to carry anything on my credit cards.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Projection bias",
+      "manifestation": "James assumes his clients share his scarcity mindset, preventing him from raising rates",
+      "evidence": "I think I have a scarcity mindset that's maybe extended to the point where I'm assuming their position is maybe like my position. So why would I want to risk upsetting or potentially pushing away a client?"
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Both partners maintain completely separate finances despite 9 years of marriage and clear dysfunction",
+      "evidence": "No, everything is separate... We just never have. And I think because there's such a discrepancy and all of the 401k and all this stuff was mine coming into it."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "James fears losing existing clients more than he values potential gains from higher rates",
+      "evidence": "I'm scared of losing the business."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "James anchors his self-worth to his income relative to Geena's rather than his absolute contribution",
+      "evidence": "Because I'm not able to contribute in the same way or in similar ways, therefore I just feel like I'm not enough."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing current luxury travel over retirement investing despite awareness of insufficient savings",
+      "evidence": "We're having a blowout year of travel this year, and it's great, and I'm excited. But for next year, we had talked about maybe reining a few things in."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Martyr-dependent cycle",
+      "description": "Geena takes on caretaking role while building resentment; James becomes dependent and feels inadequate",
+      "trigger": "Any financial gap or household need that James doesn't proactively address"
+    },
+    {
+      "dynamic": "Shame spiral around contribution",
+      "description": "James experiences deep shame about income disparity that prevents him from engaging with finances",
+      "trigger": "Any comparison of his earnings to Geena's or discussions about financial contribution"
+    },
+    {
+      "dynamic": "Loneliness despite partnership",
+      "description": "Geena feels isolated in financial responsibility despite being in a loving marriage",
+      "trigger": "Being the sole person noticing household needs or planning for the future"
+    },
+    {
+      "dynamic": "Peace-keeping through avoidance",
+      "description": "James avoids financial confrontation to maintain emotional harmony, stemming from childhood mediator role",
+      "trigger": "Any potential conflict or difficult conversation about money"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Paying off partner's credit card debt without structural change",
+      "root_cause": "Geena's caretaking pattern combined with hope that removing the obstacle would change behavior",
+      "evidence": "I've paid off five figures of his credit card debt, as that was always the excuse, but even still, he's not able to save and meaningfully get ahead."
+    },
+    {
+      "misstep": "Under-investing relative to income and retirement lifestyle expectations",
+      "root_cause": "Lifestyle inflation outpacing investment discipline; no joint accountability system",
+      "evidence": "I'm 44 years old, and I feel like it should be a lot bigger... You're investing about 14% of gross. I know people who make $150,000 who are investing more proportionally than you are."
+    },
+    {
+      "misstep": "Keeping finances completely separate despite 9-year marriage",
+      "root_cause": "Initial income disparity and James's debt created pattern that never evolved",
+      "evidence": "No, everything is separate... We just never have."
+    },
+    {
+      "misstep": "No emergency plan or financial knowledge transfer",
+      "root_cause": "Geena handles everything, James is not equipped to manage finances independently",
+      "evidence": "What if Geena got hit by a bus tomorrow? What would happen? I would be in trouble. I wouldn't be able to live in New York City."
+    }
+  ],
+  "money_scripts": [
+    "I was an expense and a burden - being conscious of costs means being responsible",
+    "I need to be self-sufficient and never depend on anyone",
+    "If I raise my rates, people will leave me",
+    "Contributing less money means I'm not enough as a partner",
+    "Taking care of everything myself is how I show love",
+    "Things will just work out eventually if I keep the peace",
+    "Men should contribute financially at a comparable level to feel equal",
+    "A high income means I should always be able to handle everything"
+  ],
+  "relationship_dynamics": [
+    "Higher earner as caretaker/mom, lower earner as dependent/child dynamic",
+    "One partner overcompensates, the other withdraws further",
+    "Unspoken expectations creating resentment on both sides",
+    "Love expressed through financial generosity rather than partnership",
+    "Gender role tension with female breadwinner, male creative",
+    "Avoidance of direct financial conversations despite underlying tension"
+  ],
+  "breakthroughs_or_insights": [
+    "James recognizing he 'doesn't think big enough' and that scarcity mindset extends to assuming clients' positions",
+    "Geena acknowledging she creates the mom dynamic and has a martyr complex",
+    "Recognition that paying off debt without structural change doesn't solve the underlying pattern",
+    "James realizing he could decline trips to prioritize his business commitments",
+    "Understanding that the safety net Geena provides removes urgency for James to change",
+    "Realization that teamwork requires equipping both partners with financial capability"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couple maintains completely separate finances despite marriage, creating information asymmetry",
+      "product_implication": "Joint household account feature with automatic contribution tracking from both partners"
+    },
+    {
+      "signal": "Lower-earning partner doesn't know combined household income or financial picture",
+      "product_implication": "Shared financial dashboard with visibility into combined net worth, income, and progress toward goals"
+    },
+    {
+      "signal": "Household supplies and recurring needs tracked mentally by one partner only",
+      "product_implication": "Shared household expense category with assignment/rotation of purchasing responsibility"
+    },
+    {
+      "signal": "Investment contributions are inconsistent and deprioritized against discretionary spending",
+      "product_implication": "Investment-first automation with alerts when contribution targets are missed"
+    },
+    {
+      "signal": "No visibility into whether freelance income is meeting committed contribution levels",
+      "product_implication": "Variable income tracking with automatic allocation rules when income exceeds baseline"
+    },
+    {
+      "signal": "Travel spending not budgeted against investment goals",
+      "product_implication": "Goal trade-off visualization showing impact of discretionary spending on long-term targets"
+    },
+    {
+      "signal": "Partner unaware of what would happen financially in emergency scenario",
+      "product_implication": "Emergency plan feature showing each partner's access, knowledge gaps, and contingency steps"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_165_I_make_10x_my_husbands_income_Will_we_ever_feel_like_equals.txt",
+    "input_tokens": 19483,
+    "output_tokens": 2589,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

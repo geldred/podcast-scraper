@@ -1,0 +1,206 @@
+{
+  "episode_title": "If he doesn't stop supporting our 31-year-old son, we won't be able to retire",
+  "people": {
+    "names": [
+      "Mike",
+      "Janis",
+      "Ramit Sethi",
+      "Alex (son, mentioned)",
+      "daughter (mentioned, marriage and family therapist)"
+    ],
+    "context": "Married couple, 39 years together, early 60s. Mike is 63 with a master's in architecture, earns ~$9,000/month. Janis works part-time (~$1,000/month), has had 12 orthopedic surgeries. Combined gross income ~$118,000/year. Net worth $316,000 with $307,000 debt. Two adult children: daughter is a therapist doing well financially, son (Alex, 31) repeatedly takes financial advantage of them."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Compulsive financial enabling of adult child",
+      "description": "Mike repeatedly loans money to his 31-year-old son despite consistent failure to repay, creating conscious spending plans for his son, and even doing his son's homework/certifications for him historically",
+      "evidence": "\"It was an agreement that they were going to pay it back. And he's our kid. He says he's telling us the truth. So okay, we want to believe him.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Janis intentionally removes herself from all financial involvement, using self-deprecation as justification",
+      "evidence": "\"Oblivious... I've been using the 'I'm not good with math and money' to remove myself from the responsibilities of saving and spending money for both of us.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Conflict avoidance through unilateral financial decisions",
+      "description": "Mike makes significant financial decisions (like building a shed on credit) without consulting Janis to avoid potential conflict",
+      "evidence": "\"I've always tried to avoid conflicts. So I think by not confronting Alex with the money or by not sharing my concerns with Jan that I'm avoiding a conflict that may or may not happen.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Phantom cost blindness",
+      "description": "Both partners underestimate true costs of ongoing expenses, particularly pets ($500/month stated but actually closer to $1,000 with vet bills)",
+      "evidence": "\"I'm like, sure, it won't cost that much. And then we figured it out, and it's like $500 a month for all our animals.\" Plus $800 per vet visit for sick animals.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Anticipatory compliance without verification",
+      "description": "Mike assumes what family members want and acts on it without confirming, often going into debt to fulfill perceived obligations",
+      "evidence": "\"No, I didn't ask her as far as really needing it or wanting it. But like I said, for the most part, I guess I've gotten us into trouble with the money because when someone would say that they want it, it's like, okay, well, I got to do it.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Lifestyle creep through animal rescue",
+      "description": "Couple has accumulated 3 dogs, a cat, 5 rabbits, 2 ducks, and 3 chickens, with Mike wanting to stop \"three dogs ago\" but unable to say no",
+      "evidence": "\"That's why I think it's more of a luxury item. Here's another failure that I did. I wanted to stop three dogs ago.\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Optimism bias / Wishful thinking",
+      "manifestation": "Mike continues believing his son will repay debts despite consistent evidence to the contrary",
+      "evidence": "\"Well, that's what my wife and daughter think. But I think family loyalty will somehow come through, and he'll make attempts to pay it back.\""
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Mike continues investing in his son (money, time, creating conscious spending plans) because of past investments rather than current evidence of behavior change",
+      "evidence": "\"I'm trying to give him the benefit of the doubt that if he has a plan, he can hopefully start paying us back.\""
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Janis has internalized a specific financial trajectory (\"money to zero\") and sees all financial situations through this lens regardless of actual amounts",
+      "evidence": "\"So it doesn't really matter if it's 1,100 or 11,000. It's bad... we're just always going to go from money to zero, money to zero, money to zero.\""
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Both prioritize immediate family harmony and avoiding conflict over long-term financial security",
+      "evidence": "\"I'm afraid that I won't see him ever again.\" (Mike's reason for not cutting off son financially)"
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite acknowledging their financial roles aren't working, neither has taken steps to change the dynamic over 39 years",
+      "evidence": "\"Are these roles working?\" \"No.\" Yet they continued the same pattern until intervention."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Fear-driven enabling",
+      "description": "Mike's fear of losing relationship with son drives continued financial support despite harm to retirement",
+      "trigger": "Son expressing financial need or Mike contemplating setting boundaries"
+    },
+    {
+      "dynamic": "Shame-based avoidance",
+      "description": "Janis avoids financial engagement because she fears feeling stupid or inadequate",
+      "trigger": "Complex financial discussions or Mike's verbose explanations"
+    },
+    {
+      "dynamic": "Protective silence",
+      "description": "Mike withholds financial concerns to protect Janis from worry, while simultaneously creating more problems",
+      "trigger": "Any financial stress or decision-making moment"
+    },
+    {
+      "dynamic": "Intergenerational trauma response",
+      "description": "Mike overcompensates for his cold, transactional childhood by refusing to set any financial boundaries with his children",
+      "trigger": "Any situation where his children need help, regardless of appropriateness"
+    },
+    {
+      "dynamic": "Cognitive shutdown from overwhelm",
+      "description": "Janis mentally checks out when financial discussions become too detailed or wordy",
+      "trigger": "Mike's stream-of-consciousness financial explanations"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Paying for son's car repair ($3,600) on credit card with inadequate repayment plan",
+      "root_cause": "Duty-driven enabling combined with inability to say no to family",
+      "evidence": "\"Instead of saying, no, I don't have the money either, I put it on a credit card to bail him out because he needed a car to get around.\""
+    },
+    {
+      "misstep": "Building $1,500 shed on Home Depot credit card without spousal discussion",
+      "root_cause": "Conflict avoidance and assumption of partner's desires without verification",
+      "evidence": "\"I didn't know that he charged it on the Home Depot credit card.\""
+    },
+    {
+      "misstep": "Loaning son $1,600 security deposit with condition he not live with girlfriend, which was immediately violated",
+      "root_cause": "Naive trust despite repeated pattern of broken agreements",
+      "evidence": "\"The only thing that he needed to agree upon was that he would be there by himself, not with the girlfriend... guess who was in the apartment?\""
+    },
+    {
+      "misstep": "Maintaining pet expenses (~$1,000/month including vet emergencies) that prevent couple from taking vacations together",
+      "root_cause": "Inability to say no to rescuing animals; lifestyle creep through emotional commitments",
+      "evidence": "\"Mike took a vacation by himself so I could stay home with the animals. I'm going to go back to Illinois, and he's going to stay here.\""
+    },
+    {
+      "misstep": "Never negotiating medical bills despite ongoing expenses",
+      "root_cause": "Lack of financial literacy and awareness of options",
+      "evidence": "\"I didn't know you could do that.\""
+    }
+  ],
+  "money_scripts": [
+    "Family loyalty means giving money without conditions or consequences",
+    "A good father/provider never says no to his children's financial needs",
+    "You work until you die (learned from grandfather working at 68+)",
+    "Money is not something to discuss openly",
+    "Children should be 'seen and not heard' regarding family finances",
+    "If I can't understand finances perfectly, I shouldn't be involved at all",
+    "Saying no to a financial request will cause permanent relationship damage",
+    "Helping family means sacrificing your own financial security",
+    "If someone expresses a want, I must fulfill it immediately",
+    "Being different from my transactional parents means having no financial boundaries with children"
+  ],
+  "relationship_dynamics": [
+    "One partner controls all finances while the other remains deliberately uninformed",
+    "Verbose communicator overwhelms avoidant partner, creating mutual shutdown",
+    "Unilateral decision-making to avoid conflict creates larger conflicts later",
+    "Adult child exploits father's guilt and duty-orientation for repeated financial bailouts",
+    "Daughter serves as family financial role model and intervention catalyst",
+    "Couple functions well as physical team (building, projects) but not as financial team",
+    "Fear of abandonment (by son) overrides financial self-preservation"
+  ],
+  "breakthroughs_or_insights": [
+    "Mike recognizing he saw himself as a 'commodity' to his parents - an investment with expected returns rather than a child",
+    "Mike articulating that his enabling behavior started when helping son with homework and has continued for decades",
+    "Janis realizing her avoidance is equally responsible for their financial situation: \"It wasn't fair of me to put it all on Mike\"",
+    "Both recognizing that their son likely won't pay them back, even if Mike struggles to fully accept it",
+    "Discovery that eliminating debt would bring fixed costs from 79% to 58%, making finances manageable",
+    "Learning they can negotiate medical bills",
+    "Mike recognizing: \"By not confronting Alex with the money or by not sharing my concerns with Jan that I'm avoiding a conflict that may or may not happen\""
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "One partner manages all finances while other has access but never logs in",
+      "product_implication": "Push notification summaries for passive partner; 'couples digest' feature that delivers simplified weekly financial snapshot to both partners"
+    },
+    {
+      "signal": "Significant disconnect between perceived spending and actual spending (groceries: $800 actual vs. lower perception)",
+      "product_implication": "Automatic spending tracker with category alerts when spending exceeds user-defined thresholds"
+    },
+    {
+      "signal": "Phantom costs not captured in budgeting (pet emergencies, one-time loans to family)",
+      "product_implication": "Annual expense projection tool that factors in historical irregular expenses; 'hidden cost calculator' for pets, medical, etc."
+    },
+    {
+      "signal": "Family loans made without tracking or accountability",
+      "product_implication": "Family loan tracker with automated payment reminders and progress visualization for both parties"
+    },
+    {
+      "signal": "Multiple credit cards with balances across different stores",
+      "product_implication": "Debt payoff simulator showing impact of different strategies; consolidated debt dashboard"
+    },
+    {
+      "signal": "No visibility into future financial state (pension + Social Security)",
+      "product_implication": "Retirement income projection tool that combines current spending with expected future income sources"
+    },
+    {
+      "signal": "Verbose partner overwhelms avoidant partner in financial discussions",
+      "product_implication": "Shared dashboard with pre-formatted discussion prompts; 'one sentence summary' feature for key decisions"
+    },
+    {
+      "signal": "Medical bill negotiation not attempted due to lack of awareness",
+      "product_implication": "Bill negotiation prompts or integration with negotiation services; educational content triggered by medical expense detection"
+    },
+    {
+      "signal": "Couple can't take vacations together due to pet obligations",
+      "product_implication": "Goal-based savings with 'trade-off calculator' showing what lifestyle changes enable specific goals"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_102_If_he_doesnt_stop_supporting_our_31-year_old_son_we_wont_be_able_to_retire.txt",
+    "input_tokens": 21500,
+    "output_tokens": 3150,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

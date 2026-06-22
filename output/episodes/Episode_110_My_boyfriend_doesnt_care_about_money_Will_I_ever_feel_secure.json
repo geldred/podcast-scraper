@@ -1,0 +1,183 @@
+{
+  "episode_title": "My boyfriend doesn't care about money. Will I ever feel secure?",
+  "people": {
+    "names": [
+      "Hannah",
+      "Jake",
+      "Ramit Sethi"
+    ],
+    "context": "Couple together 3 years, living partly long-distance due to seasonal work. Hannah is 31, a mental health therapist about to get licensed (income will jump from ~$5,300 to ~$10,500/month). Jake is 26, a backcountry ski guide in winter and beer delivery driver in summer (~$3,100/month). Combined gross income ~$101K, but Hannah's income will more than double soon. Key tension: different life stages and values around money."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Circular decision-making avoidance",
+      "description": "Couple repeatedly discusses decisions (groceries, trips, finances) without ever reaching conclusions. Conversations loop endlessly without resolution.",
+      "evidence": "\"I really don't think so.\" (when asked if they conclude money discussions) and \"We stop in talking about, I would want to go there. Talking about the details I think is difficult for us. To go into the details, it feels like I have to motivate myself to just continue with the conversation because it just dead ends.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Lower earner insists on 50/50 split",
+      "description": "Despite income disparity, Jake insists on splitting everything equally, even itemizing grocery receipts line-by-line to ensure exact fairness.",
+      "evidence": "\"So we'll go through the receipt, and I'll add up the items individually. So let's say she paid for it. I'll add up the things that I spent money on and the things that we're sharing.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-shrinking to avoid conflict",
+      "description": "Hannah minimizes her own preferences and avoids asserting what she wants to prevent arguments or stress for her partner.",
+      "evidence": "\"Eventually, I find myself just going to T&C more, even though I don't like to go there.\" and \"I would just rather not have the argument.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Declaration-style communication",
+      "description": "Hannah presents financial decisions as statements rather than inviting collaborative discussion, causing conversations to land without engagement.",
+      "evidence": "\"I've been telling you this for a long time, the whole last year and me through grad school, that that's probably what I'm going to be making.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Vague future planning without specifics",
+      "description": "Both partners express desire for shared goals (travel, living together) but never define concrete timelines, costs, or action steps.",
+      "evidence": "\"When?\" \"Three years, maybe less.\" and Ramit: \"It doesn't sound that specific to me, Jake. You want to live together? Okay, fine. You want to travel together? Where? When? How much money do you want to spend?\"",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Jake prefers maintaining the current complex Venmo-splitting system because change feels harder, even though it creates more work.",
+      "evidence": "\"I just think this is the easiest way.\" and \"Contributing to a checking account, and then proportionately adding money in, and then proportionately spending the money. That seems more of a headache.\""
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Jake is not motivated by long-term financial outcomes; retirement and savings don't feel urgent or real to him.",
+      "evidence": "\"I don't really care about numbers growing on a computer. I do think about what retirement would be like and stuff, but it's not my goal.\""
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Hannah anchors her sense of financial security to childhood experiences of scarcity, making any amount feel potentially insufficient.",
+      "evidence": "\"I don't think my relationship with money right now that I can ever feel fully safe. There's not more to do, I guess.\""
+    },
+    {
+      "bias": "Fairness heuristic (false equity)",
+      "manifestation": "Jake equates fairness with identical contributions rather than proportional ones, despite vastly different incomes.",
+      "evidence": "\"We've used the same amount of power. We use the same amount of Wi-Fi, and we both use the house equally, the apartment equally. Why should I just pay less because I happen to make less?\""
+    },
+    {
+      "bias": "Identity-protective cognition",
+      "manifestation": "Jake's negative views of wealthy people serve to protect his identity as someone who chose meaningful work over money.",
+      "evidence": "\"I think often people lose their important values for money or with money\" and \"I see a correlation with how wealthier people are doing these activities more to go home and tell their coworkers, or to post it on Instagram.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Hypervigilance from childhood financial trauma",
+      "description": "Hannah constantly monitors for financial danger, unable to feel safe even with increasing income.",
+      "trigger": "Any financial uncertainty or lack of control, conversations about money with Jake"
+    },
+    {
+      "dynamic": "Guilt about earning more",
+      "description": "Hannah feels guilty that she will significantly out-earn Jake and that he contributes 50% despite the income gap.",
+      "trigger": "Discussions about income disparity, planning shared expenses"
+    },
+    {
+      "dynamic": "Fear of enabling/replicating parental patterns",
+      "description": "Hannah fears that supporting Jake financially might enable him the way her wealthy family enabled her mother's dysfunction.",
+      "trigger": "Considering paying more than her share, watching Jake stress about money"
+    },
+    {
+      "dynamic": "Stress avoidance through simplicity framing",
+      "description": "Jake frames complex receipt-splitting as 'easy' to avoid confronting the emotional weight of income disparity.",
+      "trigger": "Discussions about combining finances or proportional contributions"
+    },
+    {
+      "dynamic": "Pride in self-sufficiency masking contribution anxiety",
+      "description": "Jake's insistence on 50/50 stems from wanting to feel like an equal contributor despite lower income.",
+      "trigger": "Any suggestion that Hannah pay more"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Spending excessive mental energy on micro-transactions",
+      "root_cause": "Avoidance of deeper conversations about values and contribution; Jake's need to feel like equal contributor",
+      "evidence": "\"I'll add up the things that I spent money on and the things that we're sharing. And then I'll pay her that.\""
+    },
+    {
+      "misstep": "Fixed costs at 83% of income",
+      "root_cause": "Lifestyle creep combined with lack of joint financial planning and Hannah's income not yet at full potential",
+      "evidence": "\"So there's a problem... what's that fixed cost number?\" \"83%.\" \"What's it supposed to be?\" \"60. 50 to 60%.\""
+    },
+    {
+      "misstep": "No joint account or combined financial system despite 3-year relationship",
+      "root_cause": "Avoidance of commitment implications, fear of losing control (Hannah), resistance to proportional contributions (Jake)",
+      "evidence": "\"I don't want to have to think about money so much, especially in conversation with you. I want it to be more of a partnership.\""
+    }
+  ],
+  "money_scripts": [
+    "Money is scarce and can disappear at any moment (Hannah)",
+    "If you don't earn it, you have no control over your life (Hannah)",
+    "Asking for money means losing autonomy (Hannah)",
+    "Wealthy people have lost their values (Jake)",
+    "Fairness means equal dollar contributions regardless of income (Jake)",
+    "Choosing passion over money is morally superior (Jake)",
+    "More money won't make me feel safe - nothing will (Hannah)",
+    "I should be able to provide for my partner to be a real partner (Hannah's expectation of Jake)",
+    "Time will solve financial problems eventually (Jake)"
+  ],
+  "relationship_dynamics": [
+    "Different life stages creating misaligned urgency (31 vs 26, career-established vs early-career)",
+    "Higher earner shrinks self while lower earner controls splitting mechanics",
+    "Indirect communication style leads to conversations that 'land with a thud'",
+    "Hannah parentifies herself in the relationship around money (childhood pattern)",
+    "Jake's father discussed money with Hannah more than with Jake - triangulation",
+    "Potential replication of Jake's parents' dynamic (arguing about grocery stores)",
+    "Long-distance as avoidance mechanism for deeper financial/life integration"
+  ],
+  "breakthroughs_or_insights": [
+    "Hannah realizing she and Jake are replicating his parents' pattern of arguing about grocery stores",
+    "Jake understanding the tax analogy for proportional contributions (\"Okay. Yeah.\")",
+    "Hannah articulating that her income increase means she has control over her life",
+    "Both successfully planning a hot springs trip with concrete date and budget in real-time",
+    "Jake acknowledging \"I think we are going in circles\" about their conversations",
+    "Hannah expressing \"I'm so proud of myself\" when seeing the CSP change",
+    "Recognition that their indecision on small things (groceries) reflects inability to decide big things (careers, living together)"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couples manually splitting every receipt item-by-item via Venmo",
+      "product_implication": "Joint expense tracker with automatic proportional splitting based on agreed-upon income ratios"
+    },
+    {
+      "signal": "No visibility into combined household financial picture",
+      "product_implication": "Merged dashboard showing combined net worth, spending by category, progress toward shared goals"
+    },
+    {
+      "signal": "Conversations about money go in circles without conclusions",
+      "product_implication": "Decision logging feature that captures agreed-upon financial decisions with dates and amounts"
+    },
+    {
+      "signal": "Difficulty planning shared experiences due to unclear individual/joint budgets",
+      "product_implication": "Shared savings goals with real-time contribution tracking and countdown to goal"
+    },
+    {
+      "signal": "83% fixed costs with no awareness until confronted with numbers",
+      "product_implication": "Automated spending ratio alerts that flag when fixed costs exceed healthy thresholds"
+    },
+    {
+      "signal": "Seasonal/variable income makes planning difficult",
+      "product_implication": "Income smoothing feature that averages variable income and suggests consistent contribution amounts"
+    },
+    {
+      "signal": "Emotional triggers around money discussions not acknowledged",
+      "product_implication": "Pre-conversation money mood check-in or guided discussion prompts for couples"
+    },
+    {
+      "signal": "Lack of concrete rich life vision with numbers attached",
+      "product_implication": "Rich life planning tool that turns vague goals into specific savings targets with timelines"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_110_My_boyfriend_doesnt_care_about_money_Will_I_ever_feel_secure.txt",
+    "input_tokens": 17460,
+    "output_tokens": 2784,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

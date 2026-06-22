@@ -1,0 +1,176 @@
+{
+  "episode_title": "We make $500k. Why are we carrying a balance on our credit cards?",
+  "people": {
+    "names": [
+      "Ashley",
+      "Charles",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple in early 40s, together 6 years, blended family with 5 children from previous relationships. Live in high-cost-of-living area. Charles earns ~$400k (with complex compensation: salary, KSOs, RSUs), Ashley earns ~$135k as a school nurse. Combined income over $530k. Both came from difficult previous marriages with financial trauma."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Complexity as avoidance mechanism",
+      "description": "Using complicated financial structures (KSOs, RSUs, multiple accounts, P&L documents) to avoid having simple, direct conversations about money",
+      "evidence": "You're giving me these numbers. So one of them's in 10 months, one of them's in a year, one of them's by month. It's very confusing.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Small-dollar focus to avoid big-picture problems",
+      "description": "Discussing minor expenses like Comcast bills when the real issues are systemic trust and communication breakdowns",
+      "evidence": "I take on a lot of our Comcast bill... Comcast is 100 bucks a month. Why are we talking about that? That's not why you're in the red.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial compartmentalization and secrecy",
+      "description": "Higher-earning partner maintains separate accounts and investment vehicles that spouse doesn't know about or understand",
+      "evidence": "What E*TRADE account are you referring to and why isn't it going to us? Because I feel like we're drowning.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Reactive financial withdrawal during conflict",
+      "description": "Pulling back from shared financial arrangements when relationship tension increases",
+      "evidence": "We got in a big fight about a year or so... out of that joint account, she liquidated all of the account.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Technical jargon as deflection",
+      "description": "Using financial terminology and detailed explanations to avoid addressing emotional concerns",
+      "evidence": "Every time the additional stock comes in to my vesting period, it'll start jumping into the potential benefit... All those words you just said, what do you think Ashley took away from that? Mumbo jumbo.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Charles hoards money in separate accounts because he fears losing it, despite having substantial wealth",
+      "evidence": "I feel it could all go away. I'm trying to make sure it doesn't."
+    },
+    {
+      "bias": "Anchoring on past financial trauma",
+      "manifestation": "Both partners make decisions based on financial experiences from previous marriages rather than current reality",
+      "evidence": "We both consciously came in guarded to try and build something together, but by building, we became more enemies than allies."
+    },
+    {
+      "bias": "Present bias / Delayed gratification distortion",
+      "manifestation": "Charles wants to defer all enjoyment until retirement in 7 years, missing current life",
+      "evidence": "I want to retire early. And I want to save as much money as possible to be able to retire in seven years."
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Ashley interprets all of Charles's financial behaviors as evidence he's hiding money, even when some are legitimate",
+      "evidence": "I just knew. There was my intuition that he had received it and he wasn't being honest."
+    },
+    {
+      "bias": "Wealth blindness",
+      "manifestation": "Despite making over $500k combined, both believe they have no money and are not wealthy",
+      "evidence": "Do you two know that you're rich? No. No."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame and failure around basic needs",
+      "description": "Ashley experiences deep shame when unable to provide basic necessities despite high household income",
+      "trigger": "Not having money in the joint account to buy groceries for the children"
+    },
+    {
+      "dynamic": "Protective hypervigilance",
+      "description": "Charles maintains tight control over finances as a defense mechanism against perceived threats",
+      "trigger": "Past experience where Ashley withdrew money from joint account during a fight"
+    },
+    {
+      "dynamic": "Feeling like a burden",
+      "description": "Ashley internalizes that wanting financial partnership means she's trying to take advantage",
+      "trigger": "Charles's comments questioning why she needs someone to take care of her"
+    },
+    {
+      "dynamic": "Resentment spiral",
+      "description": "Both partners accumulate resentment over perceived unfairness that never gets addressed directly",
+      "trigger": "Arguments about whose expenses are whose, leading to withdrawal from joint financial participation"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Carrying credit card balances while having substantial investments",
+      "root_cause": "Money siloed in accounts partner doesn't know about; no unified view of cash flow",
+      "evidence": "I was okay with that because I knew the commission check was coming... I couldn't pay my credit cards because there was no money."
+    },
+    {
+      "misstep": "Hiding a $13k+ quarterly bonus from spouse",
+      "root_cause": "Using financial secrecy as conflict avoidance; prioritizing personal debt payoff over relationship trust",
+      "evidence": "He had told me that he didn't receive the KSO checks anymore... the reality is that he did receive it and it went into his own personal account."
+    },
+    {
+      "misstep": "Not knowing household income within $100k",
+      "root_cause": "Avoidance of financial conversations; overly complex compensation structure never simplified",
+      "evidence": "So what's the take home on that? Gosh."
+    },
+    {
+      "misstep": "Drawing from savings to pay off credit cards repeatedly",
+      "root_cause": "No cash flow management system; spending exceeds what flows to joint account",
+      "evidence": "So I finally took some savings that we had, and I just paid it all off because I can't deal with that credit card."
+    }
+  ],
+  "money_scripts": [
+    "Money can disappear at any moment, so I must protect it",
+    "If I share information about my money, I lose control",
+    "In marriage, everything should be 'ours' not 'mine'",
+    "Wanting financial security from a partner means you're taking advantage",
+    "I need to sprint and sacrifice now so I can enjoy life later",
+    "Being rich means never worrying about money (and we worry, so we can't be rich)",
+    "Money complexity is just how it is - can't be simplified",
+    "Past financial betrayals predict future ones"
+  ],
+  "relationship_dynamics": [
+    "Higher earner maintains financial control through complexity and secrecy",
+    "One partner sees money as 'ours' while other sees it as 'mine with shared expenses'",
+    "Past relationship traumas create defensive financial postures in current relationship",
+    "Financial arguments become proxy wars for trust and security issues",
+    "One partner is 'in the dark' while other controls information",
+    "Demands for transparency met with data dumps rather than genuine openness"
+  ],
+  "breakthroughs_or_insights": [
+    "Agreement on 90/10 split (90% joint, 10% individual) happened quickly once structured properly",
+    "Charles's generous offer to split discretionary money 50/50 despite earning 4x more",
+    "Ashley realizing that seeing account balances won't actually address her need for partnership and security",
+    "Charles acknowledging that his spreadsheets and P&Ls aren't addressing what Ashley actually needs",
+    "Both recognizing they share similar rich life visions (travel, family, experiences)",
+    "Understanding that 'small' issues like groceries are actually about feeling like partners"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Spouse doesn't know total household income or where it goes",
+      "product_implication": "Household income dashboard that aggregates all income sources (salary, bonuses, RSUs, etc.) into one normalized monthly view"
+    },
+    {
+      "signal": "Complex compensation (quarterly bonuses, stock vesting) creates cash flow confusion",
+      "product_implication": "Income smoothing visualization that projects irregular income into monthly averages with alerts before large deposits"
+    },
+    {
+      "signal": "Joint account runs out despite high income",
+      "product_implication": "Automated joint account funding that ensures minimum balance, with alerts when running low"
+    },
+    {
+      "signal": "Can't buy groceries while investments grow elsewhere",
+      "product_implication": "Cash flow allocation tool that separates 'operational cash' from 'wealth building' with clear rules"
+    },
+    {
+      "signal": "Partners have different views on whether accounts are 'mine' or 'ours'",
+      "product_implication": "Shared visibility modes that allow couples to see combined view while maintaining some individual account privacy"
+    },
+    {
+      "signal": "Credit card balances accumulate due to timing mismatches",
+      "product_implication": "Bill timing coordinator that aligns due dates with income deposits and flags potential shortfalls"
+    },
+    {
+      "signal": "No shared understanding of fixed costs vs. discretionary spending",
+      "product_implication": "Conscious spending plan template built into app with automated categorization and couple review prompts"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_47_We_make_500k_Why_are_we_carrying_a_balance_on_our_credit_cards.txt",
+    "input_tokens": 19163,
+    "output_tokens": 2429,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

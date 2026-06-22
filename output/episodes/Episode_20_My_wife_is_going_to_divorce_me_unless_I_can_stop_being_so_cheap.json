@@ -1,0 +1,195 @@
+{
+  "episode_title": "My wife is going to divorce me unless I can stop being so cheap",
+  "people": {
+    "names": [
+      "Charles",
+      "Michelle",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple in their early 50s, together 21 years, with teenage children. Charles is a tech executive earning $3.1 million annually with $11.3 million net worth. Michelle is a stay-at-home parent. Marriage at crisis point (9-9.5 out of 10 severity) due to Charles's extreme cheapness despite massive wealth."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Wealth accumulation as identity",
+      "description": "Charles derives core identity from saving, investing, and getting deals rather than spending or enjoying money. Cannot separate financial success behaviors from self-worth.",
+      "evidence": "His idea of spending is spending to make more money, and then make more money. I'm constantly saying like, why do you need more money? Oh, because I want to invest, make more money.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Deal-seeking as emotional reward system",
+      "description": "Gets genuine dopamine hits from finding bargains, regardless of actual dollar amounts saved. Shares victories with friends who validate the behavior.",
+      "evidence": "It feels great. Like I'm an investor, when I get like a great like rental property, I love it. When I get a great deal that I go to the dollar store, I load up on good deals there, I just love the feeling.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Selective spending based on personal benefit",
+      "description": "Willing to spend on items that benefit himself (Tesla, home gym) but resists spending on things that matter to his wife (landscaping, furniture, travel comfort).",
+      "evidence": "When we talk about the Tesla, that benefited him solely. When we talk about the garage remodel, that benefits him solely... He could care less about furniture in the living room, could care less.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Planning as control mechanism",
+      "description": "Uses demands for detailed plans and spreadsheets to maintain control over spending decisions and delay or prevent purchases.",
+      "evidence": "For the next 12 months, let's just kind of outline, what do you want to do to the house for the next 12 months? And then, let's plan for that... that's when Michelle cringes.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Micro-monitoring of spouse's spending",
+      "description": "Questions small recurring expenses despite massive income, creating a surveillance dynamic around money.",
+      "evidence": "You're netting 80,000 a month and you're questioning my Audible 12-dollar subscription every day? There's a problem here.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Failed attempts at behavioral change",
+      "description": "Recognizes problem intellectually but cannot execute change. Tried spending challenges and failed.",
+      "evidence": "I try to do your 100-dollar challenge to turn to 1,000-dollar challenge, and I failed miserably. I couldn't find anything to spend 1,000 bucks on.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite acknowledging the damage his cheapness causes, Charles maintains same spending patterns for 21 years. Change feels threatening to his sense of security.",
+      "evidence": "I'm not optimistic that he can actually do it. I haven't seen change in this area of money."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Has internal price anchors for items that haven't updated with his wealth or inflation. Judges all spending against outdated reference points.",
+      "evidence": "So, in his mind, $50, $250 is too much for jeans. It's not based on anything. It's not based on him shopping and seeing the different range... It's just in his mind, that's too much."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Focuses obsessively on what could go wrong with spending rather than potential positive experiences. Views any spending as potential loss.",
+      "evidence": "I cringe whenever Michelle throws food away, because it's money down the drain."
+    },
+    {
+      "bias": "Scarcity mindset despite abundance",
+      "manifestation": "Maintains poverty-era thinking patterns despite $11M net worth. Cannot emotionally process that they have 'enough.'",
+      "evidence": "He would always make me feel and put this buzz in my ear that it's not enough, we don't have enough money, we have to be more frugal."
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Interprets wife's spending desires through lens of 'thoughtlessness' and 'wastefulness' despite her being analytical and planful.",
+      "evidence": "I don't think she would do that intentionally, but I think that she could or has spent money in ways that I thought that we should not have spent in this way."
+    },
+    {
+      "bias": "Goal gradient distortion",
+      "manifestation": "Keeps moving the goalposts on financial freedom despite having already achieved it by any reasonable measure.",
+      "evidence": "So, you did it. Do you know you succeeded? ... I think I'm close."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Anxiety-driven financial control",
+      "description": "Charles experiences genuine anxiety and nervousness when spending isn't tightly controlled and predictable. Planning reduces his anxiety but creates relationship damage.",
+      "trigger": "Any open-ended or unplanned spending scenario, especially when Michelle expresses wants without detailed justification"
+    },
+    {
+      "dynamic": "Broken spirit from prolonged financial restriction",
+      "description": "Michelle has experienced decades of having her wants minimized and questioned, leading to resignation and loss of hope.",
+      "trigger": "Being asked to justify purchases, hearing words like 'convince' and 'thoughtful,' seeing Charles spend freely on himself"
+    },
+    {
+      "dynamic": "Checkbook trauma",
+      "description": "An early incident before their wedding created lasting emotional imprint about financial separation within the marriage.",
+      "trigger": "Any situation that feels like 'his money' vs 'her money' or being asked to pay from her own resources"
+    },
+    {
+      "dynamic": "Cautious hopelessness",
+      "description": "Michelle wants to believe change is possible but 21 years of pattern has made her protect herself from hoping.",
+      "trigger": "Charles expressing desire to change without demonstrated behavioral follow-through"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Living far below means despite massive wealth",
+      "root_cause": "Identity fused with frugality; inability to 'turn the page' after achieving financial success",
+      "evidence": "It's probably the quality if we made $100,000 a year, and there's nothing wrong with that. The problem is we make more."
+    },
+    {
+      "misstep": "Financial information asymmetry in marriage",
+      "root_cause": "Charles maintained control by keeping Michelle uninformed about actual household wealth",
+      "evidence": "I didn't even know how much we made. I had to sign $175,000 per month."
+    },
+    {
+      "misstep": "Deferred life satisfaction indefinitely",
+      "root_cause": "Always chasing 'financial freedom' that has already been achieved; unable to recognize success",
+      "evidence": "At some point, I want to be able to go into my next chapter... that's part of the mission that I've been on, is to get to financial freedom."
+    },
+    {
+      "misstep": "Neglecting home maintenance and quality of life",
+      "root_cause": "Doesn't value things that don't benefit him directly; treats wife's priorities as optional",
+      "evidence": "My yard is in shambles. There's no reason for this."
+    }
+  ],
+  "money_scripts": [
+    "There's never enough money, we must always accumulate more",
+    "Spending money is losing money",
+    "Getting a deal is a moral victory",
+    "Unplanned spending leads to financial ruin",
+    "The person who earns the money controls the money",
+    "My financial skills are my identity - if I stop optimizing, I stop being me",
+    "Spontaneity with money is dangerous",
+    "I need to protect my wife from her own spending impulses",
+    "Comfort and enjoyment are wastes of money",
+    "Financial freedom requires just a little more accumulation"
+  ],
+  "relationship_dynamics": [
+    "Earner controls all financial decisions while non-earner's input is treated as requests requiring justification",
+    "One partner questions the other's small purchases while freely spending on personal priorities",
+    "Financial information withheld from spouse creating power imbalance",
+    "Planning and analysis used as delay tactics against partner's wants",
+    "One partner's adventurousness suppressed by other's need for control and predictability",
+    "Pattern established from day one of marriage (checkbook incident) never resolved",
+    "Children aware of father's cheapness, creating family-wide awareness of dysfunction",
+    "Wife's spirit broken after decades of financial restriction despite wealth"
+  ],
+  "breakthroughs_or_insights": [
+    "Charles admits 'I don't think it's possible for Michelle to spend money on one vacation that would materially impact our finances' - forced to verbalize that his fears are irrational",
+    "Recognition that same skills that created success can be 'very destructive to the people around me'",
+    "Charles acknowledges his beliefs are 'costing me harmony in my home, my wife's happiness, and a lot of stress'",
+    "Realization that he uses words like 'convince' and 'thoughtful' to imply wife is not thinking properly",
+    "Michelle articulates that Charles's spending only happens when it benefits him solely",
+    "Ramit's insight: 'Simply adding more money doesn't automatically change your feelings about money'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Spouse unaware of household income despite filing joint taxes",
+      "product_implication": "Mandatory shared dashboard showing household income, requiring both partners to acknowledge/view key financial metrics"
+    },
+    {
+      "signal": "One partner questions small recurring subscriptions obsessively",
+      "product_implication": "Subscription aggregator that shows total subscription spend with context (e.g., 'Your subscriptions are 0.01% of monthly income')"
+    },
+    {
+      "signal": "Internal price anchors disconnected from reality",
+      "product_implication": "Spending comparison tool that shows 'People at your income level typically spend X on Y category'"
+    },
+    {
+      "signal": "Cannot find things to spend money on despite wanting to change",
+      "product_implication": "Curated 'quality of life upgrade' suggestions based on household characteristics and stated values"
+    },
+    {
+      "signal": "Planning used as control mechanism rather than genuine budgeting",
+      "product_implication": "Joint 'wish list' feature where both partners can add wants, with automatic allocation from discretionary funds"
+    },
+    {
+      "signal": "No visibility into whether financial goals have been achieved",
+      "product_implication": "Financial freedom calculator that clearly shows 'You have achieved X% of stated goals' with milestone celebrations"
+    },
+    {
+      "signal": "Spending on personal priorities not visible to partner",
+      "product_implication": "Category breakdown showing 'His priorities vs Her priorities vs Shared' spending with equity tracking"
+    },
+    {
+      "signal": "Inability to emotionally recognize wealth despite numbers",
+      "product_implication": "Wealth visualization that shows purchasing power in tangible terms (e.g., 'You could buy X vacations per month from interest alone')"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_20_My_wife_is_going_to_divorce_me_unless_I_can_stop_being_so_cheap.txt",
+    "input_tokens": 12649,
+    "output_tokens": 2947,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

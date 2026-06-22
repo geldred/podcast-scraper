@@ -1,0 +1,188 @@
+{
+  "episode_title": "I make 5x my bf's salary but I'm about to lose my job",
+  "people": {
+    "names": [
+      "Mindy",
+      "Victor",
+      "Ramit Sethi"
+    ],
+    "context": "Unmarried couple together 6 years, not living as financial partners. Mindy is 39, Lebanese-American software consultant earning ~$12,300/month facing layoff in 2 months. Victor is 25, Puerto Rican boxing gym owner earning ~$1,500/month. Combined household income $176k but finances not combined. Age gap of 14 years and significant income disparity (5x difference)."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Chaser-avoider dynamic around money conversations",
+      "description": "Mindy initiates all money conversations out of anxiety; Victor deflects with reassurance then gets defensive, leading Mindy to shut down. Cycle repeats without resolution.",
+      "evidence": "\"I asked him, probably, are you going to be able to make the rent this month? Something along those lines. And he gave me an answer like, yeah, I'll figure it out. I'll find a way. It's like the money will be there. Don't worry about it. Don't ask anything else.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "False reassurance from the financially uninformed partner",
+      "description": "Victor reassures Mindy about finances despite having no concrete knowledge or tracking of his own numbers, which increases rather than decreases her anxiety.",
+      "evidence": "\"I'll figure it out. I'll find a way. It's like the money will be there. Don't worry about it.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Hyper-vigilance and control as anxiety management",
+      "description": "Mindy obsesses over money, tracks everything, and attempts to control Victor's financial behavior as a way to manage her own insecurity.",
+      "evidence": "\"I obsess over money. So my obsession takes over to him. And then I want to know like, okay, is his portion okay? Or am I going to need to move some things around in order to cover him or whatever it is. I'm always nervous.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Avoiding expectation-setting to prevent disappointment",
+      "description": "Mindy refuses to set clear expectations for Victor, instead taking on more responsibility herself, because she fears the consequences if he fails to meet them.",
+      "evidence": "\"I don't like to have expectations because I don't want to be disappointed. So I try not to expect much. I put it on myself and I just raise the bar even higher for myself.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial ignorance as relationship avoidance",
+      "description": "Victor does not engage with basic financial knowledge despite six years together, maintaining plausible deniability about household finances.",
+      "evidence": "\"She'd been talking to me that I should start saving money and all that. Yeah.\" Ramit: \"Do you listen?\" Victor: \"No, I don't. To be honest, I don't.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Using unilateral action instead of communication",
+      "description": "Victor makes major financial decisions (getting a job) without communicating the reasoning or implications to Mindy, missing the partnership opportunity.",
+      "evidence": "\"You haven't even expressed the fact that you've got the job so that I can feel more secure. I feel like I'm just on my own.\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Hedonic treadmill / Moving goalposts",
+      "manifestation": "Mindy believes she'll feel secure at $300k income despite evidence that high earners on the show never feel it's enough.",
+      "evidence": "\"Maybe when I'm starting to make $300,000 a year. That would be nice. Then maybe I'll be happy.\""
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Victor assumes financial problems will work themselves out without concrete planning, based on faith rather than evidence.",
+      "evidence": "\"I just see money as something that comes and goes. It's always a rollercoaster for me, I feel like.\""
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Both have maintained a dysfunctional financial dynamic for 6 years rather than making uncomfortable changes, even when Mindy explicitly ties marriage to financial partnership.",
+      "evidence": "Ramit: \"Why are you so patient with your own life?\" Mindy: \"I don't know. I'm just waiting to see.\""
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Despite knowing about the layoff for months, they hadn't built a concrete plan or significantly adjusted spending/saving behavior.",
+      "evidence": "\"Your emergency fund will currently last you about five months. What then?\" Mindy: \"I don't know.\""
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Victor anchors his sense of adequacy to matching Mindy's income rather than the actual partnership behaviors she's requesting.",
+      "evidence": "\"I have to get there. I have to be at the same level as her so I can be able to afford more for her and for me.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around earning less",
+      "description": "Victor feels fundamentally inadequate because he earns less than Mindy, interpreting any money conversation as an attack on his worth as a man and partner.",
+      "trigger": "Any question about his finances or income, even neutral ones like 'will you have rent this month?'"
+    },
+    {
+      "dynamic": "Chronic inadequacy despite achievement",
+      "description": "Mindy cannot feel good about her financial accomplishments, always believing she should be doing more, rooted in cultural and parental messaging.",
+      "trigger": "Any financial milestone or comparison to where she 'should' be at her age"
+    },
+    {
+      "dynamic": "Fear of abandonment masked as financial independence",
+      "description": "Mindy maintains hyper-independence with money as protection against being let down, making true partnership feel risky.",
+      "trigger": "Contemplating relying on Victor for financial stability"
+    },
+    {
+      "dynamic": "Grief over unmet partnership needs",
+      "description": "Mindy becomes tearful when Victor reveals he sees himself primarily as a provider, revealing how much she wants him to see his fuller value.",
+      "trigger": "Victor saying \"I feel like she deserves more. I want to provide.\""
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Zero investment contributions despite $176k household income",
+      "root_cause": "Lack of coordinated financial planning and competing priorities (Mindy saving defensively, Victor not contributing to long-term wealth)",
+      "evidence": "\"Your investments are at zero. That's a problem. Because it means you're not getting ahead.\""
+    },
+    {
+      "misstep": "Victor owes money to IRS/state tax authority",
+      "root_cause": "Running a business without financial tracking or tax planning knowledge",
+      "evidence": "\"Victor's a couple of thousand dollars of debt to the IRS and CTDRS.\""
+    },
+    {
+      "misstep": "Not adjusting spending/saving despite known layoff in 2 months",
+      "root_cause": "Paralysis from anxiety (Mindy) and avoidance (Victor) preventing proactive financial planning as a team",
+      "evidence": "\"If it were up to me, I would be saving a lot more right now because you're coming into a season where your income is going to drop.\""
+    },
+    {
+      "misstep": "Not knowing combined household income",
+      "root_cause": "Operating as financial individuals rather than a household unit despite 6 years together",
+      "evidence": "Ramit: \"Did you know that?\" Mindy: \"No.\" Victor: \"No, we didn't know that.\""
+    }
+  ],
+  "money_scripts": [
+    "Money comes and goes - there's no point stressing about it",
+    "A man should be the provider and earn equal to or more than his partner",
+    "You can never feel secure in a job working for someone else",
+    "There is never enough money",
+    "I don't need much to be happy",
+    "As a woman, make sure you're good on your own - don't need a man to support you",
+    "If you set expectations, you'll only be disappointed",
+    "Hard work and grinding is how you handle financial problems",
+    "Marriage is a business transaction that requires financial alignment first"
+  ],
+  "relationship_dynamics": [
+    "Parent-child dynamic: Mindy manages, tracks, and questions while Victor avoids and gets defensive",
+    "Withholding marriage as leverage for financial change",
+    "Independence as protection: Both operate as individuals rather than a financial unit",
+    "Different life stages creating misalignment: She's established at 39, he's 'figuring it out' at 25",
+    "Incompatible visions: He wants 'simple life,' she explicitly does not",
+    "Emotional labor imbalance: She initiates 100% of money conversations",
+    "Silent resentment building: 6 years of unmet expectations without clear boundaries"
+  ],
+  "breakthroughs_or_insights": [
+    "Victor connecting his 'money comes and goes' belief to his grandfather losing everything in a bad business deal",
+    "Mindy realizing she doesn't set expectations because she fears the consequences if they're not met",
+    "Victor recognizing he didn't communicate his job decision as a partnership move to support Mindy",
+    "Mindy articulating specific expectations: prepared for meetings, know your numbers, monthly financial meetings",
+    "Both acknowledging they need to function as a 'professional organization' not mom-and-child",
+    "Mindy connecting marriage refusal directly to financial partnership concerns: 'That's why we're not married'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Partners don't know their combined household income despite living together",
+      "product_implication": "Automatic household income aggregation view that shows combined earning power without requiring manual entry"
+    },
+    {
+      "signal": "Self-employed partner has no visibility into business cash flow or upcoming income",
+      "product_implication": "Business income forecasting tool that tracks client payments and predicts monthly revenue based on patterns"
+    },
+    {
+      "signal": "No system for regular financial check-ins leads to avoidance and conflict",
+      "product_implication": "Automated monthly money meeting scheduler with pre-populated agenda and key numbers to discuss"
+    },
+    {
+      "signal": "Emergency fund adequacy is unclear relative to upcoming income loss",
+      "product_implication": "Runway calculator that shows 'months of coverage' based on current savings and projected expenses, with scenario modeling for income changes"
+    },
+    {
+      "signal": "One partner obsessively tracks while other has zero visibility",
+      "product_implication": "Shared dashboard with role-based views - summary view for less engaged partner, detailed view for tracker"
+    },
+    {
+      "signal": "Investment contributions at zero despite adequate income",
+      "product_implication": "Automatic investment gap alert showing potential wealth building based on current surplus, with one-click setup"
+    },
+    {
+      "signal": "Self-employed user has tax debt from poor planning",
+      "product_implication": "Quarterly tax set-aside calculator for self-employed income with automatic savings sweeps"
+    },
+    {
+      "signal": "Partners need preparation before money conversations",
+      "product_implication": "Pre-meeting summary sent to both partners showing key metrics, changes since last meeting, and discussion prompts"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_175_I_make_5x_my_bfs_salarybut_Im_about_to_lose_my_job.txt",
+    "input_tokens": 17809,
+    "output_tokens": 2943,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

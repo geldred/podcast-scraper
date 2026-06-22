@@ -1,0 +1,217 @@
+{
+  "episode_title": "I feel like the parent in our marriage. And I hate it.",
+  "people": {
+    "names": [
+      "Nicole",
+      "Matt",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple together 9 years. Nicole is 41, Matt is 37. Combined gross income ~$264,000/year. Matt is a recovering alcoholic (5 years sober), former actor/waiter who transitioned to tech during COVID. Nicole has corporate career. They've dealt with deaths in family, Matt's alcoholism, and career difficulties. Nicole has been the financial 'parent' for entire relationship."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Matt defers all financial responsibility and decision-making to Nicole, treating money management as something to be avoided rather than engaged with",
+      "evidence": "I'm scared of money, to be honest... My reaction is to back away from all things money related because I'm scared.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Compulsive account monitoring",
+      "description": "Nicole checks financial accounts multiple times daily despite having ample money, driven by anxiety rather than necessity",
+      "evidence": "When was the last time you logged into your account on your phone? 'Right before we got on the line.' How many hours? 'One.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Parent-child financial dynamic",
+      "description": "One partner takes full responsibility while the other passively follows, creating resentment and lack of partnership",
+      "evidence": "It's like parent-child. I hate it... I don't think that's a healthy relationship for partners. It puts me in a position to have to feel like I'm the boss.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Emotional spending as coping mechanism",
+      "description": "Matt uses shopping as emotional regulation, replacing alcohol with purchasing behavior",
+      "evidence": "I could spend more time going through regular finance stuff... Add to cart... Do less of emotional shopping.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Earn-it-spend-it cycle",
+      "description": "Despite increased income, Matt continues living paycheck-to-paycheck mentally, unable to save or plan ahead",
+      "evidence": "I have a really hard time getting out of this mindset of earn it, spend it. I've got addiction issues... And that all adds up to how I spend my money.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Manual payment as control mechanism",
+      "description": "Both partners manually pay credit cards monthly despite knowing automation exists, using the friction as a form of perceived control",
+      "evidence": "I like to intervene and do it manually. I feel like I'm taking more control of it.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Surveillance-based trust",
+      "description": "Nicole monitors Matt's financial accounts to verify he's doing what he said, creating distrust cycle",
+      "evidence": "I'll check in to see if it's updated. I'll check in to see if he's where he told me he is, if the savings looks like what we've talked about, and if the credit cards are paid off.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Matt continues behaving like a struggling waiter despite having stable tech income for over a year",
+      "evidence": "What I'm already hearing is certain behaviors that are more indicative of someone just starting out their career, someone in a career with really variable income... But you're not in that situation anymore."
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Matt anchors his financial identity to his lowest earning period, unable to update self-concept",
+      "evidence": "I was 32 or 33 feeling like I was 21... Because I was living off tips, paycheck-to-paycheck, not setting anything aside."
+    },
+    {
+      "bias": "Scarcity mindset despite abundance",
+      "manifestation": "Nicole feels perpetually broke despite having $420K net worth and $264K income",
+      "evidence": "There's tension because we always feel broke, even though we have tons of money."
+    },
+    {
+      "bias": "Catastrophizing / Availability heuristic",
+      "manifestation": "Nicole's financial anxiety driven by vivid memory of relatives' financial decline in retirement",
+      "evidence": "If I don't invest as much as possible, then I might end up– 'Living under a bridge.'... seeing people I know and relatives get to their retirement and not be in the position that they thought they were going to be in."
+    },
+    {
+      "bias": "Illusion of control",
+      "manifestation": "Both believe manual payments and constant checking gives them more control, when it actually creates more anxiety and friction",
+      "evidence": "No one's into control over money as much as I am... If work is constant anxiety over money, even as a person who has money, then, yes, it is working so good."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Matt contributes minimal amount to 401K ($300/month) despite making $6,000/month, prioritizing current comfort over future security",
+      "evidence": "He was worried about if that was going to leave him enough money afterwards. So we started there."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around financial capability",
+      "description": "Matt feels diminished and unworthy due to years of financial struggle, leading to avoidance of money topics",
+      "trigger": "Any reminder of financial responsibility or comparison to Nicole's competence"
+    },
+    {
+      "dynamic": "Resentment from asymmetric responsibility",
+      "description": "Nicole resents being the only adult in financial matters while Matt enjoys the lifestyle she enables",
+      "trigger": "Discovering Matt's financial mistakes (like the interest charge) that contradict his promises"
+    },
+    {
+      "dynamic": "Fear-based over-saving",
+      "description": "Nicole's aggressive investment (20% of income) driven by terror of ending up like struggling relatives, not rational planning",
+      "trigger": "Memories of family members selling homes and shopping at Walmart sales in retirement"
+    },
+    {
+      "dynamic": "Gratitude masking unresolved patterns",
+      "description": "Both express deep love and gratitude for each other, which may allow problematic financial dynamics to persist",
+      "trigger": "Emotional moments where appreciation overshadows behavioral accountability"
+    },
+    {
+      "dynamic": "Identity crisis from career transition",
+      "description": "Matt struggles to update his self-concept from 'struggling artist' to 'successful tech professional'",
+      "trigger": "Any situation requiring him to behave as someone with stable income and financial capability"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Matt only contributing $300/month to 401K despite $6,000/month income",
+      "root_cause": "Identity anchored to struggling waiter days; fear of not having enough in checking despite stable income",
+      "evidence": "Matt, you're only putting 300 bucks a month in? Why? 'I don't have a good answer for you.'"
+    },
+    {
+      "misstep": "Paying credit card interest due to manual payment failures",
+      "root_cause": "Avoidance behavior combined with false belief that manual control is superior to automation",
+      "evidence": "I saw that he had a credit card interest payment that got charged... You told me that you paid your credit card off in full."
+    },
+    {
+      "misstep": "Years of enabling Matt's underearning",
+      "root_cause": "Nicole covered shortfalls without consequences, removing urgency for Matt to change",
+      "evidence": "Because there were no consequences. Because he would fall short, and I would pay for the thing, and we'd get to still go on the trips."
+    },
+    {
+      "misstep": "Nicole starting retirement savings at 32 and now over-correcting with anxiety",
+      "root_cause": "Delayed start created scarcity mindset leading to obsessive saving behavior rather than balanced approach",
+      "evidence": "I also got started late, so I'm trying to max out and catch up because I didn't really start saving for retirement until I was 32."
+    }
+  ],
+  "money_scripts": [
+    "I'm not worthy of saving money for myself",
+    "Money is scary and overwhelming",
+    "I'll end up living under a bridge if I don't save aggressively",
+    "If I make enough money, I won't have to think about it",
+    "Manual control equals safety",
+    "Being a waiter/actor means failing at life",
+    "I'm not a numbers person",
+    "It's never the right time to judge my finances",
+    "I need to catch up because I started late",
+    "You can only relax about money when you have more of it"
+  ],
+  "relationship_dynamics": [
+    "Parent-child dynamic where Nicole manages, Matt complies (or doesn't)",
+    "Enabling pattern - Nicole covered Matt's shortfalls for years, removing consequences",
+    "Surveillance-based trust - Nicole checks Matt's accounts to verify his claims",
+    "Power imbalance from historical income disparity now shifting but patterns remain",
+    "Addict-enabler dynamic transferred from alcohol to money",
+    "Nicole as the 'driver' with Matt as passive passenger enjoying the ride",
+    "Deep love and gratitude coexisting with frustration and resentment",
+    "Different financial literacy levels creating communication barriers"
+  ],
+  "breakthroughs_or_insights": [
+    "Matt recognizing his fear of money and avoidance behavior explicitly",
+    "Nicole realizing her constant account checking creates anxiety rather than safety",
+    "Both setting up automated credit card payments live during the session",
+    "Matt connecting his diminished self-worth to financial avoidance",
+    "Nicole expressing pride in Matt's transformation while he received it",
+    "Recognition that income increase didn't change underlying behaviors - 'bad habits with more money'",
+    "Matt acknowledging he can see himself in Nicole's uncle's denial patterns",
+    "Compound interest visualization showing Nicole's path to $4.9M+ reducing her scarcity fears",
+    "Reframing from 'I need to double my income' to 'I need to update my identity'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Manual credit card payments leading to missed payments and interest charges",
+      "product_implication": "Prominent autopay setup wizard with clear benefits explanation; alerts when autopay is not enabled"
+    },
+    {
+      "signal": "One partner monitoring another's accounts for trust/verification",
+      "product_implication": "Shared household dashboard with activity transparency that doesn't feel like surveillance; joint goal tracking"
+    },
+    {
+      "signal": "Checking accounts multiple times daily driven by anxiety",
+      "product_implication": "Configurable check-in schedules with 'all clear' summaries; friction for excessive checking; weekly digest option"
+    },
+    {
+      "signal": "No understanding of whether retirement savings is 'enough'",
+      "product_implication": "Built-in retirement projection calculator showing compound growth over time; personalized 'on track' indicators"
+    },
+    {
+      "signal": "Different financial literacy levels causing communication breakdowns",
+      "product_implication": "In-app glossary and educational tooltips; 'explain this to me' feature for shared account discussions"
+    },
+    {
+      "signal": "401K contributions set too low due to fear of running out of checking balance",
+      "product_implication": "Cash flow simulator showing safe contribution levels; 'what if' tool for increasing retirement contributions"
+    },
+    {
+      "signal": "Income identity lag - behavior doesn't update when income increases",
+      "product_implication": "Income milestone celebrations; prompts to revisit savings rates after raises; behavioral nudges based on income changes"
+    },
+    {
+      "signal": "Couples with asymmetric financial engagement need different interfaces",
+      "product_implication": "Role-based views - detailed for engaged partner, simplified/gamified for reluctant partner"
+    },
+    {
+      "signal": "Fear of 'ending up like relatives' driving over-saving anxiety",
+      "product_implication": "Scenario modeling showing current trajectory vs. feared outcomes; peace-of-mind projections"
+    },
+    {
+      "signal": "Emotional spending patterns replacing other addictive behaviors",
+      "product_implication": "Cooling-off periods for purchases; spending pattern analysis flagging emotional triggers; alternative coping suggestions"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_113_I_feel_like_the_parent_in_our_marriage_And_I_hate_it.txt",
+    "input_tokens": 17585,
+    "output_tokens": 3127,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

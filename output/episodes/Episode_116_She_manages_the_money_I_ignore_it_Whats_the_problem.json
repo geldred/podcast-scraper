@@ -1,0 +1,169 @@
+{
+  "episode_title": "She manages the money, I ignore it. What's the problem?",
+  "people": {
+    "names": [
+      "Carrie",
+      "Taylor",
+      "Ramit Sethi"
+    ],
+    "context": "Unmarried couple, both 33, together 8 years, no kids, living outside Nashville. Combined income ~$212k/year. Carrie is a project manager/scrum master earning more (~$10,733/month), Taylor works in music/lighting industry (~$7,000/month after recent income increase from <$40k). Taylor lost his father at 24, shortly before meeting Carrie, and has undergone therapy for mental health."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Taylor completely defers all financial decisions and management to Carrie, positioning himself as a 'helper' rather than an equal partner",
+      "evidence": "When asked about his role, Taylor said: 'I'm very much so the southern man... Carrie's the planner.' He also described himself as 'The helper.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Pursuit-distance dynamic around money conversations",
+      "description": "Carrie repeatedly initiates money discussions while Taylor withdraws, causing Carrie to intensify her pursuit through more questions and logistics",
+      "evidence": "Carrie: 'I feel like I've tried a lot of different avenues to make it exciting, or to ask a question, or to draw him in, and he gets really excited about the dream planning... But then when I start delving into the details, it's a complete shutdown and block.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Dream-to-logistics shutdown",
+      "description": "Taylor engages enthusiastically with financial dreams but disengages when conversations turn to practical planning",
+      "evidence": "Carrie describing the beach house example: 'And I'll say, that is cool... What would it look like to get there? And he's like, I don't want to do that. Just like, it would be cool. He's like, why can't you just say that.'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Spending as grief response",
+      "description": "Taylor used spending money as a coping mechanism for unprocessed grief and mortality awareness after his father's death",
+      "evidence": "Taylor: 'When Dad crazily, just out of the blue passed away randomly, one Tuesday, I was like, oh my God, I have no choice. Dad was right... It just completely elevated the 'can't take it with you when you go'. And I think that there's been so many times in my life in the last eight years that instead of not spending money, I spent money.'",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Over-saving without investing",
+      "description": "Taylor saves 30% of income but invests 0%, reflecting family messaging about savings without modern financial education",
+      "evidence": "Taylor: 'I think investing to me means just putting money in your savings account, but that's clearly not.' Ramit: 'Who taught you that?' Taylor: 'Mom and dad.'",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Taylor maintains the financial arrangement where Carrie handles everything because it's comfortable and familiar, despite recognizing it doesn't serve the relationship",
+      "evidence": "Carrie on her whisper: 'He is comfortable with the way things are, and I already do it all.'"
+    },
+    {
+      "bias": "Present bias (hyperbolic discounting)",
+      "manifestation": "Taylor prioritizes immediate spending and experiences over long-term financial planning, influenced by mortality salience from losing his father and others",
+      "evidence": "Taylor: 'Better enjoy your life now because you won't get to when you're dead. Get rid of it. You might as well get rid of it and buy some things while you're here.'"
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Taylor's view of what's financially impressive is anchored to his small-town upbringing, leading him to be overly impressed by moderate numbers",
+      "evidence": "Taylor on their $113k net worth: 'I mean, $113,000 looks amazing to me, but that's just the small town in me.'"
+    },
+    {
+      "bias": "Learned helplessness",
+      "manifestation": "Taylor believes he cannot learn or engage with finances despite having expertise in complex technical systems",
+      "evidence": "Taylor: 'And I don't know how to take down my walls of fear when talking about money. I have no idea how to do that.' (Despite managing 288 lighting fixtures and knowing 'every spec on every single one of them')"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Fear and terror response to money",
+      "description": "Taylor experiences intense fear when engaging with finances, triggering avoidance behaviors",
+      "trigger": "Any detailed financial conversation or planning beyond abstract dreaming"
+    },
+    {
+      "dynamic": "Self-disappointment and shame",
+      "description": "Taylor feels deep disappointment in himself for not being an equal financial partner, which paradoxically may reinforce avoidance",
+      "trigger": "Hearing Carrie articulate the impact of his disengagement"
+    },
+    {
+      "dynamic": "Resentment building from unequal burden",
+      "description": "Carrie experiences frustration and exhaustion from carrying sole financial responsibility, reaching 'wits end'",
+      "trigger": "Years of attempts to engage Taylor being met with 'I don't care. Just do whatever you want to do.'"
+    },
+    {
+      "dynamic": "Mother-child dynamic anxiety",
+      "description": "Carrie fears becoming a maternal figure in the relationship by being the sole decision-maker",
+      "trigger": "Having to tell Taylor what to do financially, making all decisions unilaterally"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Taylor investing 0% despite 30% savings rate",
+      "root_cause": "Conflation of saving and investing due to lack of financial education; family messages only emphasized 'having money in savings'",
+      "evidence": "Ramit: 'I'm looking at your investments, your own money, you're investing $0. Zero... But I want to point this out to you. This is your family's influence.'"
+    },
+    {
+      "misstep": "Eight years together without ever reviewing combined finances",
+      "root_cause": "Taylor's avoidance and Carrie's accommodation of that avoidance created a pattern where joint financial planning never happened",
+      "evidence": "Carrie: 'So we filled out the conscious spending plan together, and that was the first time, legitimately, that I have been able to get him to sit down... we had never talked about our–'"
+    },
+    {
+      "misstep": "Years of 'lighting money on fire' in Taylor's 20s",
+      "root_cause": "Unprocessed grief after father's death combined with internalized belief that you 'can't take it with you'",
+      "evidence": "Taylor: 'If you had to describe the way that you treated money, let's say from college until your mid-20s, how would you describe it?' 'Lighting it on fire every chance I got.'"
+    }
+  ],
+  "money_scripts": [
+    "You can't take it with you when you go - so spend it now",
+    "Money is the root of evil",
+    "You just need a roof over your head and a little cash",
+    "Make sure you got enough money in your savings (but not investments)",
+    "Men do physical labor; women manage household money",
+    "If you don't talk about money problems, they don't exist",
+    "Being interested in money planning is not masculine",
+    "Caring about financial details means you can't enjoy dreaming",
+    "The person who earns more should handle more responsibility"
+  ],
+  "relationship_dynamics": [
+    "One partner controls all finances while the other completely avoids engagement",
+    "Pursuer-distancer pattern: Carrie pursues money conversations, Taylor distances",
+    "Helper-boss dynamic creating parent-child roles rather than equal partnership",
+    "Carrie accommodates Taylor's avoidance while building resentment",
+    "Pattern of Carrie showing up alone for important tasks (screening interview)",
+    "Marriage delayed due to unresolved financial communication issues",
+    "Taylor uses words/reassurance as substitute for action ('everything will be okay')"
+  ],
+  "breakthroughs_or_insights": [
+    "Taylor connecting his competence and confidence in his career (288 lights, every spec) to the possibility of feeling that way about money",
+    "Recognition that the conscious spending plan exercise was the first time in 8 years they discussed finances together - and it felt great",
+    "Carrie realizing her 'peppering with questions' approach is counterproductive and driven by her own whisper/fear",
+    "Taylor understanding that his avoidance reflects family patterns visible in the actual numbers (30% savings, 0% investing)",
+    "Both recognizing they respond to each other's 'whispers' rather than actual words",
+    "Taylor's realization: 'Just by having a simple conversation about numbers can propel us to a higher ground so easily... Why the hell wouldn't we do that?'",
+    "Taylor acknowledging: 'If I don't [use accessible resources to learn], that's just a sign of laziness'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couples who have never reviewed finances together despite years of cohabitation",
+      "product_implication": "Guided 'first time together' financial review experience with prompts, celebration of completion, and low-pressure conversation starters"
+    },
+    {
+      "signal": "One partner saves but doesn't invest due to knowledge gap",
+      "product_implication": "Educational nudges that distinguish saving vs investing; one-click investment automation suggestions based on existing savings behavior"
+    },
+    {
+      "signal": "Fear and avoidance triggered by detailed financial discussions",
+      "product_implication": "Progressive disclosure of financial details; 'dream first, details later' planning mode; celebratory/positive framing rather than deficit-focused"
+    },
+    {
+      "signal": "Partner who only engages with aspirational financial goals, not logistics",
+      "product_implication": "Vision board or goal visualization feature that seamlessly connects dreams to automated savings/investment plans without requiring deep engagement"
+    },
+    {
+      "signal": "Unequal financial visibility between partners",
+      "product_implication": "Shared dashboard with read-only or progressive access levels; 'equal partner' mode that assigns specific tasks to each person"
+    },
+    {
+      "signal": "Need for scheduled, recurring financial conversations",
+      "product_implication": "Built-in 'money date' scheduler with agenda templates, conversation prompts, and progress tracking"
+    },
+    {
+      "signal": "Disconnect between income level and financial confidence",
+      "product_implication": "Contextual benchmarking that celebrates progress ('You're saving more than 70% of people your age') to build confidence"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_116_She_manages_the_money_I_ignore_it_Whats_the_problem.txt",
+    "input_tokens": 20624,
+    "output_tokens": 2768,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

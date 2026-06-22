@@ -1,0 +1,205 @@
+{
+  "episode_title": "We bought our dream house. Now we're drowning.",
+  "people": {
+    "names": [
+      "Jason",
+      "Katie",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Jason (38) and Katie (36), living in Minnesota with a 9-month-old daughter. Combined income of $246,000/year. Both work at the same content creation company. Trapped in a decade-long debt cycle despite high income, with $30,000 in consumer debt remaining plus $380,000 mortgage. 83% of income goes to fixed costs."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Minimum payment mentality",
+      "description": "Consistently choosing minimum payments on debt to preserve perceived cashflow, extending debt repayment for years and accumulating interest",
+      "evidence": "\"I guess do the minimum payment.\" \"Y'all love a minimum, huh?\" \"I know. It's so dumb.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Lifestyle inflation through monthly payment framing",
+      "description": "Evaluating purchases based on whether the monthly payment 'fits' rather than total cost of ownership",
+      "evidence": "\"And then as our income grew, I feel like we're like, 'It can fit. The monthly payment can fit.' And we just kept adding things on as we paid things off.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Debt cycling after payoff",
+      "description": "Repeatedly paying off debt only to immediately accumulate new debt on major purchases",
+      "evidence": "\"Every time you have paid off your debt, you've gotten right back into debt. Why is it going to be any different this time?\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Hyper-granular tracking without strategic action",
+      "description": "Maintaining 84 budget categories and tracking every transaction while missing big-picture financial problems",
+      "evidence": "\"So you're tracking extremely intentionally... But by tracking every single number very, very carefully, they actually do not zoom out and look at the big picture.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Permission-seeking for purchases",
+      "description": "Katie asks Jason for approval on purchases, mirroring her childhood dynamic of asking her father",
+      "evidence": "\"We both had the same, like, 'Oh, can we get it,' kind of thing. And Jason's like, 'This is exactly where you get it from.'\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-sacrificing spending behavior (maternal)",
+      "description": "Redirecting personal spending allocations to child-related expenses and viewing self-denial as virtuous",
+      "evidence": "\"He even set money in our budget for me to get clothes for myself postpartum, and slowly I ate away from that budget, not for clothes for myself, but for things for her daughter.\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing immediate gratification (furniture, car upgrades, windows) over long-term financial security despite knowing better",
+      "evidence": "\"Instant gratification. That I got what I wanted when I asked for it.\""
+    },
+    {
+      "bias": "Anchoring on monthly payments",
+      "manifestation": "Evaluating affordability based on monthly payment size rather than total cost, leading to chronic debt accumulation",
+      "evidence": "\"We thought about it as, well, we can afford the minimum. And that's what got us here.\""
+    },
+    {
+      "bias": "Optimism bias / Planning fallacy",
+      "manifestation": "Believing future behavior will magically change once external circumstances change, without addressing root causes",
+      "evidence": "\"It's going to be.\" \"It has to be.\" Ramit: \"I hate to say it, but that was probably the least convincing answer I've ever heard.\""
+    },
+    {
+      "bias": "Narrative fallacy",
+      "manifestation": "Justifying purchases through culturally prescribed stories ('need a house to start a family', 'need SUV for baby') without questioning assumptions",
+      "evidence": "\"We're ready to start a family. This is story that we are all fed in America basically from the day we're born.\""
+    },
+    {
+      "bias": "Illusion of control",
+      "manifestation": "Believing that meticulous tracking of 84 budget categories provides financial control despite worsening outcomes",
+      "evidence": "\"I think it gives us control of what we do have, and it allows us to not overspend.\""
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Maintaining $475/month in subscriptions despite debt because they've always had them, not cutting despite tracking capability",
+      "evidence": "\"You spend $475 a month on subscriptions. If you were going to cut them by having each one laid out in a granular fashion, you would've cut them.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Exhaustion from constant money vigilance",
+      "description": "Daily transaction-level conversations create fatigue and anxiety rather than security",
+      "trigger": "Every purchase, no matter how small, requires discussion and justification"
+    },
+    {
+      "dynamic": "Fear-driven decision paralysis",
+      "description": "AI-related job insecurity creates anxiety but doesn't translate into protective action like building emergency fund",
+      "trigger": "Industry disruption and both spouses working at same company"
+    },
+    {
+      "dynamic": "Shame and guilt around spending",
+      "description": "Katie feels guilty about personal spending and frames self-denial as virtue",
+      "trigger": "Wanting anything for herself triggers guilt response"
+    },
+    {
+      "dynamic": "Generational pattern recognition distress",
+      "description": "Katie experiences emotional breakthrough realizing she's repeating her mother's patterns",
+      "trigger": "Ramit pointing out the permission-seeking and self-sacrifice parallels"
+    },
+    {
+      "dynamic": "Hopelessness masked as planning",
+      "description": "Creating detailed future projections as coping mechanism while feeling stuck in present cycle",
+      "trigger": "Debt load feeling insurmountable despite high income"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Buying 2,900 sq ft 'dream house' immediately after becoming debt-free",
+      "root_cause": "Emotional decision driven by cultural narrative ('ready to start a family') and 'rose-colored glasses' rather than strategic planning",
+      "evidence": "\"We walked in and we were like-- we had rose-colored glasses. We were just starstruck by this house.\""
+    },
+    {
+      "misstep": "Financing $55,000 in windows based on salesperson's equity claims",
+      "root_cause": "Taking financial advice from someone with misaligned incentives, anchoring on monthly payment",
+      "evidence": "\"And he really convinced us that it would add equity to our house.\" \"Don't take financial advice from window guys.\""
+    },
+    {
+      "misstep": "Purchasing $62,000 top-trim SUV for a baby",
+      "root_cause": "Lifestyle inflation justified through parenthood narrative",
+      "evidence": "\"We went for the top trim. All the bells and whistles.\""
+    },
+    {
+      "misstep": "Opening retail credit card for $15-20k furniture purchase",
+      "root_cause": "Failing to plan for total cost of ownership when buying house; seduced by deferred interest",
+      "evidence": "\"We need to fill the house. How much did the furniture cost in total? Oh man. Probably 15,000.\""
+    },
+    {
+      "misstep": "Maintaining $475/month in subscriptions while in debt with no emergency fund",
+      "root_cause": "Micro-tracking creates illusion of control while avoiding meaningful cuts",
+      "evidence": "\"You've structurally set yourselves up to play small.\""
+    }
+  ],
+  "money_scripts": [
+    "We can't afford it (despite evidence to contrary)",
+    "If the monthly payment fits, we can afford it",
+    "A house is necessary to start a family",
+    "Bigger house = better life for children",
+    "Self-sacrifice is virtuous (especially for mothers)",
+    "As long as money is coming in and we spend less going out, we're okay",
+    "Tracking every penny means we're being responsible",
+    "External circumstances need to change before we can change",
+    "We need to give our children what we didn't have",
+    "If I ask for permission, then it's okay to spend"
+  ],
+  "relationship_dynamics": [
+    "Katie seeks permission from Jason mirroring her childhood dynamic with her father",
+    "Jason acts as financial gatekeeper, controlling spending decisions",
+    "Both partners reinforce each other's blind spots rather than providing counterbalance",
+    "Daily money conversations create transactional rather than strategic communication",
+    "Shared employment at same company creates concentrated risk neither addresses",
+    "Katie adopts martyr role around personal spending while Jason dreams about purchases",
+    "Both externalize responsibility for financial patterns to circumstances rather than choices"
+  ],
+  "breakthroughs_or_insights": [
+    "Katie realizes she's repeating her mother's pattern of asking permission and self-sacrifice: \"I'm realizing that I'm repeating a cycle that I did growing up as a child\"",
+    "Jason recognizes his parents' mixed money messages now showing up in his behavior: \"It sounds very similar. I know.\"",
+    "Both realize their detailed tracking isn't actually working: \"We talk about it, but we're not really communicating effectively about it\"",
+    "Discovery that they have $1,000+ unallocated monthly that could accelerate debt payoff",
+    "Understanding that waiting for 'external circumstances to change' won't create behavior change",
+    "Jason admits he's \"done\" with the debt cycle and ready to change",
+    "Recognition that 'cashflow thinking' prevents building wealth"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Users track obsessively at transaction level but miss strategic picture",
+      "product_implication": "Dashboard that prominently shows key ratios (fixed costs %, savings rate) before detailed transactions; alert when ratios are unhealthy regardless of transaction tracking"
+    },
+    {
+      "signal": "Couples need different conversation types - strategic vs. tactical",
+      "product_implication": "Separate views for 'big picture review' vs. 'transaction detail'; guided monthly money meeting template that starts with goals before numbers"
+    },
+    {
+      "signal": "Users don't calculate total cost of ownership for major purchases",
+      "product_implication": "TCO calculator for big purchases that includes financing costs, maintenance, insurance; comparison to investment alternative"
+    },
+    {
+      "signal": "Permission-seeking creates friction and power imbalance",
+      "product_implication": "Individual 'guilt-free spending' accounts with agreed limits that don't require approval; notifications only when approaching limit, not for each transaction"
+    },
+    {
+      "signal": "Users don't connect lifestyle inflation to debt cycles",
+      "product_implication": "Visual timeline showing debt payoff followed by new debt accumulation; pattern detection with gentle prompts before major financed purchases"
+    },
+    {
+      "signal": "Emergency fund inadequacy not felt as urgent despite high risk",
+      "product_implication": "Risk score that factors in household concentration (same employer), industry volatility, and months of runway; scenario modeling for job loss"
+    },
+    {
+      "signal": "Subscription creep despite detailed tracking",
+      "product_implication": "Subscription audit tool that shows total monthly spend prominently; one-click cancellation recommendations based on usage data"
+    },
+    {
+      "signal": "Users allocate for guilt-free spending but don't actually spend it",
+      "product_implication": "Spending encouragement for under-utilized guilt-free categories; reallocation suggestions for unused funds"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_227_We_bought_our_dream_house_Now_were_drowning.txt",
+    "input_tokens": 27670,
+    "output_tokens": 2992,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

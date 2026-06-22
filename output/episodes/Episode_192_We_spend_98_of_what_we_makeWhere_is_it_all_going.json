@@ -1,0 +1,215 @@
+{
+  "episode_title": "We spend 98% of what we make—Where is it all going?",
+  "people": {
+    "names": [
+      "Justin",
+      "Deepika",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple with a 2.5-year-old son. Justin (40) works in event services for a union, Deepika (32) works in business/consulting. Combined household income $260,000/year. Living in Queens, NY with extremely low rent ($1,650). Both came from families where money was controlled by church/family, leaving them without financial education or autonomy."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Chronic financial avoidance masked as confusion",
+      "description": "Both partners claim inability to identify spending issues despite years of trying, using 'we don't know' as a shield against making difficult decisions",
+      "evidence": "We've looked at our credit card statements time and time again. We cannot figure out what is causing the revolving cycle of debt.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Byzantine financial systems as avoidance mechanism",
+      "description": "Creating overly complex money systems (100% of one paycheck to savings, then using savings to pay credit cards) that obscure actual cash flow",
+      "evidence": "What we end up doing is tapping into the savings to pay the credit card bill, which, essentially, we're just taking Justin's paycheck and using it to pay the expenses that we have.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Analysis paralysis on minor decisions while ignoring major ones",
+      "description": "Debating small expenses for years while letting large fixed costs go unexamined",
+      "evidence": "How long have you two been debating this Times Square thing? 11 years.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Resource proximity without utilization",
+      "description": "Having financial education resources available but not using them despite ongoing money stress",
+      "evidence": "Everybody, look at this book. It's so pristine. There's not one mark. It's never been opened. There's never been oxygen between those pages.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Forgetting income sources as self-protective mechanism",
+      "description": "Failing to account for significant additional income ($50k/year) in financial planning, treating it as if it doesn't exist",
+      "evidence": "I get a bonus once a year. I also do consulting on the side... An extra 50,000... I'd forgotten I do consulting on the side.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Gendered financial division enabling avoidance",
+      "description": "Wife handles all day-to-day finances while husband remains disengaged, creating unhealthy dynamic where one worries and one avoids",
+      "evidence": "Deepika is the one who manages the money, but even she admits she's not particularly good at it. Justin, you're not involved in the day-to-day finances.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Maintaining ineffective financial systems for years despite clear evidence they don't work, including the parking situation, insurance policies, and savings strategy",
+      "evidence": "How many years has that been going on? It's been about two, two and a half years."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Justin prioritizes immediate comfort (driving to work, current lifestyle) over long-term financial health",
+      "evidence": "I never focused on future stuff. I've always focused on what happens now."
+    },
+    {
+      "bias": "Mental accounting error",
+      "manifestation": "Treating money in savings account as separate from spending money, leading to a shell game where savings gets depleted monthly",
+      "evidence": "We were confused, like, how do you value it?... 100% of Justin's paycheck goes into our savings account... We thought it might be a good way to boost our savings."
+    },
+    {
+      "bias": "Anchoring on scarcity",
+      "manifestation": "Despite $260k income, still operating with poverty mindset and feeling 'middle class' or paycheck-to-paycheck",
+      "evidence": "It doesn't feel like a lot... It really feels like we are the epitome of middle class."
+    },
+    {
+      "bias": "Learned helplessness",
+      "manifestation": "Believing problems are unsolvable because past attempts haven't worked, despite not having tried basic approaches",
+      "evidence": "It seems like the folks around us have been able to figure this out and we just haven't. And maybe the answer's so obvious– it's right in front of me."
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Continuing to invest time and emotional energy in family business despite toxic dynamics and lack of progress for 15 years",
+      "evidence": "15 years... Me, my brother, and my family bought this building... finally when we finally did pay it off, all of us went our separate ways."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Worrier-avoider polarization",
+      "description": "Deepika carries all financial anxiety while Justin remains blissfully unbothered, creating resentment and enabling continued avoidance",
+      "trigger": "Any discussion about future financial planning or current spending decisions"
+    },
+    {
+      "dynamic": "Shame around not knowing",
+      "description": "Both partners express embarrassment about their financial confusion compared to peers, but this shame prevents them from seeking help or education",
+      "trigger": "Comparing themselves to others who seem to have 'figured it out'"
+    },
+    {
+      "dynamic": "Guilt about personal spending",
+      "description": "Deepika cannot allow herself to spend on personal items without intense guilt, viewing any self-expenditure as taking from family goals",
+      "trigger": "Any consideration of personal purchases like manicures or handbags"
+    },
+    {
+      "dynamic": "Liberation through education",
+      "description": "Both experience significant emotional relief and excitement when finally understanding their numbers clearly",
+      "trigger": "Completing the conscious spending plan accurately and seeing 49% fixed costs"
+    },
+    {
+      "dynamic": "Fear of structure/order",
+      "description": "Justin describes feeling order in finances as 'scary' because it's unfamiliar, suggesting comfort in chaos",
+      "trigger": "Successfully organizing finances and feeling in control"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Purchasing custom whole life insurance policies costing $1,400/month",
+      "root_cause": "Lack of financial education about insurance products combined with being sold by someone they trusted",
+      "evidence": "We have two custom whole life policies and term insurance... the face... I'm trying to control my rage."
+    },
+    {
+      "misstep": "Paying $1,000+/month for parking and transportation to drive to Times Square",
+      "root_cause": "Prioritizing convenience and comfort over financial optimization, plus identity attachment to driving",
+      "evidence": "It costs $30 a day to park there. With toll and gas, you can add on $10 on top of that."
+    },
+    {
+      "misstep": "Owning four vehicles as a two-person household",
+      "root_cause": "Impulsive purchases, lack of planning, inability to make decisive choices about assets",
+      "evidence": "You have four cars with two people? Yeah. It's a long story."
+    },
+    {
+      "misstep": "Family business with no legal structure, free-living relatives, and no ROI after 15 years",
+      "root_cause": "Family obligation overriding financial logic, inability to set boundaries, avoidance of conflict",
+      "evidence": "I tried to talk to him, but he doesn't want to pay. So he just wants to stay for free... And you were like, 'Okay.'"
+    },
+    {
+      "misstep": "Contributing only 2-4% to 401k despite high income",
+      "root_cause": "No education about compound growth, feeling like they can't afford more, not prioritizing future",
+      "evidence": "I think mine was, 2% or 4%... Mine was about the same."
+    }
+  ],
+  "money_scripts": [
+    "Money is for rich people, and you have to work super hard to get it",
+    "The only way to get more money is to grind harder and work more hours",
+    "We are middle class no matter how much we earn",
+    "The second you get a dollar, you should spend it on something that brings joy",
+    "I don't deserve to spend money on myself",
+    "Women should handle household finances but sacrifice their own needs",
+    "Family obligations override personal financial health",
+    "We weren't allowed to have dreams",
+    "If there's money in the checking account, it's spendable",
+    "Keeping money visible means it will get spent",
+    "Financial education is for other people who have time"
+  ],
+  "relationship_dynamics": [
+    "Classic worrier-avoider dynamic where Deepika manages money and stresses while Justin remains disengaged and happy",
+    "Deepika 'takes on the weight of the world' in all areas including finances, enabling Justin's avoidance",
+    "Both partners went from families with extreme financial control (church, parents taking income) to having no financial role models",
+    "Justin's family ties create ongoing financial drain (brother living rent-free, money given to family church)",
+    "Lack of shared financial vision - Deepika thinks about future, Justin thinks about now",
+    "Deepika leads financial changes while Justin follows, maintaining the dynamic even as they improve",
+    "Shared trauma of financial control in early marriage creates bond but also shared avoidance patterns"
+  ],
+  "breakthroughs_or_insights": [
+    "Discovering their fixed costs were 49% not 98% after correcting double-counting - 'Wow. I don't even have words right now.'",
+    "Realizing they have $50k+ in unaccounted additional income that could go toward goals",
+    "Understanding that extra money should be 'reallocated' not treated as spendable: 'We felt like adults'",
+    "Recognizing that their son will learn damaging money beliefs if they don't change: 'He would grow up the same way we grew up thinking about money'",
+    "Deepika realizing her guilt about spending teaches her son that 'women are meant to spend on everybody else, but never themselves'",
+    "Understanding that vision makes decisions for you - no vision means endless debates about small things",
+    "Justin recognizing that the family business situation is 'toxic' and stepping back from it",
+    "Discovering that having resources (the book) without using them was a choice they were making"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Users create overly complex systems to manage money that obscure rather than clarify cash flow",
+      "product_implication": "Simplified cash flow visualization showing money in vs money out, with alerts when savings are being used for regular expenses"
+    },
+    {
+      "signal": "Couples debate minor expenses for years while ignoring large fixed costs",
+      "product_implication": "Fixed cost analyzer that highlights expenses by size and flags categories significantly above benchmarks (e.g., insurance at $3,800/month)"
+    },
+    {
+      "signal": "Users forget or fail to account for irregular income (bonuses, side hustles)",
+      "product_implication": "Irregular income tracker that prompts users to log and allocate bonus income with pre-set rules (e.g., 70% invest, 20% save, 10% spend)"
+    },
+    {
+      "signal": "One partner manages finances while the other avoids, creating unhealthy dynamics",
+      "product_implication": "Shared financial dashboard with separate logins showing contribution to shared goals, requiring both partners to review/approve monthly"
+    },
+    {
+      "signal": "Users don't know if their fixed costs are reasonable compared to their income",
+      "product_implication": "Benchmark comparison showing user's fixed cost percentage vs recommended ranges for their income level"
+    },
+    {
+      "signal": "Savings goals without caps lead to endless saving without purpose",
+      "product_implication": "Goal-based savings with required target amounts and automatic reallocation suggestions when goals are met"
+    },
+    {
+      "signal": "Users need vivid, emotional naming for accounts to stay motivated",
+      "product_implication": "Customizable account nicknames with image/emoji support (e.g., 'Santorini Dream Trip' instead of 'Vacation Fund')"
+    },
+    {
+      "signal": "Double-counting deductions (like insurance from paycheck) creates inaccurate picture",
+      "product_implication": "Paycheck analyzer that breaks down gross-to-net and prevents double-counting of withholdings in expense tracking"
+    },
+    {
+      "signal": "Users feel middle class regardless of income due to lifestyle creep and lack of visibility",
+      "product_implication": "Income percentile context showing where user falls nationally/locally, with narrative framing of their financial situation"
+    },
+    {
+      "signal": "Guilt about personal spending prevents healthy financial habits",
+      "product_implication": "Individual guilt-free spending budgets with positive reinforcement messaging when used ('You've earned this')"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_192_We_spend_98_of_what_we_makeWhere_is_it_all_going.txt",
+    "input_tokens": 30197,
+    "output_tokens": 3305,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

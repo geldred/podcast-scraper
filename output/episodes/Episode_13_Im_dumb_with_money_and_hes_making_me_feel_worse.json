@@ -1,0 +1,169 @@
+{
+  "episode_title": "I'm dumb with money and he's making me feel worse",
+  "people": {
+    "names": [
+      "Adam",
+      "Elizabeth",
+      "Ramit Sethi"
+    ],
+    "context": "Unmarried couple living together. Adam previously paid off $75K debt in 9 months; Elizabeth is in grad school (4th year) with ~$100K student loan debt. Both have experienced significant debt but approach it very differently."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Self-deprecating language as avoidance mechanism",
+      "description": "Elizabeth uses negative self-labels ('dumb', 'stupid', 'horrible') to avoid engaging in money conversations, creating a shield against deeper discussion",
+      "evidence": "I guess I do say like when I am faced with that conversation, I do say I'm dumb, I don't understand why you're saying.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Punitive teaching through repeated jabs",
+      "description": "Adam repeatedly brings up past financial decisions to 'simulate' the feeling of being in debt, believing it will teach his partner a lesson",
+      "evidence": "The reason I decided back then... to sort of throw it into conversation and just like jab it in there, like that car, was because I was trying to simulate the feeling of making a prudent financial decision or like being in debt",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Unilateral financial decisions to assert autonomy",
+      "description": "Elizabeth made a major purchase (car) without discussing with partner, framing it as personal autonomy despite cohabitation",
+      "evidence": "I felt like this is my life and I should be able to do what I want with it.",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Aggressive debt payoff as identity/purpose",
+      "description": "Adam found meaning and purpose in extreme debt payoff, working 7 days a week, 16 hours a day, and 'loved it'",
+      "evidence": "I loved it. Yeah, it was awesome. It was like chasing a goal, like I'm goal-oriented and this goal is so easy to see the progress.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Monologuing with numbers instead of emotional connection",
+      "description": "Adam defaults to logical, tactical explanations about debt payoff when partner needs emotional support",
+      "evidence": "Realistically, I know that $100,000 in debt, even if you had a single income... you could do that in one year if you wanted to",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "False consensus effect",
+      "manifestation": "Adam assumes his aggressive, goal-oriented approach to debt payoff should work for Elizabeth because it worked for him",
+      "evidence": "I was trying to simulate the feeling of making a prudent financial decision or like being in debt, because like I've had those feelings for real in my life, and that's why I'm so the other way."
+    },
+    {
+      "bias": "Learned helplessness",
+      "manifestation": "Elizabeth believes she cannot control or change her debt situation despite having a clear path forward",
+      "evidence": "I can't control it... I feel like I'm stuck in this hole that I'll never be able to get out of, and I don't see how it's going to get better right now."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Elizabeth cannot see past her current emotional state about debt to visualize the future when it's paid off",
+      "evidence": "I just can't see the light at the end of the tunnel... I'm struggling to see it now."
+    },
+    {
+      "bias": "Labeling bias / Fixed mindset",
+      "manifestation": "Elizabeth has internalized being 'bad with money' as an identity rather than a skill gap",
+      "evidence": "Like horrible, and dumb, stupid, disgusting. Yeah... I know that I have those like characteristics about it"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around debt accumulation",
+      "description": "Elizabeth experiences physical symptoms (shaking, tension) when discussing debt, using words like 'disgusting' and 'horrifying'",
+      "trigger": "Any conversation about her debt amount or financial decisions"
+    },
+    {
+      "dynamic": "Fear of conditional love based on financial performance",
+      "description": "Elizabeth fears Adam will leave her if she doesn't pay off debt within a certain timeframe",
+      "trigger": "Perceived emphasis on money in relationship discussions; Adam's history of aggressive debt payoff"
+    },
+    {
+      "dynamic": "Withdrawal and emotional shutdown",
+      "description": "Elizabeth withdraws when Adam launches into logical financial monologues, feeling unheard",
+      "trigger": "Adam going into 'monologue land' with numbers and tactical advice"
+    },
+    {
+      "dynamic": "Frustration expressed as passive-aggressive criticism",
+      "description": "Adam expresses frustration about the car purchase through repeated jabs over weeks rather than direct conversation",
+      "trigger": "Feeling excluded from major financial decisions"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Major purchase (car) made without partner communication",
+      "root_cause": "Asserting autonomy + avoiding anticipated criticism; lack of established communication protocols for big purchases",
+      "evidence": "I went on a whim with my dad, and I bought a new car, and didn't tell him at all. I just did it within hours of finding out that my car couldn't get fixed."
+    },
+    {
+      "misstep": "Accumulated debt without clear understanding of repayment",
+      "root_cause": "Lack of financial education growing up; parents shielded her from money realities",
+      "evidence": "I didn't really, again, know what debt was until my mom said, okay, you're out of school now, you're going to start paying your loans off. I'm like, oh, I didn't know that was a thing."
+    },
+    {
+      "misstep": "Using punishment/shame tactics to influence partner's behavior",
+      "root_cause": "Projecting own debt payoff experience onto partner; believing negative reinforcement creates change",
+      "evidence": "Did my strategy accomplish the goals I was trying to achieve, Elizabeth? Absolutely not."
+    }
+  ],
+  "money_scripts": [
+    "I am dumb/stupid/horrible with money (identity-level belief)",
+    "Debt is disgusting and shameful",
+    "If I have debt, I am unworthy of love/partnership",
+    "Money conversations should be avoided because they cause pain",
+    "Everyone has debt, it's just part of life",
+    "If something worked for me, it should work for my partner",
+    "Major purchases require joint approval even when unmarried",
+    "Being frugal is virtuous; spending on wants is wasteful",
+    "My partner's financial situation reflects on me"
+  ],
+  "relationship_dynamics": [
+    "One partner (Adam) takes teacher/expert role; other (Elizabeth) takes student/inferior role",
+    "Fear of judgment prevents honest financial communication",
+    "Different timelines for addressing problems (Adam: immediate aggressive action; Elizabeth: gradual/avoidant)",
+    "Autonomy vs. partnership tension around major decisions",
+    "Silent treatment as punishment for financial decisions",
+    "Lack of psychological safety prevents productive money conversations",
+    "Money conversations don't end with expressions of love/connection"
+  ],
+  "breakthroughs_or_insights": [
+    "Elizabeth realizes she uses 'I'm dumb' as an excuse to avoid engaging in money conversations",
+    "Adam acknowledges his jabbing strategy backfired and hurt Elizabeth rather than helped",
+    "Both recognize the need for psychological safety before tackling tactical financial planning",
+    "Elizabeth connects her debt shame to fear that Adam will leave her",
+    "Adam realizes his logical/tactical approach isn't landing emotionally with Elizabeth",
+    "Recognition that ending money conversations with 'I love you' would signal safety",
+    "Understanding that the same debt amount can feel completely different to different people"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User experiences physical anxiety symptoms when viewing debt totals",
+      "product_implication": "Option to hide total debt number while still tracking payments; progress-focused view showing amount paid vs. remaining; celebration of milestones"
+    },
+    {
+      "signal": "Couples lack agreed-upon thresholds for purchase decisions requiring discussion",
+      "product_implication": "Customizable 'discussion threshold' feature that prompts both partners when a purchase above X amount is initiated"
+    },
+    {
+      "signal": "Different approaches to debt payoff create conflict (aggressive vs. gradual)",
+      "product_implication": "Multiple debt payoff visualization modes - one showing aggressive timeline, one showing comfortable timeline; ability for each partner to view their preferred framing"
+    },
+    {
+      "signal": "Users need emotional validation, not just numbers, when reviewing finances",
+      "product_implication": "Encouraging language and reframing in app copy; progress celebrations; avoid judgmental language about debt or spending"
+    },
+    {
+      "signal": "Lack of visibility into future financial state creates hopelessness",
+      "product_implication": "Debt payoff date calculator with visual timeline; 'light at the end of the tunnel' projection based on expected income increases"
+    },
+    {
+      "signal": "Users were never taught about debt/loans before incurring them",
+      "product_implication": "Contextual education about student loans, debt mechanics, and repayment options at point of decision or account opening"
+    },
+    {
+      "signal": "Money conversations end in conflict rather than connection",
+      "product_implication": "Guided couples money conversation feature with prompts, timers, and suggested closing rituals; shared 'money date' calendar integration"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_13_Im_dumb_with_money_and_hes_making_me_feel_worse.txt",
+    "input_tokens": 13997,
+    "output_tokens": 2433,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

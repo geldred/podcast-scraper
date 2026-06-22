@@ -1,0 +1,212 @@
+{
+  "episode_title": "Episode 100: Celebration - Top 5 Can't-Miss Moments",
+  "people": {
+    "names": [
+      "Ramit Sethi",
+      "Connie",
+      "Wes",
+      "Sarah",
+      "Kevin",
+      "Kristine",
+      "Thomas",
+      "Serena",
+      "Nate",
+      "Charles",
+      "Michelle"
+    ],
+    "context": "Compilation episode featuring clips from 5 previous episodes: Connie ($2.4M/year) & Wes ($24K/year) - dating 1+ year with 100x income disparity; Sarah & Kevin - couple who paid off $130K debt then re-accumulated $50K in 6 months; Kristine & Thomas - married with 3 kids, $133K income, spending 98% on fixed costs; Serena ($80K) & Nate ($45K, medical resident) - engaged couple with reversed income dynamic; Charles & Michelle - married 21 years, $10M+ net worth, $3.1M annual income, marriage threatened by Charles's extreme frugality"
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial control disguised as responsibility",
+      "description": "Higher-earning partner micromanages lower-earning partner's spending under the guise of helping them be financially responsible",
+      "evidence": "Connie: 'I feel like it's irresponsible for Wes to be spending money cultivating this relationship when I think it's more responsible for money to be going into savings for him.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Systematic expense minimization in self-reporting",
+      "description": "People in debt consistently underestimate costs when asked, both consciously and unconsciously",
+      "evidence": "Ramit: 'What number do you think I would pick to write down here? How much is your cruise going to cost? You said 7,000. What do I think the real number is?' Sarah: '8500.' Ramit: 'Higher.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Small-item fixation while ignoring structural problems",
+      "description": "Couples spend energy debating minor expenses while ignoring that major fixed costs (housing, cars) are the real problem",
+      "evidence": "Kristine defending DirecTV: 'I don't feel that bad about DirecTV... I don't think a $100 is that bad' while spending 98% of income on fixed costs",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Rapid debt re-accumulation post-payoff",
+      "description": "Paying off debt without addressing underlying spending behaviors leads to rapid re-accumulation",
+      "evidence": "Ramit: 'You paid off $130,000 of credit card debt six months ago, and now you have $50,000 of credit card debt just six months later?' Sarah: 'Yeah.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Wealth accumulation as identity",
+      "description": "High earners cannot separate their saving/optimizing behaviors from their core identity, preventing them from enjoying their wealth",
+      "evidence": "Ramit: 'For highly successful people like Charles, all of their skills of saving, and investing, and planning, and optimizing got them to the top of the mountain... They can't separate the desire for success from themselves.'",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Avoidance of explicit financial acknowledgment between partners",
+      "description": "Couples avoid directly stating obvious financial truths to each other, perpetuating problems",
+      "evidence": "Ramit: 'Have you ever acknowledged that to each other?' Thomas: 'No.'",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Couples anchor to 50/50 expense splitting regardless of income disparity, treating it as the 'fair' default",
+      "evidence": "Ramit: 'Nate, you're making way less than Serena and you're paying, essentially 50/50. That's the problem.'"
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Spending on immediate desires (vacations, cruises, private school) without planning for how to pay for them",
+      "evidence": "Ramit: 'What the fuck? You signed them up for this school without even knowing where the money was coming from?'"
+    },
+    {
+      "bias": "Loss aversion (extreme)",
+      "manifestation": "Wealthy individual fears spending any money because of irrational fear of losing everything",
+      "evidence": "Michelle: 'You're netting 80,000 a month and you're questioning my Audible $12 subscription every day?'"
+    },
+    {
+      "bias": "Gender role anchoring",
+      "manifestation": "Woman expects man to pay for dates and 'take care of her' financially even though she earns significantly more",
+      "evidence": "Serena: 'I know, but I'm not making that much like I'm making more than Nate is now, but he's going to be making a lot more than me.' Ramit: 'That's a double standard.'"
+    },
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Attributing $50K of unexpected spending to vague 'life happens' rather than identifying specific choices",
+      "evidence": "Ramit: 'So what happened?' Sarah: 'Um, life.'"
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Refusing to change housing or lifestyle even when clearly unaffordable",
+      "evidence": "Thomas: 'We don't ever want to move again. Our jobs are our jobs and our income is what our income is.'"
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Control anxiety expressed through micromanagement",
+      "description": "Higher earner manages anxiety about relationship/money by controlling partner's financial decisions",
+      "trigger": "Partner attempting to spend money on the relationship (e.g., paying for dinner)"
+    },
+    {
+      "dynamic": "Shame and defensiveness around spending",
+      "description": "People minimize reported costs and become defensive when confronted with actual spending",
+      "trigger": "Being asked to quantify or justify expenses"
+    },
+    {
+      "dynamic": "Resentment from financial deprivation despite wealth",
+      "description": "Spouse feels controlled and deprived despite having access to significant household wealth",
+      "trigger": "Being questioned about minor purchases ($12 subscriptions) while earning millions"
+    },
+    {
+      "dynamic": "Cognitive dissonance around gender expectations",
+      "description": "Internal conflict when personal values clash with internalized gender norms about money",
+      "trigger": "Being asked to apply the same financial standards regardless of gender"
+    },
+    {
+      "dynamic": "Fear-based financial paralysis",
+      "description": "Anxiety about money prevents any enjoyment of wealth, damaging relationships",
+      "trigger": "Any spending decision, regardless of amount relative to wealth"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Paying off $130K in debt then re-accumulating $50K in 6 months",
+      "root_cause": "No system for tracking spending; no behavior change after debt payoff; spending on autopilot",
+      "evidence": "Ramit: '$72,500 in the last six months. What do you think about that number?' Sarah: 'That's, uh, unexpected'"
+    },
+    {
+      "misstep": "Spending 98% of income on fixed costs",
+      "root_cause": "Buying house and cars beyond means; refusing to acknowledge overspending",
+      "evidence": "Ramit: 'Generally, I prefer to see 50 to 60%... you two are not in that rare of a situation. So with 98, what is the implication?'"
+    },
+    {
+      "misstep": "Enrolling children in $55K/year private school without funding plan",
+      "root_cause": "Making major financial commitments emotionally without financial analysis",
+      "evidence": "Sarah: 'They're already there at the school... they're in the middle of their first year.'"
+    },
+    {
+      "misstep": "Lower earner paying 50% of expenses despite significant income gap",
+      "root_cause": "Defaulting to 'fair' split without considering proportional contribution",
+      "evidence": "Ramit: 'That's the reason that when you go out to dinner... you have nothing left over, no wiggle room.'"
+    },
+    {
+      "misstep": "Flying basic economy and staying in cheap hotels with $10M+ net worth",
+      "root_cause": "Identity tied to frugality; fear of 'slippery slope' spending",
+      "evidence": "Michelle: 'When we fly, we fly as basic economy as we can. When we stay in hotels, it's the cheapest... it's probably the quality if we made a hundred thousand dollars a year'"
+    }
+  ],
+  "money_scripts": [
+    "Men should pay for dates and 'take care of' women financially",
+    "Saving is virtuous; spending is irresponsible",
+    "If I start spending, I won't be able to stop",
+    "50/50 split is always fair",
+    "My partner should manage money exactly like I do",
+    "We can't move or change our lifestyle, so we have to make it work somehow",
+    "Life just happens - spending is outside my control",
+    "More money means more stress about money",
+    "I don't deserve to spend on myself",
+    "The skills that made me wealthy must never change"
+  ],
+  "relationship_dynamics": [
+    "Higher earner controls lower earner's spending decisions",
+    "Financial inequality creates power imbalance in relationship",
+    "One partner makes major financial decisions unilaterally (school enrollment)",
+    "Couples avoid direct conversations about financial reality",
+    "Extreme frugality used as control mechanism, pushing spouse toward divorce",
+    "Gender expectations create double standards for financial responsibility",
+    "Financial stress erodes intimacy and creates daily conflict"
+  ],
+  "breakthroughs_or_insights": [
+    "Connie acknowledging 'I have control issues' about Wes's money",
+    "Thomas and Kristine admitting out loud they are living above their means - first time acknowledging to each other",
+    "Serena recognizing her double standard: expects Nate to pay more when he earns more, but not willing to do same now",
+    "Realization that small expenses like dinner checks are symptoms of structural problems like housing costs",
+    "Understanding that debt payoff without behavior change leads to re-accumulation",
+    "Michelle articulating clearly that the issue isn't planning - it's that Charles's words shut her down"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Couples have no visibility into where money actually went over time",
+      "product_implication": "Automated spending categorization with retrospective 'what happened' summaries (e.g., 'In the last 6 months, you spent $72K on X, Y, Z')"
+    },
+    {
+      "signal": "Users systematically underestimate their spending when self-reporting",
+      "product_implication": "Pre-trip or pre-purchase cost calculators that show realistic total costs vs. estimates"
+    },
+    {
+      "signal": "Fixed costs are invisible killers - people don't realize 98% is going to fixed expenses",
+      "product_implication": "Fixed cost percentage dashboard prominently displayed with benchmark comparisons (you: 98%, recommended: 50-60%)"
+    },
+    {
+      "signal": "Couples default to 50/50 splits regardless of income disparity",
+      "product_implication": "Proportional expense splitting calculator based on actual income ratios"
+    },
+    {
+      "signal": "Debt payoff without behavior change leads to re-accumulation",
+      "product_implication": "Post-debt-payoff monitoring with alerts when spending patterns match pre-payoff behavior"
+    },
+    {
+      "signal": "Partners hide financial information from each other or avoid discussions",
+      "product_implication": "Shared dashboard with transparency features; scheduled 'money date' reminders with guided conversation prompts"
+    },
+    {
+      "signal": "High earners cannot give themselves permission to spend",
+      "product_implication": "Guilt-free spending zones: automated allocation to spending categories with explicit 'approved to spend' messaging"
+    },
+    {
+      "signal": "Major financial commitments made without planning (private school, cruises)",
+      "product_implication": "Commitment simulator: 'If you add $55K/year expense, here's what changes in your financial picture'"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_100_Celebration_Top_5_Cant-Miss_Moments.txt",
+    "input_tokens": 11333,
+    "output_tokens": 3167,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

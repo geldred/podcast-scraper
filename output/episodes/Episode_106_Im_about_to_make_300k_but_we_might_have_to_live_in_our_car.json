@@ -1,0 +1,220 @@
+{
+  "episode_title": "I'm about to make 300k but we might have to live in our car",
+  "people": {
+    "names": [
+      "Jack",
+      "Christina",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, both 33, originally from Russia, met in LA 10 years ago, married in 2020. Two young kids with plans for a third. Christina is completing medical residency (oncology), currently earning ~$137k, about to earn ~$300k. Jack's income fluctuates (~$70k). Combined income $207k/year. $87,500 in credit card debt, zero savings, nearly homeless two months prior due to inability to cover deposit."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Future income rationalization for current overspending",
+      "description": "Using anticipated future earnings as justification to spend beyond current means, treating future income as already available",
+      "evidence": "I'm stealing from my future self because I have this contract that I signed, and I'm going to start summer that will increase my salary three or four times. So I'm thinking, oh, that's not a big deal. And then I pay my $100,000 credit card debt, but I know that's not the right thing to do.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Compressed time spending binges",
+      "description": "Intense, unplanned spending during limited vacation windows due to lack of control over scheduling",
+      "evidence": "When you're in medical training, you do not get to choose your vacation. They just tell you, oh, your vacation is July 15th to July 30th. That's it. And in order to relax or do something, I just have to like, oh, we'll go to Hawaii, or whatever.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Serial credit card acquisition for 0% APR gimmicks",
+      "description": "Opening multiple store and travel cards for promotional rates, then failing to pay off balances before interest kicks in",
+      "evidence": "So we went to Hawaii on vacation with a 0% APR for 12 months but we never paid it off. And then Jack went to Florida to visit his friend. That's why we got an Alaska card. So we got miles.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Minimum payment trap acceptance",
+      "description": "Paying only minimum payments on credit cards while continuing to accumulate debt, effectively treading water",
+      "evidence": "So we at the, don't move anywhere... This is only the minimum, literally... You know with the minimum you're basically going to be paying this for 25 plus years.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial avoidance through shame",
+      "description": "Avoiding necessary financial actions (like calling to dispute fees) due to embarrassment about financial situation",
+      "evidence": "Recently, I forgot, and I got the fine and another fee of 60 bucks. And I was always like, oh, I should call them. And I never did call because I think I feel embarrassed.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Lifestyle inflation preceding income increases",
+      "description": "Upgrading lifestyle based on anticipated rather than realized income, creating debt before higher earnings materialize",
+      "evidence": "So first it started with Jack's job giving him a higher salary, and then all of a sudden, the business went down but the lifestyle did not.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "One-sided financial decision-making",
+      "description": "One partner consistently overrides the other's financial concerns through persistence and emotional appeals",
+      "evidence": "We went to Las Vegas in October for my birthday, and it was all credit card again. And I know you didn't want to go, but you just went because I was pressuring.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Believing that future high income will automatically solve current spending problems without behavioral change",
+      "evidence": "Using the magic wand right now where we're debt free, same income, we're going to go back to debt with current lifestyle. That's the truth."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Prioritizing immediate experiences (vacations, lifestyle upgrades) over future financial security",
+      "evidence": "But my argument is that our son is never going to be three years old again, and I want to give them the best I can. I want to give them this experience."
+    },
+    {
+      "bias": "Social comparison bias",
+      "manifestation": "Spending to match perceived peer lifestyle despite hidden debt, driven by professional identity",
+      "evidence": "Not to go to Singapore, but like, oh, I'm a doctor, so I can afford. My friends, the friends that we plan to go with to Singapore. Everything."
+    },
+    {
+      "bias": "Normalcy bias",
+      "manifestation": "Normalizing high debt because peers (other physicians) also carry significant debt",
+      "evidence": "Kind of. Yes. I guess that's delayed gratification. And knowing that I will have money in the future. Many of my physician friends do that."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Anchoring on future tripled income rather than current financial reality when making spending decisions",
+      "evidence": "The flight only is $10,000... But again, this pressure, it's like pressure of myself on me, pressure of the society."
+    },
+    {
+      "bias": "Mental accounting error",
+      "manifestation": "Treating credit cards as available money rather than debt, losing track of true cost of purchases",
+      "evidence": "And that trip never got paid for... Still?... I don't think it has been."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Guilt-driven compensatory spending",
+      "description": "Overspending on family experiences to compensate for guilt about time spent working",
+      "trigger": "Working 80 hours/week during medical training and missing time with children"
+    },
+    {
+      "dynamic": "Fear response to financial precarity",
+      "description": "Acute fear when facing concrete consequences (potential homelessness) but inability to sustain that fear into behavior change",
+      "trigger": "Receiving 60-day eviction notice and realizing they couldn't afford deposit"
+    },
+    {
+      "dynamic": "Identity protection through appearance maintenance",
+      "description": "Hiding financial struggles from friends to maintain image of successful doctor",
+      "trigger": "Social situations where financial status might be revealed"
+    },
+    {
+      "dynamic": "Entitlement after delayed gratification",
+      "description": "Feeling deserving of luxury spending after years of sacrifice in medical training",
+      "trigger": "Completion of demanding work periods or receiving vacation time"
+    },
+    {
+      "dynamic": "Conflict avoidance enabling overspending",
+      "description": "Jack acquiescing to Christina's spending desires to avoid conflict, despite disagreement",
+      "trigger": "Christina's persistent requests for trips or purchases"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Accumulated $87,500 in credit card debt in three years despite $207k income",
+      "root_cause": "No shared financial vision or system, combined with lifestyle inflation based on anticipated future income",
+      "evidence": "So all the debt accumulated within the last three years... I think we just went all out. Honestly, I don't know what happened. We just decided to upgrade our lifestyle."
+    },
+    {
+      "misstep": "Planning $25,000 Singapore trip while carrying $87k in credit card debt",
+      "root_cause": "Disconnection between financial reality and spending decisions, social pressure to maintain lifestyle",
+      "evidence": "We want to go to Singapore... The flight only is $10,000... oh, that's nice. And how much for all the other stuff too?... at least five grand more."
+    },
+    {
+      "misstep": "Opening multiple store credit cards (Best Buy, Home Depot) for 0% promotions",
+      "root_cause": "Chasing short-term gimmicks rather than addressing underlying spending behavior",
+      "evidence": "You just kept using the card. That's the problem... So it was not just the cost of the fridge."
+    },
+    {
+      "misstep": "Taking Hawaii trip on credit card that remains unpaid",
+      "root_cause": "Prioritizing immediate experience over financial capacity, believing future income would resolve debt",
+      "evidence": "Let's pay for it. So we went on that trip. Trip was amazing... But that dark spot in our wallet is still there because it left a scar."
+    },
+    {
+      "misstep": "Zero emergency savings despite high income, requiring parental bailout for housing deposit",
+      "root_cause": "No savings system in place, all discretionary money going to lifestyle spending",
+      "evidence": "We need to pay $7,000 for our townhome deposit and first month and everything, and we didn't have that."
+    }
+  ],
+  "money_scripts": [
+    "More money will solve all our financial problems",
+    "I deserve to spend lavishly because I've worked hard and sacrificed",
+    "Going 'down' in lifestyle is failure; I must always go 'up'",
+    "Being a doctor means I can/should afford a certain lifestyle",
+    "My future income is essentially already mine to spend",
+    "Experiences for my kids are worth any cost",
+    "Men should be the primary breadwinners (cultural script from Jack's upbringing)",
+    "Money management is something I don't understand and maybe can't learn (learned from mother)",
+    "Debt is normal for doctors and will be paid off eventually",
+    "Not asking about money before marriage meant financial harmony was assumed"
+  ],
+  "relationship_dynamics": [
+    "One partner (Christina) is the dominant spender, other (Jack) is the reluctant enabler",
+    "Financial conversations avoided throughout entire relationship until crisis point",
+    "Jack uses indirect methods (podcast application) to communicate concerns rather than direct conversation",
+    "Christina's spending overrides Jack's objections through persistence",
+    "Lack of shared financial identity - 'We've never been connected in terms of money'",
+    "Marriage triggered debt accumulation - Christina became 'comfortable' asking for money only after legal marriage",
+    "Gender/cultural expectations create underlying tension (man as provider narrative from Jack's father)",
+    "Shared strength in fitness discipline not transferred to financial discipline"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognition that their spending behavior won't change even with higher income - 'Using the magic wand right now where we're debt free, same income, we're going to go back to debt'",
+    "Connecting their disciplined approach to fitness with what's missing in their finances - 'We don't have any plan. We do have this workout plans, but we don't have any plans regarding our money'",
+    "Christina realizing she's 'stealing from her future self' by spending against anticipated income",
+    "Understanding that being consequence-free (dad's subsidies, high future income) enabled poor behavior",
+    "Discovery that their debt could be paid off in 1 year instead of 3 with proper allocation",
+    "Christina recognizing she hides behind spending to mask weakness - 'I hide behind more spending from the fact that I'm in debt just to make myself look better'",
+    "Realization that they need to create their own 'subsidy' (emergency fund, savings) rather than relying on external bailouts"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No visibility into combined debt across multiple credit cards (7+ cards)",
+      "product_implication": "Consolidated debt dashboard showing all cards, balances, APRs, and minimum payments in one view with payoff timeline"
+    },
+    {
+      "signal": "Inability to track where money actually goes - 'I don't know where it goes'",
+      "product_implication": "Automated spending categorization with month-over-month comparisons and lifestyle inflation alerts"
+    },
+    {
+      "signal": "No emergency fund despite high income, leading to crisis",
+      "product_implication": "Emergency fund goal tracker with automated sweeps and progress visualization"
+    },
+    {
+      "signal": "Planning expensive trips without saved funds",
+      "product_implication": "Goal-based savings buckets for specific expenses (trips, large purchases) with booking integration that shows if goal is funded"
+    },
+    {
+      "signal": "Debt payoff taking 25+ years with minimum payments",
+      "product_implication": "Debt payoff simulator showing impact of different payment amounts on timeline and total interest paid"
+    },
+    {
+      "signal": "Missing payments and incurring fees due to forgetfulness",
+      "product_implication": "Smart payment reminders with one-tap dispute filing for late fees"
+    },
+    {
+      "signal": "Lifestyle inflation tracking needed - spent before income actually increased",
+      "product_implication": "Income vs. spending trend analysis with alerts when spending growth outpaces income growth"
+    },
+    {
+      "signal": "No shared financial vision or regular money conversations",
+      "product_implication": "Couples money date scheduler with guided conversation prompts and shared goal setting"
+    },
+    {
+      "signal": "0% APR promotions leading to more debt, not less",
+      "product_implication": "Promotional rate tracker with countdown timers and payoff calculators showing true cost if not paid in full"
+    },
+    {
+      "signal": "High income physicians normalized to debt, need reality check",
+      "product_implication": "Peer comparison benchmarks (anonymized) showing debt-to-income ratios for similar earners"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_106_Im_about_to_make_300k_but_we_might_have_to_live_in_our_car.txt",
+    "input_tokens": 16211,
+    "output_tokens": 3381,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

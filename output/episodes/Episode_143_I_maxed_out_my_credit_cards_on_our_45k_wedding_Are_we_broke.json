@@ -1,0 +1,219 @@
+{
+  "episode_title": "I maxed out my credit cards on our 45k wedding Are we broke",
+  "people": {
+    "names": [
+      "Amy",
+      "Tori",
+      "Ramit Sethi"
+    ],
+    "context": "Newly married couple in their late 20s (Amy 28, Tori 27). Combined household income ~$125k. Recently bought a house, both left stable jobs to become entrepreneurs, spent $45k on wedding and $10k on honeymoon largely on credit cards. Currently have ~$60k in credit card debt, $0 savings, $0 investments. House mortgage is $362k with payment of ~$3,170/month including HOA."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Impulsive major financial decisions driven by emotion",
+      "description": "Making large financial commitments (wedding venue, house) based on feelings and excitement rather than financial planning or affordability analysis",
+      "evidence": "I fell in love with this wedding venue. So we'd been engaged for a year and a half. We hadn't really been planning anything. And then this wedding venue spoke to me.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial avoidance when situation becomes overwhelming",
+      "description": "Stopping tracking and monitoring expenses when they become too uncomfortable to face",
+      "evidence": "I'd have to look at the budget again because I think we stopped updating it a month out... Because you just know it's horrible.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Post-hoc rationalization of spending decisions",
+      "description": "Constructing justifications for decisions after the fact rather than planning ahead",
+      "evidence": "I think just observed averages. It wasn't really based on anything about us... We knew we could at least put 25 on credit cards. We were like, we know we at least have that.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Yo-yo savings behavior",
+      "description": "Building up savings then rapidly depleting them without clear purpose, cycling between accumulation and depletion",
+      "evidence": "There were definitely a couple of times where I had $10,000 in my savings account and then frivolously drained it. That's, I think, what freaks Tori out so much.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Passive agreement to avoid conflict",
+      "description": "Going along with partner's financial decisions despite internal reservations to avoid disappointing them",
+      "evidence": "I knew in the back of my head... I don't think I spoke up as well as I should have. I think in that time I really should have stood on my own two feet and just said, hey, we are not having this.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Outsourcing financial decisions to external authorities",
+      "description": "Letting banks, brokers, or other institutions determine affordability rather than doing independent analysis",
+      "evidence": "What is the process when you go to get a house? They tell you what you can afford. That's how.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Goal completion followed by financial relaxation",
+      "description": "Abandoning strict financial discipline immediately after achieving a major goal",
+      "evidence": "We paid all of our debt off. We were very strict... as soon as we started to get in the house, she was just like, all right. Like, woo, we're done. We got the house. And I think finances just started– They weren't as strict anymore.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Optimism bias",
+      "manifestation": "Consistently overestimating family contributions, income potential, and ability to manage financial challenges",
+      "evidence": "I was like, if my parents do 10 to 15 and my grandparents do five and then each of your aunts and uncles are able to do two to three... So I added it all up and I was like, I feel we'll have about 30,000."
+    },
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Feeling compelled to proceed with wedding despite financial concerns because deposits had already been paid",
+      "evidence": "It was such a quick turnaround that there was too much to lose, to not move forward. So I was like, okay, now what do we do with this knowing that we're going to be under this wave?"
+    },
+    {
+      "bias": "FOMO / Herd mentality",
+      "manifestation": "Making house purchase based on social pressure and fear of missing out on housing market",
+      "evidence": "We only saw prices going higher... It truly felt like everyone was talking about it. If you don't get in now, it's just going to be way more expensive. So it felt urgent."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Anchoring to the original expected mortgage payment and expected wedding family contributions, struggling when reality differed",
+      "evidence": "The interest rate at the time was 3.75. Our mortgage payment was supposed to be 2,400... By the time that we were able to actually lock our interest rate, it had just been going up."
+    },
+    {
+      "bias": "Planning fallacy",
+      "manifestation": "Underestimating wedding costs and overestimating ability to manage compressed timeline",
+      "evidence": "Our whole wedding planning process was only four months... It just as weddings do, was more than we could have anticipated."
+    },
+    {
+      "bias": "Mental accounting error",
+      "manifestation": "Treating credit card limit as available money rather than debt",
+      "evidence": "We knew we could at least put 25 on credit cards. We were like, we know we at least have that."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Scarcity-driven hypervigilance (Tori)",
+      "description": "Childhood poverty trauma creates constant anxiety about money and catastrophic thinking about potential loss",
+      "trigger": "Any financial uncertainty or spending, even when income is good"
+    },
+    {
+      "dynamic": "Guilt-based spending paralysis",
+      "description": "Feeling undeserving of any spending or enjoyment due to debt situation",
+      "trigger": "Any discretionary spending, even small amounts during good income weeks"
+    },
+    {
+      "dynamic": "Excitement-driven financial impulsivity (Amy)",
+      "description": "Strong emotional reactions to opportunities override rational financial analysis",
+      "trigger": "Encountering something desirable (wedding venue, house opportunity)"
+    },
+    {
+      "dynamic": "Shame and avoidance spiral",
+      "description": "Feeling overwhelmed leads to avoiding financial tracking, which worsens the situation",
+      "trigger": "Expenses exceeding budget or accumulating debt"
+    },
+    {
+      "dynamic": "Conflict avoidance masking disagreement",
+      "description": "Suppressing concerns about major financial decisions to maintain harmony",
+      "trigger": "Partner expressing excitement about a purchase or commitment"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Putting $45k+ wedding on credit cards without savings to pay it off",
+      "root_cause": "Emotional decision-making combined with magical thinking about family contributions and future income",
+      "evidence": "We knew we could at least put 25 on credit cards. We were like, we know we at least have that."
+    },
+    {
+      "misstep": "Both partners leaving stable jobs during peak expense period",
+      "root_cause": "Prioritizing immediate emotional relief over financial stability, escaping bad situations without planning",
+      "evidence": "The moment that we closed on the house, literally that day, she left firefighting. I felt like I physically couldn't stay there anymore."
+    },
+    {
+      "misstep": "Planning wedding in 4 months without budget or savings",
+      "root_cause": "Impulsive decision driven by emotional connection to venue, compressed timeline eliminated ability to course-correct",
+      "evidence": "Within a week of that tour, they sent a contract to us."
+    },
+    {
+      "misstep": "Taking $10k honeymoon immediately after $45k wedding",
+      "root_cause": "Failure to connect current spending to overall financial picture",
+      "evidence": "That is part of my credit card debt. Yes. But that wasn't part of the wedding budget. 10,000, let's say."
+    },
+    {
+      "misstep": "Not locking interest rate on new construction home",
+      "root_cause": "Lack of financial knowledge and failing to research major purchase mechanics",
+      "evidence": "One thing that we certainly didn't know is that when you go under contract, your interest rate is not locked."
+    }
+  ],
+  "money_scripts": [
+    "Renting is wasting money / throwing money away",
+    "You have to buy a house to build equity",
+    "Money is evil (Tori's family belief)",
+    "Money talk is for adults only / children shouldn't be involved",
+    "If you're excited about something, you should do it",
+    "We'll figure it out later",
+    "The bank/broker will tell us what we can afford",
+    "We don't deserve nice things when we're in debt",
+    "Working harder will solve financial problems",
+    "Once you achieve a goal, you can relax financially",
+    "Family will help with major expenses"
+  ],
+  "relationship_dynamics": [
+    "Dominant planner (Amy) vs. passive accommodator (Tori)",
+    "One partner (Amy) drives major financial decisions while other (Tori) suppresses objections",
+    "Tori's childhood trauma creates voicelessness in adult financial decisions",
+    "Different risk tolerances creating tension - Amy optimistic, Tori catastrophizing",
+    "Financial stress causing disconnect and division rather than unity",
+    "Amy's past financial betrayal (ex stealing) creates complexity around trust and money",
+    "Tori feels relegated to 'kids table' in financial discussions despite being equal partner"
+  ],
+  "breakthroughs_or_insights": [
+    "Tori recognizing her childhood trauma ('adults only' money talk) causes her to not speak up in financial decisions",
+    "Amy realizing her yo-yo savings pattern and how it affects Tori's trust",
+    "Both realizing they've been reactive rather than having a vision - escaping bad situations rather than building toward good ones",
+    "Understanding that debt payoff is 2 years (not 44) with aggressive payments was a relief",
+    "Recognizing that 'just make more money' doesn't solve structural spending problems",
+    "Amy acknowledging she needed Tori to speak up about wedding concerns but Tori was 'tiptoeing'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No tracking of wedding budget as it escalated - stopped updating a month before",
+      "product_implication": "Real-time budget tracking with automatic alerts when spending approaches or exceeds category limits"
+    },
+    {
+      "signal": "Didn't understand true cost of credit card debt over time",
+      "product_implication": "Debt payoff calculator that shows total interest cost and timeline for different payment scenarios"
+    },
+    {
+      "signal": "Used credit card limit as proxy for affordability",
+      "product_implication": "Affordability calculator that factors in existing obligations, savings goals, and income stability before major purchases"
+    },
+    {
+      "signal": "No emergency fund creating existential anxiety",
+      "product_implication": "Emergency fund tracker with 'what if' scenarios showing impact of job loss or injury"
+    },
+    {
+      "signal": "Difficulty seeing combined household financial picture",
+      "product_implication": "Joint financial dashboard that shows combined net worth, debt, and progress toward shared goals"
+    },
+    {
+      "signal": "Partners have different emotional relationships with money causing conflict",
+      "product_implication": "Money personality assessment that helps couples understand each other's financial psychology and communication preferences"
+    },
+    {
+      "signal": "Yo-yo savings pattern - building up then depleting",
+      "product_implication": "Savings buckets with friction/locks that require waiting periods or partner approval for large withdrawals"
+    },
+    {
+      "signal": "Interest rate change on new construction wasn't anticipated",
+      "product_implication": "Major purchase education modules that explain hidden costs and variable factors (rate locks, closing costs, etc.)"
+    },
+    {
+      "signal": "Fixed costs at 99% of income leaving no room for error",
+      "product_implication": "Fixed cost percentage tracker with warnings when approaching dangerous levels relative to income"
+    },
+    {
+      "signal": "Expected family contributions that didn't materialize",
+      "product_implication": "Budget planning that distinguishes between confirmed vs. expected funding sources with scenario modeling"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_143_I_maxed_out_my_credit_cards_on_our_45k_wedding_Are_we_broke.txt",
+    "input_tokens": 24418,
+    "output_tokens": 3166,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

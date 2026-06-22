@@ -1,0 +1,201 @@
+{
+  "episode_title": "We book 10K vacations then panic about money",
+  "people": {
+    "names": [
+      "Cheryl",
+      "Michael",
+      "Mike",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, 12 years together. Cheryl is 67, Michael is 69. Both college professors (Cheryl full-time, Michael semi-retired/adjunct). Combined income ~$191K/year, net worth ~$828K. Third marriage for Cheryl, second for Michael. Cheryl is a cancer survivor (11 years). They keep finances mostly separate and struggle with retirement timing decisions despite having a financial advisor."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Impulsive booking followed by immediate financial panic",
+      "description": "They enthusiastically plan expensive trips ($10K-$15K) and then immediately question whether they can afford them, creating a cycle of excitement and anxiety",
+      "evidence": "Three or four weeks ago we started looking at this very cool tour of the Faroe Islands... It's not like we have $10,000 in cash sitting around that we could just shell out.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Mental dissociation from accessible money",
+      "description": "Michael doesn't mentally register money that isn't physically tangible or immediately accessible, leading to false scarcity beliefs",
+      "evidence": "I don't think of the savings we have as being there... If it's not actually physically in my hand, it doesn't really exist.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial delegation to avoid emotional discomfort",
+      "description": "Michael hands over financial responsibility to Cheryl and doesn't engage with the full financial picture, using lack of knowledge as a shield",
+      "evidence": "See, I don't know anything... I put it out of my mind. Maybe that's the way I think about money.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Secret financial decisions followed by avoidance",
+      "description": "Michael made a unilateral investment decision, lost money, and delayed disclosure as losses compounded",
+      "evidence": "The farther I got into the fact that it was going south, the harder it was for me to confront it, and the harder it was for me to tell Cheryl that it had gone this way.",
+      "frequency_cue": "situational"
+    },
+    {
+      "pattern": "Lower earner contribution obsession",
+      "description": "Michael repeatedly frames his financial role in terms of 'contributing' rather than shared ownership, revealing discomfort with earning less",
+      "evidence": "I thought this is a more equitable way to do it, that I would jump in and have a steady income each month that would cover the things that are required each month.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "YOLO spending alternating with hyper-frugality",
+      "description": "They oscillate between booking expensive experiences and extreme penny-pinching on basics, never finding a consistent middle ground",
+      "evidence": "My mother would save. She'd buy the cheapest pasta in the store, but then she'd book a trip to the Galapagos. And so I have a lot of that too.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Sunk cost fallacy",
+      "manifestation": "Michael continued holding losing stock positions because he'd already lost money, making losses worse before finally selling",
+      "evidence": "That's the sunk cost fallacy. And I fell into it."
+    },
+    {
+      "bias": "Mental accounting",
+      "manifestation": "They treat savings and investments as inaccessible 'not real' money while viewing checking account cash as the only spendable resource",
+      "evidence": "It's not like we have $10,000 in cash sitting around... Actually, now that I think about it, yeah, we do."
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "They compare themselves to media examples of people with $2M asking if they can retire, making their $828K feel inadequate despite being sufficient",
+      "evidence": "Because we are this old and there is always these things you see in magazines that say, 'I am 63 years old and I've got $2 million in savings. Can I afford to retire?' And we think, geez, we don't have that at all."
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Cheryl's cancer survivorship amplifies urgency to spend now rather than save, framing current experiences as more valuable than future security",
+      "evidence": "I have the classic cancer survivor brain of what if it comes back and I haven't done all the cool things."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite 12 years of marriage, they maintain separate finances because 'it's always been this way' rather than evaluating if it serves them",
+      "evidence": "I've never combined my money. It's true. This is my third husband. I've never had joint accounts."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Betrayal response to financial unilateral decisions",
+      "description": "Cheryl experienced the $12K loss not as a financial setback but as a violation of trust and partnership",
+      "trigger": "Discovering Michael had secretly made and lost an investment that was supposed to go to their shared reserve fund"
+    },
+    {
+      "dynamic": "Mortality-driven spending urgency",
+      "description": "Cheryl's cancer history creates persistent anxiety about running out of time, pushing her toward immediate experiences over long-term planning",
+      "trigger": "Health scares, aging, friends dying, any reminder of limited time"
+    },
+    {
+      "dynamic": "Shame spiral around provider identity",
+      "description": "Michael carries guilt and inadequacy about earning less than Cheryl, leading to overcompensation and avoidance behaviors",
+      "trigger": "Discussions about income disparity, needing to 'contribute,' comparisons to his higher-earning ex-wife"
+    },
+    {
+      "dynamic": "Childhood unworthiness resurfacing in spending decisions",
+      "description": "Cheryl still questions whether she 'deserves' to spend money on herself, interpreting parental budget constraints as personal rejection",
+      "trigger": "Considering significant purchases or luxury experiences for herself"
+    },
+    {
+      "dynamic": "Intergenerational financial anxiety transmission",
+      "description": "Michael inherited conflicting money scripts from Depression-era father (spend now, could die tomorrow) and anxious mother (things could go bad any minute)",
+      "trigger": "Any financial uncertainty or discussion of future planning"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Lost $12,000 inheritance money through individual stock speculation",
+      "root_cause": "Desire to prove financial worth by growing the money, combined with shame-driven avoidance once losses began",
+      "evidence": "I thought, if I put it into the stock, there's a good chance I could grow it. I could have more money that would contribute more. And it all went south."
+    },
+    {
+      "misstep": "Using Ameriprise advisor with likely high fees and annuity products",
+      "root_cause": "Lack of financial literacy about fee structures and trust in institutional credibility over actual performance",
+      "evidence": "When I see Ameriprise, I go, 'Oh, God.' Because they charge a lot of money... Then I see the word annuity, my head explodes."
+    },
+    {
+      "misstep": "Maintaining separate finances that prevent unified retirement planning",
+      "root_cause": "Cheryl's feminist independence identity and both partners' reluctance to fully merge after previous marriages",
+      "evidence": "We still have our money pretty separate for the most part... it's pretty clear to me how much money he has coming in most of the time."
+    },
+    {
+      "misstep": "Not knowing household income ($191K vs Cheryl's estimate of $120K)",
+      "root_cause": "Separate finances and irregular income patterns create information asymmetry between partners",
+      "evidence": "What did you think you made last year? 120. And you made 144?"
+    }
+  ],
+  "money_scripts": [
+    "If money isn't physically in my hand, it doesn't really exist",
+    "Money is meant to be enjoyed, not hoarded",
+    "Things could go really bad any minute now",
+    "I need to maintain financial independence even in marriage",
+    "My parents weighing whether to spend on me meant I wasn't worth it",
+    "People who make huge amounts of money are very unhappy",
+    "You never throw anything away - make things last",
+    "Travel and experiences are worth cutting back on everything else",
+    "The lower earner must find ways to 'contribute'",
+    "We could be dead any minute now, so spend while you can",
+    "You need at least $2 million to retire comfortably"
+  ],
+  "relationship_dynamics": [
+    "Higher earner (Cheryl) pays for discretionary spending while lower earner (Michael) covers fixed costs - creating disproportionate burden on Michael (64% of his income)",
+    "Cheryl as financial initiator/planner, Michael as reluctant participant who 'goes along'",
+    "Unilateral financial decisions (Michael's stock investment) leading to trust rupture",
+    "Different risk tolerances creating tension: Cheryl wants to live fully now, Michael carries inherited scarcity fears",
+    "Michael's 'contribution' language reveals ongoing discomfort with income disparity",
+    "Cheryl teases Michael about hidden money - joking that masks real trust concerns",
+    "Both partners on 'facing pages' rather than 'same page' - similar story, different perspectives"
+  ],
+  "breakthroughs_or_insights": [
+    "Michael realizing he does have accessible money: 'Actually, now that I think about it, yeah, we do [have $10,000]'",
+    "Michael connecting his money avoidance to his Depression-era father and Holocaust-survivor mother's conflicting scripts",
+    "Cheryl recognizing that filling out CSP together revealed they 'act more like partners than we think we do'",
+    "Michael discovering: 'I'm not nearly as bad with money as I thought I was'",
+    "Understanding their low fixed costs (37%) give them significant flexibility they weren't recognizing",
+    "Cheryl realizing she could have already retired per her advisor, but working longer is a choice not necessity",
+    "Recognition that their financial advisor gave vague guidance ('reduce spending') rather than specific actionable plans"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User doesn't mentally count savings/investments as 'real' spendable money",
+      "product_implication": "Unified net worth dashboard that contextualizes savings as 'available for goals' with specific purpose labels (e.g., 'Travel fund: $23K ready for your next trip')"
+    },
+    {
+      "signal": "Couples with separate accounts lack visibility into combined household financial picture",
+      "product_implication": "Linked account aggregation with optional 'household view' that shows combined totals without requiring account merging"
+    },
+    {
+      "signal": "Users don't know their actual household income when paid irregularly",
+      "product_implication": "Trailing 12-month income calculator with projections, especially for freelancers/contractors/academics with variable pay"
+    },
+    {
+      "signal": "Impulsive large purchases trigger anxiety because users can't quickly assess affordability",
+      "product_implication": "Quick 'Can I afford this?' calculator that factors in savings rate, upcoming expenses, and goal timelines"
+    },
+    {
+      "signal": "Users with mortality concerns (cancer survivors, aging) need permission to spend",
+      "product_implication": "Rich Life spending prompts: 'Based on your savings rate, you could spend $X more on travel this year without impacting retirement'"
+    },
+    {
+      "signal": "Financial advisor fees are invisible/unknown to users",
+      "product_implication": "Fee transparency tool that calculates total advisor/fund fees in absolute dollars over 10/20/30 years"
+    },
+    {
+      "signal": "Lower-earning partners feel disconnected from household finances",
+      "product_implication": "Contribution visualization that shows non-monetary contributions and proportional spending relative to income (not absolute dollars)"
+    },
+    {
+      "signal": "Couples need retirement runway scenarios, not just 'can you retire yes/no'",
+      "product_implication": "Interactive retirement simulator: 'Retire at 67 vs 70 vs 72' with lifestyle impact projections and withdrawal rate scenarios"
+    },
+    {
+      "signal": "Users want to balance YOLO experiences with long-term security but lack framework",
+      "product_implication": "Guilt-free spending budget that auto-adjusts based on investment contributions, showing 'this month you can spend $X on experiences'"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_240_We_book_10K_vacations_then_panic_about_money.txt",
+    "input_tokens": 28660,
+    "output_tokens": 3199,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

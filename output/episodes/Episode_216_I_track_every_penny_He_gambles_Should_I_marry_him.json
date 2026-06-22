@@ -1,0 +1,208 @@
+{
+  "episode_title": "I track every penny, He gambles. Should I marry him?",
+  "people": {
+    "names": [
+      "Taylor",
+      "Hayden",
+      "Ramit Sethi"
+    ],
+    "context": "Unmarried couple living together for ~2 years. Taylor (29) is a dentist earning $268K+ annually with significant savings ($114K). Hayden (25) earns $24K/year part-time bartending and doing real estate, has $5.5K debt, history of gambling addiction, and lost $35K+ gambling while hiding it from Taylor. Taylor questioning whether to marry him due to financial trust issues."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Financial avoidance through delegation",
+      "description": "Hayden allows Taylor to handle all financial planning and decision-making, remaining passive in money management",
+      "evidence": "Most of the things that I do with money is just to get Taylor off my back.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Parentification in relationships",
+      "description": "Taylor takes on a parental/caretaker role with finances, recreating childhood dynamics where she had to parent her parents",
+      "evidence": "Something I've talked to my therapist about is feeling like I have to parent my parents as a child. Yeah... Do you do any of that in this relationship? Damn, caught us. Yes.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Standards erosion through accommodation",
+      "description": "Taylor progressively lowers her financial expectations to maintain the relationship, from wanting equal partnership to accepting $100/month contribution",
+      "evidence": "We've been together almost four years now, and that's what I've presented, is like, all right, I don't treat money how you want me to. Can you get over it, basically?",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Self-handicapping to protect ego",
+      "description": "Hayden avoids fully trying with finances so failure can be attributed to lack of effort rather than inability",
+      "evidence": "I think about if I do try and I go really hard for the finances and it still ends up not being good enough and she still leaves, how am I going to feel about that? Versus if I don't try at all and she leaves.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Catastrophizing future outcomes to justify present behavior",
+      "description": "Hayden lists potential problems and failures before attempting change, creating justification for inaction",
+      "evidence": "I'm going to slip. I'm going to fail at some things. There's going to be times where I miss the mark.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Cash envelope system for impulse control",
+      "description": "Using physical cash envelopes with labeled categories to create friction and visibility around spending",
+      "evidence": "Taylor is pulling out a portfolio... There's laminated plastic, and they have money, and it says gas... They're doing the envelope system.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Present bias",
+      "manifestation": "Hayden consistently prioritizes immediate pleasure and experiences over future financial security, viewing saving as 'silly'",
+      "evidence": "It feels silly to say no to something fun so that I can save for something in the future. That's how it feels for me. It feels silly to not just say yes and go do it all."
+    },
+    {
+      "bias": "Mortality salience / Fatalistic thinking",
+      "manifestation": "Hayden uses father's death at 42 to justify not planning for future, assuming he won't live past that age",
+      "evidence": "Saving for what? My dad was a firefighter. He worked super hard... He was saving and then he just got cancer and died... Him dying at 42, how am I going to make it past that?"
+    },
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Taylor anchors her expectations to worst-case childhood experiences, driving excessive saving even when financially secure",
+      "evidence": "There was a time in high school that my mom had $11 and 23 cents in her bank account and we were to make it until whenever we were going to get paid again."
+    },
+    {
+      "bias": "Fundamental attribution error",
+      "manifestation": "Hayden labels Taylor's saving behavior as 'hoarding' (character flaw) rather than recognizing it as a rational response to her circumstances",
+      "evidence": "It's being hoarded... It's being kept and nothing's happened with it. As much as one can collect, they're keeping it."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite clear evidence that current approach isn't working, Hayden resists changing money behaviors",
+      "evidence": "I don't do any of that. I'm very opposite. Money comes in and it goes right out."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Shame spiral around financial inadequacy",
+      "description": "Hayden experiences shame when comparing himself to Taylor, which paradoxically prevents him from taking action",
+      "trigger": "Being asked about financial goals or comparing his savings/income to Taylor's"
+    },
+    {
+      "dynamic": "Hypervigilance and anxiety from childhood financial trauma",
+      "description": "Taylor experiences persistent anxiety about money despite having ample savings, driven by childhood experiences of scarcity",
+      "trigger": "Any perceived irresponsible spending or lack of planning from partner"
+    },
+    {
+      "dynamic": "Guilt-driven concealment",
+      "description": "Hayden became defensive and angry when Taylor asked about money because he knew he'd have to lie",
+      "evidence": "Overwhelmed with guilt to the point where when she's asking me about money, I'm getting visibly upset with her, and really, it's not with her at all. I'm getting upset with her because I know I'm going to have to lie to her when she asks.",
+      "trigger": "Questions about spending or financial status"
+    },
+    {
+      "dynamic": "Betrayal trauma affecting trust generalization",
+      "description": "Taylor's discovery of gambling and lies created lasting trust issues that extend to all financial matters",
+      "trigger": "Any financial discussion or request to merge finances"
+    },
+    {
+      "dynamic": "Feeling of being used/taken advantage of",
+      "description": "Taylor experiences deep hurt feeling like she's being financially exploited while partner spends freely",
+      "trigger": "Discovering partner gambled $40K while she paid all expenses"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Lost $35,000+ to gambling while partner covered all living expenses",
+      "root_cause": "Gambling addiction combined with belief that money has no inherent value, exacerbated by unprocessed grief",
+      "evidence": "I blew all of it in not all lot of time... Four or five months... 35,000."
+    },
+    {
+      "misstep": "Took predatory personal loan at 22% interest to continue gambling",
+      "root_cause": "Desperation to maintain addiction and avoid confronting the problem",
+      "evidence": "I took out a personal loan at a 20-something percent just to continue the lie."
+    },
+    {
+      "misstep": "Spending more money than earned despite having rent fully covered",
+      "root_cause": "No budget or plan, money flows in and immediately out with no tracking",
+      "evidence": "You were spending over $400 more per month than you made. Did you know that?"
+    },
+    {
+      "misstep": "Saving $600/month for 'fun' while only contributing $100 to household and carrying debt",
+      "root_cause": "Prioritizing present enjoyment over debt payoff and partnership equity",
+      "evidence": "Hayden, how come you're putting 600 bucks a month aside for vacations?... It's not very fun [paying off debt]."
+    }
+  ],
+  "money_scripts": [
+    "Money has no real value - it's only for buying experiences",
+    "I won't live past 42 so saving is pointless",
+    "If I don't control the money, everything will fall apart",
+    "Money is safety, power, and survival",
+    "Having a plan and sticking to it equals being responsible",
+    "I don't deserve to spend money on myself until goals are met",
+    "Men shouldn't live off women financially",
+    "If someone asks me to change, it means I'm not good enough",
+    "Saying no to fun is deprivation",
+    "Having extra money in savings beyond the goal is hoarding"
+  ],
+  "relationship_dynamics": [
+    "Mother-son dynamic acknowledged by both partners",
+    "One partner (Taylor) controls all finances while other (Hayden) avoids",
+    "Financial secrets and lying that lasted over a year",
+    "Partner lowering standards repeatedly to accommodate other's behavior",
+    "Ultimatums about leaving if behavior doesn't change",
+    "Changes made primarily to please partner rather than intrinsic motivation",
+    "Taylor recreating childhood pattern of being the responsible one with irresponsible partners",
+    "Hayden feeling judged and not good enough",
+    "Income disparity creating power imbalance (7:1 ratio)",
+    "Therapist-mediated financial agreements ($100/month contribution)"
+  ],
+  "breakthroughs_or_insights": [
+    "Hayden realizes most of what he does with money is just to get Taylor off his back, not from genuine engagement",
+    "Taylor recognizes she's been lowering her standards progressively and needs to 'stand up'",
+    "Hayden connects his present bias to unprocessed grief over father's death",
+    "Taylor realizes she's recreating her childhood parentification pattern in this relationship",
+    "Hayden identifies self-handicapping pattern - not trying so failure isn't about capability",
+    "Recognition that change for someone else won't be sustainable - needs to be for himself",
+    "Taylor acknowledges she needs to let Hayden lead rather than always saving the day",
+    "Hayden's post-call action: immediately restructured CSP and plans to be debt-free by August"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Partner with gambling history needs accountability and visibility without feeling surveilled",
+      "product_implication": "Voluntary account sharing with partner that feels supportive rather than punitive; activity notifications that partner can opt into"
+    },
+    {
+      "signal": "Couples with vastly different incomes struggle to determine 'fair' contribution amounts",
+      "product_implication": "Proportional contribution calculator that shows equitable splits based on income ratios, not 50/50"
+    },
+    {
+      "signal": "One partner doesn't know how to create or stick to a financial plan",
+      "product_implication": "Guided budgeting setup wizard with behavioral nudges and celebration of consistency streaks"
+    },
+    {
+      "signal": "User spending more than they earn without realizing it",
+      "product_implication": "Real-time income vs spending tracker with alerts when spending pace exceeds income"
+    },
+    {
+      "signal": "Desire for physical envelope system but using digital tools",
+      "product_implication": "Virtual envelope/bucket system with visual depletion indicators and friction when moving money between categories"
+    },
+    {
+      "signal": "Need to rebuild trust after financial betrayal",
+      "product_implication": "Transparency mode allowing full account visibility to partner with audit trail of all transactions"
+    },
+    {
+      "signal": "Variable income makes planning difficult",
+      "product_implication": "Income smoothing feature that averages irregular income and suggests conservative baseline budgets"
+    },
+    {
+      "signal": "Struggle to see the emotional 'why' behind saving goals",
+      "product_implication": "Goal visualization with imagery, countdown timers, and narrative descriptions of what the money enables"
+    },
+    {
+      "signal": "Debt payoff competing with desire for lifestyle spending",
+      "product_implication": "Debt freedom countdown with celebration milestones; show how debt payoff unlocks future guilt-free spending"
+    },
+    {
+      "signal": "Couples need shared financial planning space but also individual autonomy",
+      "product_implication": "Joint dashboard for shared goals/expenses with separate personal spending views that maintain privacy"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_216_I_track_every_penny_He_gambles_Should_I_marry_him.txt",
+    "input_tokens": 24069,
+    "output_tokens": 3047,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

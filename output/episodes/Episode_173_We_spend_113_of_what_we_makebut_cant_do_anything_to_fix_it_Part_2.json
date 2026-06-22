@@ -1,0 +1,212 @@
+{
+  "episode_title": "We spend 113% of what we make but can't do anything to fix it (Part 2)",
+  "people": {
+    "names": [
+      "Michelle",
+      "Ryan",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple, Michelle (42) and Ryan (43), with three young children ages 7, 5, and 3. Single income household (Ryan working, Michelle not currently earning). Fixed costs at 113% of income. Have $135,000 in savings and are over-investing for retirement while underwater on monthly spending."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Compulsive acquisition as love expression",
+      "description": "Ryan consistently buys items for children as his primary way of showing love and being the 'hero' dad, creating a cycle of endless purchasing",
+      "evidence": "\"And when he sees you come home with the new bike, or the new beads, or the new craft stuff, what is your kid's reaction?\" Ryan: \"He loves it.\" Ramit: \"He loves you.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Inability to set boundaries with children",
+      "description": "Neither parent has ever told their children 'no' regarding snacks or consumption limits, leading to unlimited spending",
+      "evidence": "Ramit: \"When was the last time you said to the kids, like, we're done with pretzels for the week?\" Ryan: \"Never. It was, we're out. All right.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "All-or-nothing thinking paralysis",
+      "description": "Michelle dismisses incremental changes as pointless because they won't achieve perfection, leading to complete inaction",
+      "evidence": "\"I don't see it actually getting to 60, so it feels like wasted effort.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Awareness-action gap",
+      "description": "Both partners acknowledge the problem verbally and repeatedly but continue the same behaviors",
+      "evidence": "Ramit: \"How do you both say it all the time and then you keep buying all this stuff on Amazon and Target?\" Ryan: \"Great question. I don't have an answer for you.\"",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Survival-mode spending",
+      "description": "Ryan defaults to purchasing convenience items to manage immediate stress and chaos rather than addressing root causes",
+      "evidence": "\"To be honest is, again, I shift back to survival. A little bit of mental sanity when they're screaming, I'm hungry. I want a snack.\"",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Rationalization through categorization",
+      "description": "Michelle minimizes spending by categorizing purchases as 'consumables' or 'necessities' rather than discretionary",
+      "evidence": "\"I really don't feel like I'm being delusional either. I don't feel like the stuff that I'm buying from Target and Amazon is– it's mostly consumables on my end.\"",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Michelle resists any changes because current situation 'hasn't felt catastrophic' despite being objectively unsustainable",
+      "evidence": "\"I don't know I think because it hasn't felt catastrophic... So I don't see a need to put out a fire I don't see.\""
+    },
+    {
+      "bias": "Present bias",
+      "manifestation": "Over-investing for distant retirement while unable to manage current monthly spending, prioritizing future security over present crisis",
+      "evidence": "\"That in retirement we're set, and right now we're screwed.\""
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Framing any spending reduction as 'deprivation' and 'taking away' from children rather than gaining financial health",
+      "evidence": "\"Deprivation is what it feels like. It's funny for me to say that because, look, I didn't do any of that. I don't know. It feels wrong to take it away from them.\""
+    },
+    {
+      "bias": "Optimism bias / Temporal discounting",
+      "manifestation": "Michelle treats the overspending as 'temporary' without a concrete plan or timeline for change",
+      "evidence": "\"I think I explained it away a lot as it's just temporary, but the problem with it is just temporary is that at what point does it become permanent?\""
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Michelle anchors to her dual-income-no-kids past as the baseline for what they 'should' be able to afford",
+      "evidence": "\"I feel like because the income now is way more significant than the income was when I was a kid and yet I still have to be the same way.\""
+    },
+    {
+      "bias": "Perfectionism bias",
+      "manifestation": "Refusing to make partial progress because it won't achieve the ideal 60% fixed costs target",
+      "evidence": "\"If I can't do it perfectly, I might as well not do it at all.\""
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Guilt-driven avoidance",
+      "description": "Both feel 'bad' and experience 'regret' when considering spending cuts, which prevents action",
+      "trigger": "Any discussion of reducing spending on children or family activities"
+    },
+    {
+      "dynamic": "Learned helplessness around finances",
+      "description": "Michelle has never seen or envisioned a healthy relationship with money, creating a sense that change is impossible",
+      "trigger": "Being asked to imagine a positive financial future"
+    },
+    {
+      "dynamic": "Chaos normalization",
+      "description": "Both describe their home and finances as 'chaos' but have become desensitized to the urgency",
+      "trigger": "External observation of their situation"
+    },
+    {
+      "dynamic": "Fear of childhood repetition",
+      "description": "Michelle resists budgeting because it reminds her of painful childhood financial constraints",
+      "trigger": "Setting spending limits or constraints"
+    },
+    {
+      "dynamic": "Marriage neglect shame",
+      "description": "Recognition that they've 'lost sight of the marriage' and have no resources directed toward their relationship",
+      "trigger": "Reviewing CSP and noting absence of couple-focused spending"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Spending $2,948/month on discretionary retail (Amazon $1,185 + Target $763 + Groceries $1,030) for a family already at 113% fixed costs",
+      "root_cause": "No spending limits or targets, combined with using purchases to manage emotions and express love",
+      "evidence": "\"Couples like you, do not spend $985 a month at Amazon, plus $563 a month at Target, plus $1,000 on groceries, plus $955 on kids' activities, plus $648 miscellaneous. It doesn't happen.\""
+    },
+    {
+      "misstep": "Over-investing for retirement while underwater monthly ($1,600/month to retirement while spending 113% of income)",
+      "root_cause": "Siloed thinking - optimizing retirement in isolation without considering current cash flow crisis",
+      "evidence": "\"Does it seem like a smart decision to spend 113% on fixed costs?\" Michelle: \"No.\""
+    },
+    {
+      "misstep": "$500/month on takeout for a family that can't afford it",
+      "root_cause": "Convenience spending to cope with chaos and exhaustion rather than planning meals",
+      "evidence": "\"$500 a month on takeout just doesn't make sense for a couple in your situation. That's it. Bottom line.\""
+    },
+    {
+      "misstep": "No budget or spending targets for any category",
+      "root_cause": "Never developed unified financial system during dual-income-no-kids phase",
+      "evidence": "\"When you go to shop for groceries, you don't have an amount that you're targeting to spend, right?\" Michelle: \"No, always a list of what I'm getting and I stick to that but never an amount.\""
+    },
+    {
+      "misstep": "Sitting on $135,000 in savings while going underwater monthly",
+      "root_cause": "Inability to see big picture and make decisive reallocations",
+      "evidence": "\"You have 135,000. What the fuck is all that money doing there?\""
+    }
+  ],
+  "money_scripts": [
+    "Spending on kids equals being a good parent",
+    "Saying no to children is deprivation",
+    "Small changes don't matter if they don't solve everything",
+    "If it's not catastrophic yet, it's not a real problem",
+    "The current situation is temporary (without concrete plan)",
+    "Setting constraints means going backwards in life",
+    "Needs and wants are the same thing for children",
+    "Love is expressed through buying things",
+    "I don't deserve to have a vision for a rich life",
+    "Survival mode is acceptable as a permanent state"
+  ],
+  "relationship_dynamics": [
+    "Both partners avoid difficult financial decisions by staying in their individual domains (Ryan: kids purchases, Michelle: investment calculations)",
+    "No unified financial vision or shared decision-making process",
+    "Marriage has been completely deprioritized - zero spending directed toward relationship",
+    "Ryan is the 'hero' spender while Michelle tracks and worries but doesn't intervene",
+    "Both use 'we say it to each other all the time' as substitute for actual change",
+    "Michelle initiated seeking help but is most resistant to implementing changes"
+  ],
+  "breakthroughs_or_insights": [
+    "Realizing the direct connection between buying stuff and household chaos: 'We have way too much stuff'",
+    "Michelle recognizing her all-or-nothing thinking pattern: 'If I can't do it perfectly, I might as well not do it at all'",
+    "Understanding that retirement is fully funded while present is 'screwed' - seeing the big picture imbalance",
+    "Ryan stepping up decisively to cut expenses: 'Let's chop it. We got to stop this'",
+    "Recognizing that the CSP reflects their emotional state: 'The CSP really is as chaotic as we feel right now'",
+    "Michelle admitting she doesn't feel the urgency: 'I don't feel the heat from it yet' - honest acknowledgment of resistance",
+    "Connecting never saying 'no' to kids with potential long-term consequences: 'They're financial disasters because that's the way they were brought up'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "No spending targets or limits for any category - purchases happen without reference to a budget",
+      "product_implication": "Category spending limits with real-time tracking and alerts as user approaches limit; visual progress bars showing remaining budget"
+    },
+    {
+      "signal": "Can't see connection between scattered small purchases and total spending impact",
+      "product_implication": "Merchant roll-up views (total Amazon/Target spend) with trend lines; 'death by paper cuts' visualization showing how small purchases compound"
+    },
+    {
+      "signal": "Over-investing for retirement while cash flow negative - siloed view of finances",
+      "product_implication": "Financial health dashboard showing retirement trajectory vs. current cash flow side-by-side; alerts when monthly spending exceeds income despite positive savings"
+    },
+    {
+      "signal": "Marriage/relationship spending is zero - important categories missing from plan",
+      "product_implication": "Rich Life category suggestions based on user values; prompt to allocate toward neglected priorities like 'date nights' or 'couple time'"
+    },
+    {
+      "signal": "Both partners operate in separate financial domains without shared visibility",
+      "product_implication": "Shared household dashboard with real-time updates; joint goal tracking; visibility into who spent what without being punitive"
+    },
+    {
+      "signal": "Inability to distinguish needs from wants, especially for children",
+      "product_implication": "Transaction tagging with need/want classification; spending insights that surface discretionary spending disguised as necessities"
+    },
+    {
+      "signal": "Using 'temporary' as justification without concrete timeline",
+      "product_implication": "Scenario planning tool: 'If this continues for X months, here's where you'll be'; burn rate calculator with projected savings depletion date"
+    },
+    {
+      "signal": "Emotional resistance to seeing small changes as valuable",
+      "product_implication": "Progress celebration for incremental wins; compound impact calculator showing 'cutting $200/month = $2,400/year = X over 5 years'"
+    },
+    {
+      "signal": "Large savings sitting idle while going underwater monthly",
+      "product_implication": "Cash allocation recommendation engine; suggestion to fund specific goals (date nights) from existing savings rather than monthly income"
+    },
+    {
+      "signal": "Kids' activities treated as fixed cost when they should be discretionary",
+      "product_implication": "Flexible categorization with prompts: 'Is this truly fixed or could it be reduced in a pinch?'; scenario modeling for expense reduction"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_173_We_spend_113_of_what_we_makebut_cant_do_anything_to_fix_it_Part_2.txt",
+    "input_tokens": 16037,
+    "output_tokens": 3281,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

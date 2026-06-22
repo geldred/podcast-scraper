@@ -1,0 +1,170 @@
+{
+  "episode_title": "How do we create our Rich Life when we don't trust and respect each other",
+  "people": {
+    "names": [
+      "Mira",
+      "Dan",
+      "Ramit Sethi"
+    ],
+    "context": "Couple together for 5 years, living together for 3 years. Mira is 36, Dan is 43. Dan is a DJ, Mira has a corporate job. They keep finances separate. Different cultural backgrounds (Mira is South Asian, Dan is White American). Income: Dan makes more than Mira. Key situation: Dan filed tax extension, triggering Mira's anxiety about his financial responsibility and their future together."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Pursuer-withdrawer dynamic around financial topics",
+      "description": "Mira persistently asks questions about plans and finances; Dan retreats, stonewalls, or says 'it's none of your business' when pressed",
+      "evidence": "It's none of your business... I feel like walled out, basically, from ever asking you anything relating to planning and future sort of vision.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Proxy questioning to seek reassurance",
+      "description": "Mira asks practical questions (what's your plan for the day?) when she's really seeking emotional reassurance about safety and trust",
+      "evidence": "The questions that you asked on day one and the questions you're asking five years later are still the same questions. What are those questions really saying when you ask, what's your plan for the day? ... I'm scared. I don't trust you.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Criticism as relationship testing",
+      "description": "Mira criticizes Dan persistently, unconsciously testing whether he'll stay despite the criticism to prove she's safe",
+      "evidence": "So, you ask him more and more critical questions, because if he answers them or even if he ignores you, but he stays, what does it tell you? ... You're safe.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Emotional withdrawal as self-protection",
+      "description": "Dan withdraws emotionally and physically (including sexually) in response to feeling constantly judged and criticized",
+      "evidence": "We are very affectionate and loving, but we hardly have sex... I feel like she's in a period of being much more open to me and to her feelings about me right now than I am.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Vagueness about financial vision",
+      "description": "Dan avoids specifics when discussing financial plans or future vision, remaining general and abstract",
+      "evidence": "My rich life, some of it has to do with money, but a lot of it doesn't. It's just spending a lot of time with people that I love... Personally, I don't think the details like matter as much.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Tax procrastination despite partner distress",
+      "description": "Dan delays filing taxes knowing it triggers Mira's anxiety, using technical justifications (IRS owes him money, extension is legal)",
+      "evidence": "The IRS most likely owes me money, which means that taking the extension, it's only like making me get my refund less soon, so there's no danger involved.",
+      "frequency_cue": "recurring"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Fundamental attribution error",
+      "manifestation": "Mira initially attributed Dan's DJ lifestyle to irresponsibility rather than understanding it as a legitimate profession with different norms",
+      "evidence": "This is a White guy who was like 50 or almost 50. He said he wanted a family, and he didn't fucking make a plan to make that family happen."
+    },
+    {
+      "bias": "Confirmation bias",
+      "manifestation": "Dan interprets Mira's questions as criticism-seeking rather than genuine care, filtering through his lens of feeling judged",
+      "evidence": "Sometimes, I just feel like she's very critical of me, so I feel like it's an extension of the criticism and she's just sort of meddling or looking for some ammunition for her criticism."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Despite 5 years together and living together for 3, they still keep finances completely separate, avoiding integration",
+      "evidence": "For the last three years, they've been living together, but they still keep their finances separate.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "bias": "Anchoring",
+      "manifestation": "Mira's first impression of Dan (DJ = not a real job, no plan) has anchored her perception for 5 years despite evidence he earns more",
+      "evidence": "Throughout our whole relationship, I've been making more money than her, I've been paying for things, I've been taking care of her in various ways."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Anxiety-driven interrogation",
+      "description": "Mira's financial anxiety manifests as persistent questioning and criticism, which she uses to try to feel safe but which pushes Dan away",
+      "trigger": "Any sign of financial ambiguity or lack of planning (tax extension, unclear schedule)"
+    },
+    {
+      "dynamic": "Shame spiral around career identity",
+      "description": "Dan feels deeply insecure about his non-traditional career, responding defensively when questioned about finances but confidently about cooking",
+      "trigger": "Questions about financial plans or career trajectory (not questions about cooking)"
+    },
+    {
+      "dynamic": "Self-deprecation as reassurance-seeking",
+      "description": "Mira calls herself a 'monster' and asks why Dan would be with her, hoping he will reassure her she's worthy",
+      "trigger": "Dan expressing hurt or distance in the relationship"
+    },
+    {
+      "dynamic": "Cultural shame externalization",
+      "description": "Mira attributes her critical behavior to her South Asian upbringing, using it to explain and sometimes justify her actions",
+      "trigger": "Being called out for critical behavior"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Maintaining completely separate finances after 5 years together while wanting to build a family",
+      "root_cause": "Mutual lack of trust preventing financial integration; Mira's safety needs unmet, Dan's acceptance needs unmet",
+      "evidence": "For the last three years, they've been living together, but they still keep their finances separate."
+    },
+    {
+      "misstep": "Repeatedly delaying tax filing despite knowing it causes partner significant distress",
+      "root_cause": "Dan's passive resistance to feeling controlled; lack of understanding of how symbolic acts affect partner's sense of safety",
+      "evidence": "I do feel like it's a bad habit to lean on the extension, but it's something that I've definitely done historically."
+    },
+    {
+      "misstep": "Never creating a shared financial vision or plan in 5 years",
+      "root_cause": "Conversations devolve into criticism/defense patterns before reaching constructive planning",
+      "evidence": "The questions that you asked on day one and the questions you're asking five years later are still the same questions."
+    }
+  ],
+  "money_scripts": [
+    "Having a 'real job' means traditional employment, not creative/freelance work",
+    "Men should have a financial plan before starting a family",
+    "Filing taxes on time is a moral indicator of responsibility",
+    "If someone loves you, they will accept your financial behavior without question",
+    "Asking about finances means you don't trust someone",
+    "Financial security is a prerequisite for emotional safety",
+    "Criticism is a form of caring and engagement (South Asian cultural script)",
+    "Proactive planning equals safety and trustworthiness"
+  ],
+  "relationship_dynamics": [
+    "Pursuer-withdrawer pattern: Mira pursues answers, Dan retreats",
+    "Criticism-defense cycle preventing productive conversation",
+    "Conditional acceptance: Mira struggles to accept Dan without him proving financial competence",
+    "Emotional intimacy blocked by financial distrust (manifesting in reduced physical intimacy)",
+    "Role reversal in affection: Mira now more openly loving while Dan has withdrawn",
+    "Five years of the same unresolved argument pattern"
+  ],
+  "breakthroughs_or_insights": [
+    "Mira recognizing her questions really communicate 'I'm scared. I don't trust you.'",
+    "Dan articulating that he just wants to feel 'accepted and loved for who I am without what feels like a lot of conditions'",
+    "Mira acknowledging she doesn't know if she can accept Dan - honest uncertainty",
+    "Understanding the 'Safety Sally' gremlin concept - how Mira's safety-seeking manifests in destructive behaviors",
+    "Recognition that both want the same thing (safety/security) but seek it in incompatible ways",
+    "Discovering major overlap in their rich life visions (travel, experiences, whales in Hawaii)",
+    "Mira practicing positive affirmation of Dan's qualities in real-time"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "One partner using tax filing status as proxy for overall financial responsibility",
+      "product_implication": "Tax deadline tracking with partner visibility; shared calendar for financial deadlines"
+    },
+    {
+      "signal": "Couples with separate finances lacking shared visibility into household financial health",
+      "product_implication": "Optional shared dashboard showing combined net worth, savings rate, and progress toward shared goals without requiring account merging"
+    },
+    {
+      "signal": "Inability to articulate specific financial goals beyond vague aspirations",
+      "product_implication": "Guided rich life visioning tool that prompts for specifics (where, how long, how much) and creates actionable savings targets"
+    },
+    {
+      "signal": "Money conversations devolving into criticism because there's no shared framework",
+      "product_implication": "Structured money date templates that focus on shared vision first, then logistics; conversation prompts that reduce defensiveness"
+    },
+    {
+      "signal": "Partner anxiety about financial responsibility when they can't see the other's financial behavior",
+      "product_implication": "Voluntary transparency features: share specific account activities or summaries without full access"
+    },
+    {
+      "signal": "Different cultural expectations about financial planning creating conflict",
+      "product_implication": "Onboarding that surfaces money scripts and values, helping couples understand each other's financial worldviews before making joint decisions"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_26_How_do_we_create_our_Rich_Life_when_we_dont_trust_and_respect_each_other.txt",
+    "input_tokens": 12631,
+    "output_tokens": 2600,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

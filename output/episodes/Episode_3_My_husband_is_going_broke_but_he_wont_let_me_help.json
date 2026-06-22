@@ -1,0 +1,167 @@
+{
+  "episode_title": "My husband is going broke but he won't let me help",
+  "people": {
+    "names": [
+      "Calvin",
+      "Chantha",
+      "Ramit Sethi"
+    ],
+    "context": "Unmarried couple together for 3 years, mid-30s, combined income ~$250k/year ($120k Calvin, $130k Chantha), over $500k in savings. Calvin has been paying for all joint expenses and going into the red monthly despite being high income. Recently restructured to proportional contributions."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Compulsive price comparison across all purchases",
+      "description": "Calvin comparison shops for everything from cars to vacations to spaghetti sauce, sorting by price and calculating value for even trivial purchases",
+      "evidence": "When we look in the menu, I notice the right, but I book the hotels, or car, or anything, I click on sort by price.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Financial overresponsibility and self-sacrifice",
+      "description": "Calvin insists on paying for everything as 'man of the house' even when he can't afford it, and historically denied himself experiences to avoid burdening others",
+      "evidence": "I never asked for anything from my parents. I never participated in any extracurricular, because I thought it would cost my dad money. I never got any toys. I didn't go to my prom.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Parentification and financial caretaking",
+      "description": "Calvin has managed his parents' finances since elementary school and continues to do so, creating a persistent pattern of financial vigilance",
+      "evidence": "I had to deal with all the phone calls, collection agencies, credit card, or deferring payments, and whatnot, going to like payment plans and stuff. I did all that for my dad, so I knew all that stuff.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Short-term financial focus despite long-term security",
+      "description": "Calvin evaluates financial decisions month-to-month rather than considering his substantial savings and trajectory",
+      "evidence": "It feels good to hear that, but I think because you're looking at it in a long-term perspective, and for me, it's just down to the end of the month.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Delayed recognition of unsustainable financial arrangements",
+      "description": "Calvin waited two years to acknowledge he couldn't sustain paying for everything, despite Chantha offering to contribute from the start",
+      "evidence": "I think Calvin two years late on that when we first moved in together, I had discussed this with him in the beginning, because I didn't expect him to pay for everything.",
+      "frequency_cue": "situational"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring to childhood financial reality",
+      "manifestation": "Calvin's financial decisions are anchored to his childhood experience of scarcity despite his current high income and substantial savings",
+      "evidence": "You are rich...ever since you were an elementary school kid, you've been poor. So, you have gotten a great job...and yet this is not a math problem. This is all psychology."
+    },
+    {
+      "bias": "Present bias (inverted)",
+      "manifestation": "Calvin focuses obsessively on monthly cash flow rather than recognizing his long-term wealth trajectory toward $3.6-5 million",
+      "evidence": "You're talking about like 10-dollar expenses, but you have over 200,000 dollars in savings."
+    },
+    {
+      "bias": "Arbitrary coherence",
+      "manifestation": "Calvin creates an arbitrary threshold ($1 million) at which he would change his spending behavior, unrelated to his actual financial capacity",
+      "evidence": "So, at a million bucks, it changes from Holiday Inn to you're willing to stay somewhere else. Is that right? Yeah."
+    },
+    {
+      "bias": "Projection bias",
+      "manifestation": "Calvin assumes he'll automatically stop worrying about money once he reaches a certain wealth level, not recognizing his anxiety is psychological",
+      "evidence": "If you got five million dollars tomorrow, you know what you would be doing the night after?...You'd be on Expedia comparing the prices of Holiday Inn."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Anxiety-driven financial vigilance",
+      "description": "Calvin experiences persistent anxiety around spending that manifests as compulsive research, comparison, and cost-benefit analysis for every purchase",
+      "trigger": "Any spending decision, regardless of amount"
+    },
+    {
+      "dynamic": "Identity threat around provider role",
+      "description": "Calvin ties his self-worth and masculinity to being able to provide financially, creating shame when he can't sustain it",
+      "trigger": "Being in the red at month end, needing to accept financial help from partner"
+    },
+    {
+      "dynamic": "Frustration spillover from family financial management",
+      "description": "Calvin's frustration with his parents' poor financial decisions transfers to scrutinizing Chantha's spending",
+      "trigger": "Any perceived unnecessary spending by Chantha or parents"
+    },
+    {
+      "dynamic": "Joy blocked by process anxiety",
+      "description": "Calvin experiences joy once money is spent on experiences, but the process of deciding to spend creates so much anxiety it overshadows the enjoyment",
+      "trigger": "Pre-purchase decision-making phase"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Insisting on paying for all joint expenses despite partner earning more",
+      "root_cause": "Rigid adherence to 'man of the house' identity and childhood-based need to prove financial competence",
+      "evidence": "She's right. I wanted to be the man in the house. I wanted to provide as much as I can, and also just wanted to see like how much I can do on my own."
+    },
+    {
+      "misstep": "Running monthly deficits while sitting on $500k+ in savings",
+      "root_cause": "Inability to see long-term financial picture; treating monthly cash flow as the only measure of financial health",
+      "evidence": "I don't feel good at the end of the month when I'm in the red."
+    },
+    {
+      "misstep": "Spending excessive time optimizing trivial expenses",
+      "root_cause": "Childhood scarcity mindset treating every dollar as critical regardless of actual financial position",
+      "evidence": "Time-consuming, where I research, and I ponder, I weigh this versus that, versus this, versus that. It does take time."
+    }
+  ],
+  "money_scripts": [
+    "Money is scarce and must be vigilantly protected",
+    "Being the 'man of the house' means paying for everything",
+    "If you can't afford something comfortably, you shouldn't have it",
+    "Getting the best price equals being smart with money",
+    "Financial security requires constant monitoring and comparison",
+    "Love is demonstrated through financial provision",
+    "Spending on yourself is an indulgence that must be earned",
+    "Debt is a trap that's hard to escape",
+    "I am responsible for my family's financial wellbeing"
+  ],
+  "relationship_dynamics": [
+    "One partner takes on unsustainable financial burden to maintain identity/role",
+    "Partner's offers to contribute rejected due to pride/identity",
+    "Spending philosophies framed as fundamental incompatibility rather than negotiable differences",
+    "Financial decisions causing top-3 relationship conflict",
+    "Partner understands psychological roots of other's behavior but feels scrutinized",
+    "Lack of trust in partner's financial judgment despite partner's higher income"
+  ],
+  "breakthroughs_or_insights": [
+    "Calvin's childhood parentification (managing parents' debt in elementary school) directly connects to his current money anxiety",
+    "Recognition that he is already rich and on track to be a multimillionaire ($3.6M+ projected)",
+    "Acknowledging that money anxiety won't disappear with more money - it's psychological, not mathematical",
+    "Calvin agreeing to trust Chantha to book their Cambodia trip without his price oversight",
+    "Understanding that for infrequent major expenses like trips, the price differences are 'basically irrelevant' given their income",
+    "Shift from 'we can't afford it' to 'can I trust her with this experience'"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "User lacks visibility into long-term wealth trajectory despite diligent saving",
+      "product_implication": "Net worth projection tool showing future wealth based on current savings rate, with milestone markers ('millionaire by X date')"
+    },
+    {
+      "signal": "Month-to-month thinking prevents rational spending decisions",
+      "product_implication": "Rolling 12-month cash flow view that contextualizes monthly variations within annual patterns"
+    },
+    {
+      "signal": "Couple had no shared framework for joint expenses until crisis",
+      "product_implication": "Guided joint expense setup wizard when users indicate cohabitation, with proportional contribution calculator"
+    },
+    {
+      "signal": "Obsessive price comparison for low-impact purchases consumes significant time and mental energy",
+      "product_implication": "Spending significance indicator that flags which purchases actually impact financial goals vs. which are immaterial"
+    },
+    {
+      "signal": "No shared money rules or spending philosophy documented",
+      "product_implication": "Couples money rules builder - guided prompts to establish and document shared financial principles"
+    },
+    {
+      "signal": "Travel spending creates relationship conflict due to different value systems",
+      "product_implication": "Goal-based travel fund with agreed budget, where either partner can contribute and track progress toward shared experience"
+    },
+    {
+      "signal": "One partner managing external family finances creates stress spillover",
+      "product_implication": "Separate 'family support' tracking view that keeps extended family financial help visible but separated from household finances"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_3_My_husband_is_going_broke_but_he_wont_let_me_help.txt",
+    "input_tokens": 13143,
+    "output_tokens": 2465,
+    "model": "claude-opus-4-5-20251101"
+  }
+}

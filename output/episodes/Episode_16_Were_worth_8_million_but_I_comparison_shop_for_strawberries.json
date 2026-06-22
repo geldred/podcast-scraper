@@ -1,0 +1,171 @@
+{
+  "episode_title": "We're worth $8 million but I comparison shop for strawberries",
+  "people": {
+    "names": [
+      "Chris",
+      "Amy",
+      "Ramit Sethi"
+    ],
+    "context": "Married couple in tech industry with 10-month-old baby, combined income ~$600,000/year, net worth $8 million. Despite significant wealth, they exhibit extreme frugality and optimization behaviors that are causing unhappiness and time drain."
+  },
+  "behavioral_patterns": [
+    {
+      "pattern": "Compulsive price optimization across multiple platforms",
+      "description": "Spending excessive time comparing prices across different services for minimal savings, including opening multiple delivery apps to compare commodity items",
+      "evidence": "He will pull up multiple different delivery sites, and he will actually compare the cost of almond milk from one site to another. And he will actually order off of two different orders from two different delivery services to get the cheapest groceries.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Sunk cost pursuit of 'free' items",
+      "description": "Acquiring broken/free items and then spending disproportionate time and money trying to make them functional",
+      "evidence": "I found the missing parts for $100, but now, I'm convinced that there's actually a way to do it for like $40.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Destination switching based on cost rather than desire",
+      "description": "Changing vacation plans from desired destination to cheaper alternative, undermining the original experience goal",
+      "evidence": "He pitched me on Italy and he got me so excited about it, and then he came back, and said, Greece is supposed to be very comparable, the weather's slightly better, and by the way, it's much cheaper.",
+      "frequency_cue": "recurring"
+    },
+    {
+      "pattern": "Extended purchase deliberation cycles",
+      "description": "Taking months to make relatively minor purchases, involving multiple rounds of negotiation and justification",
+      "evidence": "I think I let them sit, and we had this back and forth for the better part of almost a year.",
+      "frequency_cue": "systemic"
+    },
+    {
+      "pattern": "Mutual optimization escalation",
+      "description": "Partners reinforcing each other's frugality by requiring 'optimized versions' before approval",
+      "evidence": "Come back to me when we have like the optimized version of this that I know we'll both say yes to.",
+      "frequency_cue": "systemic"
+    }
+  ],
+  "cognitive_biases": [
+    {
+      "bias": "Anchoring bias",
+      "manifestation": "Using remembered lower prices as reference points that prevent purchasing at current market prices, regardless of affordability",
+      "evidence": "I was getting some frozen organic strawberries that I remembered from Whole Foods are like 7.99 and they're like $15. And I was just like, I can't do it."
+    },
+    {
+      "bias": "Loss aversion",
+      "manifestation": "Feeling paying full price as a 'loss' even when the absolute amount is trivial relative to wealth",
+      "evidence": "There's like a real probably messed up satisfaction of being like, I know I spent so long, but I got this thing that everyone else has to pay for and I got it for less."
+    },
+    {
+      "bias": "Slippery slope fallacy",
+      "manifestation": "Fear that any spending will cascade into uncontrolled lifestyle inflation",
+      "evidence": "Maybe there's some hidden fear that like, oh well, you buy one pair of $500 shoes, now, you have 50 pairs."
+    },
+    {
+      "bias": "Overconfidence in optimization",
+      "manifestation": "Believing that finding deals produces meaningful value despite evidence of time costs exceeding savings",
+      "evidence": "If we really optimized it, and use all the deals, and points, and everything, we'd have a similar experience and spend $3,000."
+    },
+    {
+      "bias": "Status quo bias",
+      "manifestation": "Continuing frugal behaviors developed in earlier life stages despite dramatically changed financial circumstances",
+      "evidence": "When do you get to choose what you want without price being a consideration? That one seems like a never."
+    }
+  ],
+  "emotional_dynamics": [
+    {
+      "dynamic": "Superiority through frugality",
+      "description": "Deriving emotional satisfaction and identity validation from 'winning' against others who pay full price",
+      "trigger": "Successfully finding a deal or hack that others don't know about"
+    },
+    {
+      "dynamic": "Anticipatory rejection anxiety",
+      "description": "Preemptively assuming partner will reject spending requests, leading to self-censorship",
+      "trigger": "Contemplating discussing a purchase with partner"
+    },
+    {
+      "dynamic": "Excitement-deflation cycle",
+      "description": "Getting excited about experiences only to have enthusiasm crushed by cost optimization requirements",
+      "trigger": "Partner introducing cheaper alternatives after initial excitement"
+    },
+    {
+      "dynamic": "Physical stress response to spending",
+      "description": "Experiencing visceral anxiety symptoms when contemplating spending without optimization",
+      "trigger": "Being asked to commit to spending without time to find deals"
+    }
+  ],
+  "financial_missteps": [
+    {
+      "misstep": "Spending 5-6 hours in 24 hours optimizing a single trip booking",
+      "root_cause": "Identity tied to being 'master hackers' rather than valuing time at its true opportunity cost",
+      "evidence": "We probably, combined, spent like five, six more hours in the last 24 hours."
+    },
+    {
+      "misstep": "Acquiring broken items that require additional investment to become functional",
+      "root_cause": "Inability to resist 'free' items regardless of total cost of ownership",
+      "evidence": "I drove back and I picked it up, I brought it home, and I was like, well, it's got a flat tire, and the strap that holds the buckles in place... was not there."
+    },
+    {
+      "misstep": "Defaulting to cheaper destination instead of desired one despite ability to afford either",
+      "root_cause": "Optimizing for cost rather than experience quality or personal desire",
+      "evidence": "Suddenly, we pivoted to Greece... But now, I've gone so deep down the Italy train that I have to like reorient myself around Greece."
+    }
+  ],
+  "money_scripts": [
+    "Paying full price means losing/being a sucker",
+    "There's always a cheaper way if you look hard enough",
+    "Spending on yourself is frivolous unless you can justify functionality",
+    "Money should be accumulated, not spent on experiences",
+    "Finding deals is a skill that defines my worth/intelligence",
+    "One expensive purchase will lead to lifestyle inflation spiral",
+    "You can never have enough money to feel truly secure",
+    "Time spent optimizing is always worth it regardless of savings amount"
+  ],
+  "relationship_dynamics": [
+    "Mutual reinforcement of frugality through approval requirements for purchases over $200",
+    "One partner (Chris) sets frugality standards that other partner (Amy) feels she must justify against",
+    "Both partners anticipate rejection, leading to reduced communication about wants",
+    "Competitive optimization where each tries to find the 'better deal'",
+    "Shared identity as 'money hackers' that prevents individual spending freedom",
+    "Using partner as excuse to avoid spending ('Chris would never approve')"
+  ],
+  "breakthroughs_or_insights": [
+    "Recognition that their optimization behavior is 'completely irrational' and not aligned with their wealth",
+    "Amy's realization: 'We're so caught up in playing the game now that I don't see an end in sight. I don't know how it ends.'",
+    "Chris admitting his satisfaction from deals is 'probably messed up'",
+    "Understanding that the person who paid full price for the hotel 'also won' because they got their desired experience without time cost",
+    "Amy's recognition that 'we lose, in that we spend more time than the win. The feeling of the win is worth to me.'",
+    "Chris committing to hire a chef for the week as his $2,500 challenge"
+  ],
+  "pfm_relevant_signals": [
+    {
+      "signal": "Users spending disproportionate time on low-value financial decisions",
+      "product_implication": "Time-value calculator that shows hourly rate vs. time spent on savings decisions; alerts when optimization time exceeds value saved"
+    },
+    {
+      "signal": "Couples requiring approval thresholds that create friction",
+      "product_implication": "Configurable spending autonomy zones with automatic notifications rather than approval gates; 'guilt-free' individual spending categories"
+    },
+    {
+      "signal": "Disconnect between net worth and spending comfort level",
+      "product_implication": "Contextual spending nudges that frame purchases relative to total wealth ('This represents 0.0003% of your net worth')"
+    },
+    {
+      "signal": "Price anchoring preventing purchases at current prices",
+      "product_implication": "Historical price context that normalizes price fluctuations; 'affordability score' based on user's actual financial situation"
+    },
+    {
+      "signal": "Difficulty identifying what to spend money on for enjoyment",
+      "product_implication": "Rich Life spending suggestions based on stated values and interests; experience-based spending prompts rather than just tracking"
+    },
+    {
+      "signal": "Identity tied to frugality metrics rather than life quality",
+      "product_implication": "Reframe success metrics from 'money saved' to 'experiences enjoyed' or 'time reclaimed'; celebration of intentional spending"
+    },
+    {
+      "signal": "Lack of spending on self despite high discretionary income",
+      "product_implication": "Personal 'Rich Life fund' with automatic allocation and spending challenges; gamified self-care spending goals"
+    }
+  ],
+  "_meta": {
+    "filename": "Episode_16_Were_worth_8_million_but_I_comparison_shop_for_strawberries.txt",
+    "input_tokens": 13422,
+    "output_tokens": 2443,
+    "model": "claude-opus-4-5-20251101"
+  }
+}
